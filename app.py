@@ -294,19 +294,30 @@ def format_usd(val: float) -> str:
     return f"${val:,.0f}"
 
 
-def style_plotly(fig: go.Figure, height: int = 340, legend_h: bool = True) -> go.Figure:
+def style_plotly(fig: go.Figure, height: int = 350, legend_h: bool = True) -> go.Figure:
     fig.update_layout(
         template="plotly_white",
         height=height,
-        margin=dict(l=18, r=18, t=42, b=28),
+        margin=dict(l=18, r=18, t=54, b=58 if legend_h else 32),
         font=dict(family="Segoe UI, Inter, sans-serif", color="#1E293B", size=12),
-        title_font=dict(size=14, color=NAVY),
+        title=dict(font=dict(size=14, color=NAVY), x=0.01, xanchor="left", y=0.96, yanchor="top"),
         plot_bgcolor="#FFFFFF",
         paper_bgcolor="#FFFFFF",
         hovermode="x unified" if fig.layout.barmode != "group" else "closest",
     )
     if legend_h:
-        fig.update_layout(legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="right", x=1, title=None))
+        # Place legend cleanly BELOW the chart so multi-item legends never collide with titles
+        fig.update_layout(
+            legend=dict(
+                orientation="h",
+                yanchor="top",
+                y=-0.20,
+                xanchor="center",
+                x=0.5,
+                title=None,
+                font=dict(size=11),
+            )
+        )
     fig.update_xaxes(showgrid=False, linecolor="#CBD5E1")
     fig.update_yaxes(gridcolor="#EEF2F6", zerolinecolor="#CBD5E1")
     return fig

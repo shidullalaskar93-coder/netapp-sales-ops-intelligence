@@ -1,5 +1,10 @@
 # NetApp-Style Sales Operations & Revenue Intelligence Suite
 
+[![Live Streamlit App](https://img.shields.io/badge/Live%20Demo-Streamlit%20Cloud-0067C5?style=for-the-badge&logo=streamlit&logoColor=white)](https://netapp-sales-ops-intelligence-i8q2newaury2ndkux3tdge.streamlit.app)
+[![GitHub Repo](https://img.shields.io/badge/Source-GitHub-003B73?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shidullalaskar93-coder/netapp-sales-ops-intelligence)
+
+**Live Dashboard:** https://netapp-sales-ops-intelligence-i8q2newaury2ndkux3tdge.streamlit.app
+
 An end-to-end, production-ready **Sales Operations, Revenue Analytics & CRM Hygiene** platform built for an enterprise Intelligent Data Infrastructure & Multicloud organization covering **Unified Storage, AI Data Pipelines, AWS, Azure, Google Cloud, and Data Security**.
 
 This suite automates the core responsibilities of a **Sales Support & Operations Analyst**:
