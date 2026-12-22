@@ -1,0 +1,16 @@
+rep_id,rep_name,email,region,hub_city,role_title,annual_quota_usd,base_salary_usd,commission_tier_rate,hire_date,manager_name
+REP-01,Elena Martinez,elena.martinez@cloudinfra-corp.com,Americas,San Jose,Enterprise AE,2600000,145000,0.09,2021-11-04,David Park
+REP-02,Marcus Chen,marcus.chen@cloudinfra-corp.com,Americas,San Jose,AI Solutions Specialist,2400000,140000,0.095,2022-08-19,David Park
+REP-03,Hannah Brooks,hannah.brooks@cloudinfra-corp.com,Americas,New York,Enterprise AE,2500000,142000,0.09,2024-06-03,David Park
+REP-04,Carlos Rivera,carlos.rivera@cloudinfra-corp.com,Americas,Austin,Cloud Solutions AE,1900000,122000,0.085,2021-05-03,David Park
+REP-05,Rachel Kim,rachel.kim@cloudinfra-corp.com,Americas,Seattle,Cloud Solutions AE,2000000,125000,0.085,2023-04-15,David Park
+REP-06,Jordan Ellis,jordan.ellis@cloudinfra-corp.com,Americas,Washington D.C.,Public Sector AE,2200000,130000,0.08,2024-02-07,David Park
+REP-07,Oliver Bennett,oliver.bennett@cloudinfra-corp.com,EMEA,London,Enterprise AE,2300000,132000,0.09,2024-05-04,Sofia Lindqvist
+REP-08,Lukas Weber,lukas.weber@cloudinfra-corp.com,EMEA,Munich,AI Solutions Specialist,2100000,126000,0.095,2022-04-28,Sofia Lindqvist
+REP-09,Camille Laurent,camille.laurent@cloudinfra-corp.com,EMEA,Paris,Cloud Solutions AE,1800000,118000,0.085,2023-06-12,Sofia Lindqvist
+REP-10,Noor Al-Mansoor,noor.almansoor@cloudinfra-corp.com,EMEA,Dubai,Enterprise AE,1950000,120000,0.085,2024-10-19,Sofia Lindqvist
+REP-11,Sander De Vries,sander.de.vries@cloudinfra-corp.com,EMEA,Amsterdam,Public Sector AE,1750000,115000,0.08,2025-01-28,Sofia Lindqvist
+REP-12,Ananya Reddy,ananya.reddy@cloudinfra-corp.com,APAC,Hyderabad,Enterprise AE,2000000,108000,0.09,2023-11-09,Kenji Sato
+REP-13,Vikram Nair,vikram.nair@cloudinfra-corp.com,APAC,Bengaluru,AI Solutions Specialist,2150000,112000,0.095,2020-12-23,Kenji Sato
+REP-14,Mei-Ling Tan,meiling.tan@cloudinfra-corp.com,APAC,Singapore,Cloud Solutions AE,1850000,116000,0.085,2021-05-26,Kenji Sato
+REP-15,Rohan Kulkarni,rohan.kulkarni@cloudinfra-corp.com,APAC,Hyderabad,Mid-Market AE,1550000,96000,0.08,2020-09-17,Kenji Sato

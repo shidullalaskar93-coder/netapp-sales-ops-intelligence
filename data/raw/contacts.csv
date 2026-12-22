@@ -1,0 +1,267 @@
+contact_id,account_id,full_name,job_title,email,phone,is_primary,region,updated_at
+CNT-10156,ACC-1140,Shelia Wallace,VP of Information Security,shelia.wallace@chandler-edwards.com,179.327.1040,0,Americas,2026-05-14
+CNT-10028,UNKNOWN,Michelle Brown,VP of Information Security,michelle.brown@wattsfinancialgr.com,1 258 815 3714,1,Americas,2026-05-07
+CNT-10189,ACC-1098,Lauren Carson,Chief Data Officer,lauren.carson@evansanalytics.com,847.230.4618,0,Americas,2026-11-15
+CNT-10209,ACC-1144,Daniel Kane,Director of FinOps,daniel.kane@smith-frostcloud.com,1 996 846 0810,0,Americas,2026-03-16
+CNT-10130,ACC-1130,Kathleen Moran,VP of Cloud Infrastructure,kathleen.moran@rodriguezholding.com,(307) 562-2086,1,Americas,2026-06-14
+CNT-10099,ACC-1099,Kirk Carter,VP of Information Security,kirk.carter@smithplcnetworks.com,+31.0334.191825,1,EMEA,2026-04-11
+CNT-10225,ACC-1055,Kerry Chavez DDS,VP of Information Security,kerry.chavez.dds@andersongroupdig.com,+33 8222 394312,0,EMEA,2026-10-09
+CNT-10163,ACC-1059,  DAVID SMITH ,VP of Cloud Infrastructure,  DAVID.SMITH@HARRISHEALTH.COM ,91.98687.93741,0,APAC,2026-01-18
+CNT-10001,ACC-1001,Cameron Fisher,IT Procurement Manager,,+44.0758.181412,1,EMEA,2026-08-19
+CNT-10252,ACC-1047, nicole herring ,Director of FinOps,,(971) 240 0499154,0,EMEA,2026-01-12
+CNT-10206,,Linda Smith,Director of Enterprise Storage,linda.smith@gonzalezgroupsys.com,(44) 922 1699586,0,EMEA,2026-11-08
+CNT-10261,ACC-1052, robert oconnell ,IT Procurement Manager,,1459332727,0,Americas,2026-01-12
+CNT-10254,ACC-1004, connie brown ,Chief Data Officer,,1 197 218 1143,0,Americas,2026-01-12
+CNT-10175,ACC-1079,Megan Le,IT Procurement Manager,megan.le@williamsplcsyste.com,(33) 665 7437489,0,EMEA,2026-10-27
+CNT-10005,ACC-1005,Mary Marshall,VP of Information Security,mary.marshall@guzmananalytics.com,+1-143-410-3697,1,Americas,2026-02-26
+CNT-10107,ACC-1107,Michael Lyons,Director of FinOps,michael.lyons@garciasystems.com,+1-836-134-0745,1,APAC,2026-08-13
+CNT-10043,ACC-1043,Jamie Walton,IT Procurement Manager,jamie.walton@rodriguez-graham.com,+971.0415.747338,1,EMEA,2026-10-15
+CNT-10008,ACC-1008,Jose Schultz,VP of Cloud Infrastructure,jose.schultz@blakeandsonsheal.com,(670) 654-0515,1,Americas,2026-12-03
+CNT-10132,ACC-9999,Mrs. Kristen Reyes,VP of Cloud Infrastructure,mrs..kristen.reyes@torres-popefinan.com,617.445.1870,1,Americas,2026-04-13
+CNT-10110,ACC-1110,David Davis,Chief Data Officer,david.davis@campbell-clarkdi.com,91.96042.23253,1,APAC,2026-09-08
+CNT-10085,ACC-1085,Melissa Martinez,Cloud Architect,melissa.martinez@henderson-bernar.com,0041-604-661-8398,1,EMEA,2026-12-17
+CNT-10115,ACC-1115,Kevin Walters,IT Procurement Manager,kevin.walters@williams-cookana.com,91.95415.20643,1,APAC,2026-12-02
+CNT-10142,ACC-1142,Patrick Thornton,Chief Data Officer,patrick.thornton@singaporecivicda.com,,1,APAC,2026-03-04
+CNT-10152,ACC-1112,Nathan Malone,Director of FinOps,nathan.malone@harris-waltersho.com,+49.5289.539264,0,EMEA,2026-03-07
+CNT-10184,ACC-1112,Victor Taylor,VP of Information Security,victor.taylor@harris-waltersho.com,+49.6676.008350,0,EMEA,2026-09-29
+CNT-10260,ACC-1098, lauren carson ,Chief Data Officer,,847.230.4618,0,Americas,2026-01-12
+CNT-10244,ACC-1073,Debra White,VP of Information Security,debra.white@powellllctechnol.com,(430) 098-1806,0,Americas,2026-06-11
+CNT-10154,ACC-1037,Tammie Bright,Cloud Architect,tammie.bright@snyderdigital.com,0091 9355215704,0,APAC,2026-05-08
+CNT-10198,ACC-1111,Patrick Moore,Head of AI Platform Engineering,patrick.moore@austincivicdataa.com,1 756 289 0028,0,Americas,2026-09-11
+CNT-10262,ACC-1061, madison poole ,VP of Cloud Infrastructure,,+1-790-306-7383,0,Americas,2026-01-12
+CNT-10214,ACC-1034,  CYNTHIA MORRIS ,Director of Enterprise Storage,  CYNTHIA.MORRIS@BAKERANDSONSTECH.COM ,+31 9405 720259,0,EMEA,2026-11-17
+CNT-10166,ACC-1134,Margaret Coleman,VP of Information Security,margaret.coleman@rossllcfinancial.com,+1-162-299-9119,0,Americas,2026-05-27
+CNT-10012,ACC-1012,Angel Perry,Director of FinOps,angel.perry@blairplcglobal.com,+91-95277-58416,1,APAC,2026-08-09
+CNT-10220,ACC-1019,Victor Brown,Director of Enterprise Storage,victor.brown@williamsandsonsh.com,+1-075-011-0248,0,Americas,2026-10-22
+CNT-10050,ACC-1050,Michael Wang,Chief Data Officer,michael.wang@rodriguezllcnetw.com,+49.2275.304637,1,EMEA,2026-06-18
+CNT-10036,ACC-1036,Jeffrey Johnson,VP of Information Security,jeffrey.johnson@rossanalytics.com,(33) 949 5888794,1,EMEA,2026-01-09
+CNT-10018,ACC-1018,  JOYCE SOLIS ,Director of FinOps,  JOYCE.SOLIS@MCCLURETECHNOLOG.COM ,1 394 731 2172,1,Americas,2026-02-14
+CNT-10240,ACC-1106,Holly Farmer,Director of Enterprise Storage,holly.farmer@smithtechnologie.com,+91-92984-25799,0,APAC,2026-04-28
+CNT-10169,ACC-1126,Laura Haney,Chief Data Officer,laura.haney@hancockandsonssy.com,91.92475.46913,0,APAC,2026-04-19
+CNT-10155,ACC-1018,Jessica Garcia,Cloud Architect,jessica.garcia@mccluretechnolog.com,1 410 067 6267,0,Americas,2026-06-29
+CNT-10228,ACC-1081,Jesse Perez,VP of Information Security,jesse.perez@russellgroupheal.com,(41) 205 3364525,0,EMEA,2026-08-25
+CNT-10023,ACC-1023,David Wright,Chief Data Officer,,+1-824-225-3584,1,Americas,2026-05-09
+CNT-10105,ACC-1105,Christopher Parker,Director of FinOps,christopher.parker@turnerbiolabs.com,+91 (919) 034-0438,1,APAC,2026-03-28
+CNT-10002,ACC-1002,Megan Orr,Director of Enterprise Storage,megan.orr@doyleltdhealth.com,+44.6137.506068,1,EMEA,2026-05-01
+CNT-10064,ACC-1064,  KAREN GRAHAM ,Cloud Architect,  KAREN.GRAHAM@JONESINCNETWORKS.COM ,+91 (962) 462-8733,1,APAC,2026-03-15
+CNT-10178,ACC-1128,Kevin Oconnor,IT Procurement Manager,kevin.oconnor@patton-jenkinsho.com,4666099353,0,Americas,2026-11-23
+CNT-10263,ACC-1062, jessica gross ,IT Procurement Manager,,0091 9959953428,0,APAC,2026-01-12
+CNT-10241,ACC-1097,  RENEE BRUCE ,VP of Information Security,  RENEE.BRUCE@EDWARDSDIGITAL.COM ,(210) 388-6291,0,Americas,2026-09-01
+CNT-10185,ACC-1049,Shannon Ramsey,VP of Cloud Infrastructure,shannon.ramsey@georgegroupanaly.com,+41.0335.421689,0,EMEA,2026-03-27
+CNT-10029,ACC-1029,Joshua Perry,Director of Enterprise Storage,joshua.perry@perezincbiolabs.com,104.696.3259,1,Americas,2026-04-08
+CNT-10113,ACC-1113,Andrew Avila,Director of FinOps,andrew.avila@wagner-kingnetwo.com,+1-454-589-2975,1,Americas,2026-01-24
+CNT-10191,ACC-1134,Stephen Hoffman,Head of AI Platform Engineering,stephen.hoffman@rossllcfinancial.com,(564) 208-7375,0,Americas,2026-01-02
+CNT-10216,ACC-1107,Nichole Alvarez,VP of Information Security,nichole.alvarez@garciasystems.com,1533555439,0,APAC,2026-09-01
+CNT-10015,ACC-1015,Patricia Rodriguez,Director of Enterprise Storage,patricia.rodriguez@washingtondcfede.com,1 029 702 1355,1,Americas,2026-10-18
+CNT-10020,ACC-1020,  STEPHANIE SALAZAR ,Head of AI Platform Engineering,  STEPHANIE.SALAZAR@GALLOWAY-WYATTDI.COM ,(237) 058-9578,1,Americas,2026-11-10
+CNT-10171,ACC-1008,Keith Jennings,Director of Enterprise Storage,keith.jennings@blakeandsonsheal.com,330.307.0534,0,Americas,2026-08-26
+CNT-10243,UNKNOWN,Allison Hickman,Head of AI Platform Engineering,allison.hickman@campbell-clarkdi.com,0091 9659916247,0,APAC,2026-02-12
+CNT-10250,ACC-1133,Paula Bradley,IT Procurement Manager,,(309) 883-9205,0,Americas,2026-12-02
+CNT-10231,ACC-1139,Christian Leblanc,Director of FinOps,christian.leblanc@johnson-carlsonc.com,+1-256-394-2788,0,Americas,2026-07-23
+CNT-10150,ACC-1135,Marie Christian,Director of FinOps,marie.christian@rasmussenllcbiol.com,(059) 325-2500,0,Americas,2026-10-28
+CNT-10040,ACC-1040,Alyssa Day,Head of AI Platform Engineering,alyssa.day@ferrellfinancial.com,8578652785,1,Americas,2026-07-01
+CNT-10138,ACC-1138,  JOSHUA REED ,Chief Data Officer,  JOSHUA.REED@WHITE-ESTESGLOBA.COM ,0041-212-775-6185,1,EMEA,2026-08-20
+CNT-10153,ACC-1046,Amanda Jones,VP of Cloud Infrastructure,amanda.jones@harrellllchealth.com,+1-969-029-5939,0,Americas,2026-09-12
+CNT-10075,ACC-1075,Elizabeth Perkins,VP of Information Security,elizabeth.perkins@westcloudcorp.com,211.823.3984,1,APAC,2026-05-17
+CNT-10182,ACC-1014,Dawn Summers,Director of Enterprise Storage,dawn.summers@arnoldltdbiolabs.com,91.93569.72521,0,APAC,2026-06-20
+CNT-10210,ACC-1014,Charles Lester,VP of Cloud Infrastructure,charles.lester@arnoldltdbiolabs.com,+91-94244-20438,0,APAC,2026-07-03
+CNT-10007,ACC-1007,Rebecca Jackson,Head of AI Platform Engineering,rebecca.jackson@gardneranalytics.com,9621851888,1,Americas,2026-10-11
+CNT-10172,ACC-1130,Amber Obrien,VP of Information Security,,1035797279,0,Americas,2026-06-29
+CNT-10248,ACC-1100,Paul Lewis,VP of Cloud Infrastructure,paul.lewis@ferrellcloudcorp.com,+91-92796-11435,0,APAC,2026-11-08
+CNT-10151,ACC-1037,Shannon James,Chief Data Officer,,0091 9515691545,0,APAC,2026-03-22
+CNT-10232,ACC-1094,Ronald Davis,VP of Cloud Infrastructure,ronald.davis@sanchezholdings.com,(392) 827-2299,0,Americas,2026-09-05
+CNT-10136,ACC-1136,Diane Evans,Chief Data Officer,diane.evans@may-rossbiolabs.com,0091 9182619906,1,APAC,2026-05-02
+CNT-10134,ACC-1134,Desiree Tyler,VP of Cloud Infrastructure,desiree.tyler@rossllcfinancial.com,+1-603-850-5064,1,Americas,2026-04-16
+CNT-10027,ACC-1027,Brenda Hall,VP of Cloud Infrastructure,brenda.hall@gray-mayoanalyti.com,276.773.5925,1,Americas,2026-06-26
+CNT-10245,ACC-1105,Ellen Morgan,Cloud Architect,ellen.morgan@turnerbiolabs.com,9269448695,0,APAC,2026-05-22
+CNT-10233,ACC-1092,Parker Cain,VP of Cloud Infrastructure,parker.cain@jonesincdigital.com,373.145.3038,0,Americas,2026-07-18
+CNT-10217,ACC-1144,Kayla Rodriguez,VP of Cloud Infrastructure,kayla.rodriguez@smith-frostcloud.com,+1-157-399-3056,0,Americas,2026-07-17
+CNT-10017,ACC-1017,Amber Wright,Cloud Architect,amber.wright@torontodefenseag.com,431.027.8681,1,Americas,2026-05-14
+CNT-10164,ACC-1129,Stephanie Byrd,Director of Enterprise Storage,stephanie.byrd@shieldsglobal.com,91.97223.32061,0,APAC,2026-04-14
+CNT-10024,ACC-1024,  PAMELA BOYD ,Head of AI Platform Engineering,  PAMELA.BOYD@SANJOSEFEDERALHE.COM ,8424981829,1,Americas,2026-03-20
+CNT-10170,ACC-1105,William Barrett,Director of FinOps,william.barrett@turnerbiolabs.com,9508214862,0,APAC,2026-10-19
+CNT-10053,ACC-1053,Alexander Collins,VP of Information Security,alexander.collins@tokyodefenseagen.com,878.339.1878,1,APAC,2026-02-09
+CNT-10195,ACC-1117,Johnathan Davis,IT Procurement Manager,johnathan.davis@figueroaplcbiola.com,6762120216,0,Americas,2026-09-05
+CNT-10140,ACC-1140,Colin Terry,Head of AI Platform Engineering,colin.terry@chandler-edwards.com,5680442067,1,Americas,2026-10-09
+CNT-10076,,Joseph Coleman,VP of Information Security,joseph.coleman@wrightglobal.com,+91-95679-33410,1,APAC,2026-07-27
+CNT-10186,ACC-1017,Tracy Ballard,VP of Cloud Infrastructure,tracy.ballard@torontodefenseag.com,1 447 898 5625,0,Americas,2026-07-03
+CNT-10236,ACC-1002,Nicole Parrish,Director of Enterprise Storage,nicole.parrish@doyleltdhealth.com,+44.7231.843222,0,EMEA,2026-11-05
+CNT-10092,ACC-1092,Bailey Duran DDS,Chief Data Officer,bailey.duran.dds@jonesincdigital.com,797.968.8680,1,Americas,2026-10-02
+CNT-10239,ACC-1133,Courtney Rodriguez,VP of Information Security,courtney.rodriguez@walkerltdtechnol.com,,0,Americas,2026-04-23
+CNT-10083,ACC-1083,Christopher Smith,Cloud Architect,christopher.smith@graygroupfinanci.com,0031-110-475-4121,1,EMEA,2026-08-09
+CNT-10078,ACC-1078,David Martinez,VP of Cloud Infrastructure,david.martinez@seattledefenseag.com,+1-339-740-1489,1,Americas,2026-04-02
+CNT-10160,ACC-1023,Carolyn Miller,IT Procurement Manager,carolyn.miller@sanjosepublicclo.com,+1-973-103-2417,0,Americas,2026-06-07
+CNT-10161,ACC-1102,Lisa Allen,Director of FinOps,lisa.allen@hyderabadtransit.com,91.94186.25652,0,APAC,2026-01-23
+CNT-10167,ACC-1138,Ryan Gonzalez,Cloud Architect,ryan.gonzalez@white-estesgloba.com,(41) 646 7997024,0,EMEA,2026-03-15
+CNT-10204,ACC-1028,Colton Martinez,IT Procurement Manager,colton.martinez@wattsfinancialgr.com,1 933 163 7351,0,Americas,2026-01-24
+CNT-10097,ACC-1097,Matthew Moore,Chief Data Officer,matthew.moore@edwardsdigital.com,0512382825,1,Americas,2026-08-07
+CNT-10259,ACC-1128, kristen davis ,Cloud Architect,,648.149.1778,0,Americas,2026-01-12
+CNT-10030,,  JASON STEIN ,Director of Enterprise Storage,  JASON.STEIN@MORALES-JONESANA.COM ,1 787 747 0168,1,Americas,2026-05-04
+CNT-10162,ACC-1068,Briana Murray,Director of FinOps,briana.murray@johnstontechnolo.com,(31) 743 4902115,0,EMEA,2026-10-29
+CNT-10021,ACC-1021,Kathy Rivas,Chief Data Officer,kathy.rivas@jamesgroupsystem.com,+971.1467.866912,1,EMEA,2026-11-25
+CNT-10119,ACC-1119,Krista Gibson,Head of AI Platform Engineering,krista.gibson@mckeenetworks.com,1 269 731 1219,1,APAC,2026-06-29
+CNT-10010,ACC-1010,Courtney Gonzalez,Chief Data Officer,courtney.gonzalez@garcia-jameshold.com,(971) 704 3030548,1,EMEA,2026-10-06
+CNT-10052,ACC-1052,Robert Oconnell,IT Procurement Manager,,1459332727,1,Americas,2026-07-11
+CNT-10074,ACC-1074,  RICKY DAVIS II ,Director of FinOps,  RICKY.DAVIS.II@WRIGHTANDSONSTEC.COM ,008.860.0848,1,Americas,2026-01-09
+CNT-10117,ACC-1117,Shannon Rivera,Cloud Architect,shannon.rivera@figueroaplcbiola.com,162.713.6111,1,Americas,2026-07-08
+CNT-10120,ACC-1120,Frank Cordova,VP of Information Security,frank.cordova@trannetworks.com,523.413.8999,1,Americas,2026-01-14
+CNT-10188,ACC-1010,Jordan Chambers,VP of Information Security,jordan.chambers@garcia-jameshold.com,(971) 489 0901001,0,EMEA,2026-08-16
+CNT-10044,ACC-1044,Darlene Miller,IT Procurement Manager,darlene.miller@smith-bowencloud.com,+33 2199 330833,1,EMEA,2026-02-21
+CNT-10265,ACC-1068, allen rosales ,Head of AI Platform Engineering,,+31.9363.854678,0,EMEA,2026-01-12
+CNT-10082,ACC-1082,Brian Lee,VP of Information Security,brian.lee@hancockinccloudc.com,(49) 194 3114262,1,EMEA,2026-06-12
+CNT-10256,ACC-1133, courtney rodriguez ,VP of Information Security,,,0,Americas,2026-01-12
+CNT-10112,ACC-1112,Yvonne Chambers,Director of FinOps,yvonne.chambers@harris-waltersho.com,(49) 590 1751863,1,EMEA,2026-04-19
+CNT-10019,,Victoria Larson,Cloud Architect,victoria.larson@williamsandsonsh.com,(518) 844-2258,1,Americas,2026-03-04
+CNT-10194,ACC-1036,Charles Shah,Director of Enterprise Storage,charles.shah@rossanalytics.com,(33) 557 9415521,0,EMEA,2026-07-24
+CNT-10060,ACC-1060,Samantha Garcia,Cloud Architect,samantha.garcia@brooksfinancialg.com,+33 2431 069033,1,EMEA,2026-02-21
+CNT-10037,ACC-1037,Michael Powell,Cloud Architect,michael.powell@snyderdigital.com,9169409749,1,APAC,2026-04-27
+CNT-10079,ACC-1079,Bryan Herrera,Cloud Architect,bryan.herrera@williamsplcsyste.com,(33) 039 2614293,1,EMEA,2026-12-13
+CNT-10049,ACC-1049,Michael Elliott,Cloud Architect,michael.elliott@georgegroupanaly.com,(41) 493 2966851,1,EMEA,2026-12-09
+CNT-10011,ACC-1011,David Alvarez,Director of FinOps,david.alvarez@abbott-munozanal.com,91.90345.05415,1,APAC,2026-07-24
+CNT-10114,ACC-1114,Matthew Moon,Chief Data Officer,matthew.moon@davisgroupanalyt.com,701.277.0632,1,Americas,2026-03-23
+CNT-10058,ACC-1058,Dr. Hannah Patterson,VP of Information Security,dr..hannah.patterson@hickmanltdholdin.com,1 766 182 5128,1,Americas,2026-09-28
+CNT-10095,ACC-1095,Elizabeth Oliver DDS,Director of Enterprise Storage,elizabeth.oliver.dds@sandoval-cunning.com,507.146.1125,1,Americas,2026-06-25
+CNT-10100,ACC-1100,Michael Warner,Director of FinOps,michael.warner@ferrellcloudcorp.com,+91-94785-96969,1,APAC,2026-06-28
+CNT-10063,ACC-1063,Debra Morton,IT Procurement Manager,debra.morton@robinsonglobal.com,91.90892.68705,1,APAC,2026-09-26
+CNT-10158,ACC-1111,Elaine Brooks,Director of Enterprise Storage,elaine.brooks@austincivicdataa.com,9620153368,0,Americas,2026-05-16
+CNT-10087,ACC-1087,Julie Alexander,IT Procurement Manager,julie.alexander@stanleytechnolog.com,+33 7154 379937,1,EMEA,2026-03-11
+CNT-10212,ACC-1081,David Thompson,VP of Cloud Infrastructure,david.thompson@russellgroupheal.com,0041-043-973-5989,0,EMEA,2026-04-10
+CNT-10091,ACC-1091,  JUSTIN TORRES ,Head of AI Platform Engineering,,,1,EMEA,2026-07-13
+CNT-10073,ACC-1073,Melissa Brewer,Head of AI Platform Engineering,melissa.brewer@powellllctechnol.com,1 120 387 5099,1,Americas,2026-12-04
+CNT-10219,ACC-1022,Sharon Boyd,Chief Data Officer,sharon.boyd@flowerscloudcorp.com,2880133613,0,Americas,2026-08-11
+CNT-10168,ACC-1103,John Young,VP of Cloud Infrastructure,john.young@suarezllcglobal.com,+91 (953) 074-5054,0,APAC,2026-05-24
+CNT-10090,ACC-1090,Mark Brown,VP of Information Security,mark.brown@woodsanalytics.com,+1-465-193-9828,1,Americas,2026-08-25
+CNT-10032,ACC-1032,Jamie Smith,VP of Information Security,jamie.smith@walterglobal.com,(245) 650-6098,1,Americas,2026-07-05
+CNT-10106,ACC-1106,  LAURA ROBERTS ,Director of FinOps,  LAURA.ROBERTS@SMITHTECHNOLOGIE.COM ,9788191485,1,APAC,2026-01-22
+CNT-10006,ACC-1006,Daniel Kennedy,Director of FinOps,daniel.kennedy@bengalurutransit.com,9808932460,1,APAC,2026-06-30
+CNT-10224,ACC-1143,Kimberly Nguyen,Director of Enterprise Storage,kimberly.nguyen@scottltdcloudcor.com,0041-100-996-8814,0,EMEA,2026-06-26
+CNT-10145,ACC-1123,Jonathan Lawrence,VP of Cloud Infrastructure,jonathan.lawrence@wrightanalytics.com,1 146 263 8380,0,APAC,2026-07-03
+CNT-10227,ACC-1073,Patricia Le,Chief Data Officer,patricia.le@powellllctechnol.com,3577594929,0,Americas,2026-07-06
+CNT-10203,ACC-1057,Vanessa Howard,VP of Cloud Infrastructure,vanessa.howard@martinnetworks.com,(554) 885-1027,0,Americas,2026-07-29
+CNT-10201,ACC-1106,Jeremy Sampson,VP of Cloud Infrastructure,jeremy.sampson@smithtechnologie.com,91.98019.94883,0,APAC,2026-06-24
+CNT-10086,ACC-1086,Katherine Salas,VP of Information Security,katherine.salas@austintransitage.com,224.447.2126,1,Americas,2026-08-04
+CNT-10181,ACC-1121,Kiara Mcintyre,VP of Cloud Infrastructure,kiara.mcintyre@nolan-flynndigit.com,+49.9991.738168,0,EMEA,2026-07-31
+CNT-10025,ACC-1025,Denise Jones,Director of Enterprise Storage,denise.jones@adamshealth.com,0031-995-900-1094,1,EMEA,2026-10-20
+CNT-10165,ACC-1038,Jeremy Reed,IT Procurement Manager,jeremy.reed@burtonltdnetwork.com,91.91168.68548,0,APAC,2026-01-07
+CNT-10066,ACC-1066,Angelica Keith,Chief Data Officer,angelica.keith@washingtonholdin.com,+33 7518 304699,1,EMEA,2026-02-07
+CNT-10056,ACC-1056,Ashley Barton,VP of Cloud Infrastructure,ashley.barton@hyderabaddefense.com,,1,APAC,2026-08-05
+CNT-10016,ACC-1016,Christopher Rubio,VP of Cloud Infrastructure,christopher.rubio@londondefenseage.com,+44.9275.571928,1,EMEA,2026-07-23
+CNT-10042,ACC-1042,Daniel Murphy,Cloud Architect,daniel.murphy@dyerglobal.com,+91 (958) 441-9866,1,APAC,2026-03-16
+CNT-10174,ACC-1053,  HEATHER FIELDS ,IT Procurement Manager,  HEATHER.FIELDS@TOKYODEFENSEAGEN.COM ,680.072.2903,0,APAC,2026-11-08
+CNT-10237,ACC-1031,Tracy Burke,Head of AI Platform Engineering,tracy.burke@bengalurupublicc.com,+91-95177-73926,0,APAC,2026-05-05
+CNT-10013,ACC-1013,Cheyenne Horton,Director of Enterprise Storage,cheyenne.horton@dudleygroupbiola.com,1 845 115 4479,1,Americas,2026-03-27
+CNT-10146,ACC-1123,Shelly Alexander,Director of FinOps,shelly.alexander@wrightanalytics.com,(598) 564-2059,0,APAC,2026-01-16
+CNT-10144,UNKNOWN,Veronica Simpson,IT Procurement Manager,veronica.simpson@ryanplcsystems.com,91.97209.99347,0,APAC,2026-10-09
+CNT-10065,ACC-1065,Debra Christian,Director of FinOps,debra.christian@jones-younghealt.com,0091 9866882634,1,APAC,2026-06-19
+CNT-10077,ACC-1077,Erin Warner,VP of Information Security,erin.warner@ramosplccloudcor.com,6870021765,1,Americas,2026-02-18
+CNT-10125,ACC-1125,Tanya Kim,Chief Data Officer,tanya.kim@dickson-bradytec.com,(832) 856-9146,1,Americas,2026-01-30
+CNT-10213,ACC-1076,Allison Smith,Director of FinOps,allison.smith@wrightglobal.com,9122816064,0,APAC,2026-05-16
+CNT-10137,ACC-1137,Yvonne Burns,IT Procurement Manager,yvonne.burns@riveraanalytics.com,(456) 557-4313,1,Americas,2026-10-27
+CNT-10215,ACC-1078,Anthony Harmon,Director of FinOps,anthony.harmon@seattledefenseag.com,9851583281,0,Americas,2026-03-23
+CNT-10035,ACC-1035,Lindsey Walker,Director of Enterprise Storage,lindsey.walker@hoffmanholdings.com,+31.5787.298259,1,EMEA,2026-03-25
+CNT-10190,ACC-1036,Ashley Hall,VP of Information Security,ashley.hall@rossanalytics.com,0033-189-141-1739,0,EMEA,2026-05-15
+CNT-10187,ACC-1049,Richard Smith,Director of Enterprise Storage,richard.smith@georgegroupanaly.com,+41 6033 230982,0,EMEA,2026-07-07
+CNT-10046,ACC-1046,Matthew Harrington,Cloud Architect,matthew.harrington@harrellllchealth.com,,1,Americas,2026-07-23
+CNT-10211,ACC-1116,  SCOTT THOMAS ,Chief Data Officer,  SCOTT.THOMAS@WALSHLLCFINANCIA.COM ,1 983 863 8406,0,Americas,2026-08-02
+CNT-10122,ACC-1122,Kimberly Gutierrez,Head of AI Platform Engineering,kimberly.gutierrez@nolanandsonsglob.com,,1,Americas,2026-07-07
+CNT-10039,ACC-1039,Alyssa Long,VP of Cloud Infrastructure,alyssa.long@carlson-cruztech.com,+1-756-263-6897,1,Americas,2026-03-12
+CNT-10038,ACC-1038,John Anderson,VP of Cloud Infrastructure,john.anderson@burtonltdnetwork.com,+91-97289-62309,1,APAC,2026-04-08
+CNT-10051,ACC-1051,Lawrence Adkins,IT Procurement Manager,lawrence.adkins@allen-allencloud.com,0049-990-453-0174,1,EMEA,2026-07-27
+CNT-10207,ACC-1064,Dana Martinez,IT Procurement Manager,dana.martinez@jonesincnetworks.com,9547226984,0,APAC,2026-06-10
+CNT-10111,ACC-1111,Sara Johnston,Director of Enterprise Storage,sara.johnston@austincivicdataa.com,946.671.1684,1,Americas,2026-08-21
+CNT-10143,ACC-1011,Jasmin Alvarado,Director of FinOps,jasmin.alvarado@abbott-munozanal.com,+91 (929) 667-0662,0,APAC,2026-04-20
+CNT-10197,ACC-1012,Natalie Bautista,Chief Data Officer,natalie.bautista@blairplcglobal.com,9508993588,0,APAC,2026-02-18
+CNT-10070,ACC-1070,Spencer Haynes,Head of AI Platform Engineering,spencer.haynes@gomez-jenkinsclo.com,204.899.6423,1,Americas,2026-04-28
+CNT-10247,ACC-1089,Charles Schultz,VP of Information Security,charles.schultz@danielstechnolog.com,+49 2137 213865,0,EMEA,2026-03-24
+CNT-10059,ACC-1059,  JONATHAN PETERSON ,Director of Enterprise Storage,  JONATHAN.PETERSON@HARRISHEALTH.COM ,0091 9004786863,1,APAC,2026-08-24
+CNT-10222,ACC-1017,Theodore Jones Jr.,VP of Cloud Infrastructure,theodore.jones.jr.@torontodefenseag.com,1 158 144 9147,0,Americas,2026-07-22
+CNT-10234,ACC-1121,Laurie Hoffman,Director of FinOps,laurie.hoffman@nolan-flynndigit.com,0049-005-184-4989,0,EMEA,2026-07-12
+CNT-10034,ACC-1034,Jennifer Adkins,Cloud Architect,jennifer.adkins@bakerandsonstech.com,+31 5852 398680,1,EMEA,2026-01-20
+CNT-10147,ACC-1072,Joyce Bowen,VP of Cloud Infrastructure,joyce.bowen@dubaitransitagen.com,,0,EMEA,2026-04-23
+CNT-10242,ACC-1010,Sabrina Austin,Chief Data Officer,sabrina.austin@garcia-jameshold.com,+971 1729 806865,0,EMEA,2026-09-29
+CNT-10116,ACC-1116,Brandon Bailey MD,Chief Data Officer,brandon.bailey.md@walshllcfinancia.com,+1-103-712-9387,1,Americas,2026-01-05
+CNT-10238,ACC-1012,Kenneth Lewis,Director of Enterprise Storage,kenneth.lewis@blairplcglobal.com,+91 (992) 280-9202,0,APAC,2026-04-03
+CNT-10103,ACC-1103,  JESSICA STEPHENS ,Director of FinOps,,9282742257,1,APAC,2026-01-28
+CNT-10192,ACC-1004,  CONNIE BROWN ,Chief Data Officer,  CONNIE.BROWN@DAVISANDSONSANAL.COM ,1 197 218 1143,0,Americas,2026-06-01
+CNT-10258,ACC-1049, michael elliott ,Cloud Architect,,(41) 493 2966851,0,EMEA,2026-01-12
+CNT-10180,ACC-1086,  CARLOS RYAN ,Chief Data Officer,  CARLOS.RYAN@AUSTINTRANSITAGE.COM ,1 353 465 5494,0,Americas,2026-03-02
+CNT-10108,ACC-1108,Kathryn Snyder,Chief Data Officer,kathryn.snyder@dubaicivicdataag.com,00971-339-596-2923,1,EMEA,2026-01-31
+CNT-10208,ACC-1142,Andrea Hubbard,Head of AI Platform Engineering,andrea.hubbard@singaporecivicda.com,+1-339-452-2885,0,APAC,2026-06-30
+CNT-10229,ACC-1115,Jesse Perry,Cloud Architect,jesse.perry@williams-cookana.com,,0,APAC,2026-05-15
+CNT-10264,ACC-1143, kimberly nguyen ,Director of Enterprise Storage,,0041-100-996-8814,0,EMEA,2026-01-12
+CNT-10200,ACC-1021,Trevor Johnson,Director of FinOps,,+971 7971 775170,0,EMEA,2026-07-26
+CNT-10094,ACC-1094,Jeremy Dalton,Chief Data Officer,jeremy.dalton@sanchezholdings.com,1 438 889 9375,1,Americas,2026-08-26
+CNT-10088,ACC-0000,  ANTHONY EVERETT ,IT Procurement Manager,  ANTHONY.EVERETT@NOVAKPLCBIOLABS.COM ,0049-065-965-7569,1,EMEA,2026-06-03
+CNT-10202,ACC-1094,  ARIANA JENNINGS ,VP of Cloud Infrastructure,  ARIANA.JENNINGS@SANCHEZHOLDINGS.COM ,+1-375-899-7571,0,Americas,2026-12-04
+CNT-10121,ACC-1121,Jose Travis,IT Procurement Manager,jose.travis@nolan-flynndigit.com,(49) 389 8364037,1,EMEA,2026-02-27
+CNT-10069,ACC-1069,Daniel Salinas,IT Procurement Manager,daniel.salinas@lee-davisholding.com,1 587 717 5355,1,Americas,2026-01-24
+CNT-10061,ACC-1061,Madison Poole,VP of Cloud Infrastructure,madison.poole@walkerllctechnol.com,+1-790-306-7383,1,Americas,2026-03-13
+CNT-10068,ACC-1068,  ALLEN ROSALES ,Head of AI Platform Engineering,  ALLEN.ROSALES@JOHNSTONTECHNOLO.COM ,+31.9363.854678,1,EMEA,2026-06-07
+CNT-10141,ACC-1141,Cynthia Rowe,Head of AI Platform Engineering,cynthia.rowe@joyceholdings.com,91.97121.00323,1,APAC,2026-07-10
+CNT-10048,ACC-1048,Alex Hernandez,Director of FinOps,alex.hernandez@ryanplcsystems.com,0091 9874315274,1,APAC,2026-01-08
+CNT-10067,ACC-1067,  JOHN BISHOP ,Head of AI Platform Engineering,  JOHN.BISHOP@ZURICHCIVICDATAA.COM ,+41 9837 354033,1,EMEA,2026-09-03
+CNT-10157,ACC-1027,Stephanie Williams,Chief Data Officer,stephanie.williams@gray-mayoanalyti.com,1 526 218 1599,0,Americas,2026-01-16
+CNT-10093,ACC-1093,Courtney Mills,Chief Data Officer,courtney.mills@hensleytechnolog.com,+44 1352 909656,1,EMEA,2026-01-06
+CNT-10084,ACC-1084,Denise Mccann,Director of FinOps,denise.mccann@house-gloverclou.com,9886101581,1,APAC,2026-11-03
+CNT-10026,ACC-1026,Devon Flores,VP of Information Security,devon.flores@reidsystems.com,1 907 844 7364,1,Americas,2026-02-07
+CNT-10149,ACC-1037,Wayne Morgan,Head of AI Platform Engineering,wayne.morgan@snyderdigital.com,0091 9842701039,0,APAC,2026-01-11
+CNT-10098,ACC-1098,  BENJAMIN SMITH ,Director of FinOps,  BENJAMIN.SMITH@EVANSANALYTICS.COM ,3622660937,1,Americas,2026-08-08
+CNT-10054,ACC-1054,Tina Sanders,Chief Data Officer,tina.sanders@spenceplcdigital.com,1 088 398 2258,1,Americas,2026-03-01
+CNT-10173,ACC-1089,  TANNER MITCHELL DDS ,Director of Enterprise Storage,  TANNER.MITCHELL.DDS@DANIELSTECHNOLOG.COM ,0049-414-060-2933,0,EMEA,2026-12-13
+CNT-10257,ACC-1092, parker cain ,VP of Cloud Infrastructure,,373.145.3038,0,Americas,2026-01-12
+CNT-10003,ACC-1003,  ELIZABETH KELLEY ,VP of Information Security,  ELIZABETH.KELLEY@MCCLAINFINANCIAL.COM ,153.051.5220,1,Americas,2026-08-30
+CNT-10177,ACC-1084,Maria Parker,IT Procurement Manager,maria.parker@house-gloverclou.com,0091 9432830965,0,APAC,2026-01-14
+CNT-10251,ACC-1069, daniel salinas ,IT Procurement Manager,,1 587 717 5355,0,Americas,2026-01-12
+CNT-10255,ACC-1079, megan le ,IT Procurement Manager,,(33) 665 7437489,0,EMEA,2026-01-12
+CNT-10133,ACC-1133,  KATIE SUAREZ ,IT Procurement Manager,,(949) 375-9738,1,Americas,2026-03-19
+CNT-10179,ACC-1122,Edward Burgess,Cloud Architect,edward.burgess@nolanandsonsglob.com,8428241724,0,Americas,2026-04-04
+CNT-10031,ACC-1031,Melissa Gates,Head of AI Platform Engineering,melissa.gates@bengalurupublicc.com,+91-95004-79748,1,APAC,2026-02-25
+CNT-10266,ACC-1053, alexander collins ,VP of Information Security,,878.339.1878,0,APAC,2026-01-12
+CNT-10045,ACC-1045,Joshua Cooke,VP of Information Security,joshua.cooke@bakerfinancialgr.com,0031-571-208-2677,1,EMEA,2026-05-28
+CNT-10199,ACC-1043,Brett Burns,Chief Data Officer,brett.burns@rodriguez-graham.com,(971) 753 5408386,0,EMEA,2026-05-01
+CNT-10176,ACC-1027,Sara Fuller,VP of Cloud Infrastructure,sara.fuller@gray-mayoanalyti.com,858.994.4171,0,Americas,2026-05-22
+CNT-10221,ACC-1059,James Parks,IT Procurement Manager,james.parks@harrishealth.com,+91-96766-50618,0,APAC,2026-11-25
+CNT-10101,ACC-1101,Michael Bradshaw,Cloud Architect,michael.bradshaw@anderson-baileyc.com,(792) 499-1251,1,Americas,2026-06-06
+CNT-10089,ACC-1089,Rodney Morales,Cloud Architect,rodney.morales@danielstechnolog.com,0049-937-526-5479,1,EMEA,2026-06-16
+CNT-10129,,Susan Murray MD,Director of FinOps,susan.murray.md@shieldsglobal.com,+91-92524-19138,1,APAC,2026-01-23
+CNT-10009,ACC-1009,Robert Potter,Chief Data Officer,robert.potter@hendersondigital.com,(952) 058-5277,1,APAC,2026-03-11
+CNT-10139,ACC-1139,Kimberly Gibson,IT Procurement Manager,kimberly.gibson@johnson-carlsonc.com,(741) 124-9035,1,Americas,2026-02-16
+CNT-10123,ACC-1123,Isaiah Avila,Director of Enterprise Storage,isaiah.avila@wrightanalytics.com,1 710 910 4300,1,APAC,2026-09-17
+CNT-10109,ACC-1109,Andrew Reynolds,Cloud Architect,andrew.reynolds@newtonandsonsclo.com,8498254494,1,Americas,2026-12-14
+CNT-10205,ACC-1032,  JORDAN BATES ,Director of FinOps,  JORDAN.BATES@WALTERGLOBAL.COM ,7982708086,0,Americas,2026-09-05
+CNT-10135,ACC-1135,Timothy Romero,Head of AI Platform Engineering,timothy.romero@rasmussenllcbiol.com,670.241.0386,1,Americas,2026-08-23
+CNT-10014,ACC-1014,David Douglas Jr.,Director of FinOps,david.douglas.jr.@arnoldltdbiolabs.com,+91 (970) 596-4016,1,APAC,2026-09-20
+CNT-10033,ACC-1033,Paul Castaneda,IT Procurement Manager,paul.castaneda@wilkerson-daysys.com,+1-168-784-9912,1,Americas,2026-07-21
+CNT-10246,ACC-1102,Sergio Knight,Head of AI Platform Engineering,sergio.knight@hyderabadtransit.com,+91 (988) 725-8874,0,APAC,2026-10-23
+CNT-10193,ACC-1068,Susan Turner,Director of FinOps,susan.turner@johnstontechnolo.com,+31 0120 455611,0,EMEA,2026-01-05
+CNT-10057,ACC-1057,  LINDSAY MARTINEZ ,Cloud Architect,  LINDSAY.MARTINEZ@MARTINNETWORKS.COM ,1 180 170 4622,1,Americas,2026-07-11
+CNT-10102,ACC-1102,Lori Guerrero,Chief Data Officer,,91.95286.69296,1,APAC,2026-04-06
+CNT-10072,ACC-1072,Nathan Freeman,Director of Enterprise Storage,nathan.freeman@dubaitransitagen.com,(971) 872 8080100,1,EMEA,2026-03-12
+CNT-10131,ACC-1131,Denise Davenport,Head of AI Platform Engineering,denise.davenport@gonzalezgroupsys.com,0044-654-195-1802,1,EMEA,2026-09-22
+CNT-10235,ACC-1097,Bryan Gomez,Cloud Architect,bryan.gomez@edwardsdigital.com,1 918 463 8655,0,Americas,2026-09-04
+CNT-10196,ACC-1146,Brandy Chavez,Director of FinOps,brandy.chavez@mcdanielfinancia.com,1 296 590 2771,0,Americas,2026-08-14
+CNT-10047,ACC-1047,Nicole Herring,Director of FinOps,nicole.herring@romeronetworks.com,(971) 240 0499154,1,EMEA,2026-11-25
+CNT-10126,ACC-1126,Barbara Dudley,Head of AI Platform Engineering,barbara.dudley@hancockandsonssy.com,+91-96179-90421,1,APAC,2026-03-12
+CNT-10071,ACC-1071,Adam Vaughan,VP of Information Security,,+91 (937) 854-7772,1,APAC,2026-03-28
+CNT-10223,ACC-1008,Ana Hill,Director of FinOps,ana.hill@blakeandsonsheal.com,+1-283-268-4245,0,Americas,2026-10-11
+CNT-10148,ACC-1148,Matthew Moore,VP of Information Security,matthew.moore@mccalltechnologi.com,5223955905,0,Americas,2026-10-16
+CNT-10249,ACC-1010,Glen Wood,VP of Information Security,glen.wood@garcia-jameshold.com,00971-698-490-2770,0,EMEA,2026-12-03
+CNT-10226,ACC-1119,Michael Farrell,Chief Data Officer,michael.farrell@mckeenetworks.com,(414) 139-7552,0,APAC,2026-02-21
+CNT-10230,ACC-1020,Jeffery Ortega,Chief Data Officer,jeffery.ortega@galloway-wyattdi.com,080.996.9308,0,Americas,2026-10-06
+CNT-10127,ACC-1127,Cynthia Moore,VP of Cloud Infrastructure,cynthia.moore@johnson-doyletec.com,+1-275-884-2524,1,Americas,2026-01-16
+CNT-10081,ACC-1081,  DR. WILLIAM WARREN ,VP of Information Security,  DR..WILLIAM.WARREN@RUSSELLGROUPHEAL.COM ,,1,EMEA,2026-12-15
+CNT-10159,ACC-1073,Joseph Knight,IT Procurement Manager,joseph.knight@powellllctechnol.com,+1-310-698-7205,0,Americas,2026-08-07
+CNT-10096,ACC-1096,Theresa Clark,Director of FinOps,theresa.clark@donovan-harrisgl.com,+91 (987) 571-7751,1,APAC,2026-01-23
+CNT-10124,ACC-1124,  OLIVIA HARRIS ,IT Procurement Manager,  OLIVIA.HARRIS@HENSONCLOUDCORP.COM ,+91-96661-88924,1,APAC,2026-06-08
+CNT-10218,ACC-1066,Theresa Williams,IT Procurement Manager,theresa.williams@washingtonholdin.com,+33.0858.877043,0,EMEA,2026-09-21
+CNT-10022,ACC-1022,Stephanie Manning,Chief Data Officer,stephanie.manning@flowerscloudcorp.com,7785289226,1,Americas,2026-01-29
+CNT-10004,ACC-1004,Dustin Jordan,Director of Enterprise Storage,,7790104328,1,Americas,2026-09-28
+CNT-10253,UNKNOWN, allison hickman ,Head of AI Platform Engineering,,0091 9659916247,0,APAC,2026-01-12
+CNT-10041,ACC-1041,Joel Williams,IT Procurement Manager,,(973) 348-4344,1,Americas,2026-09-08
+CNT-10062,ACC-1062,Jessica Gross,IT Procurement Manager,jessica.gross@chapmanandsonsgl.com,0091 9959953428,1,APAC,2026-07-31
+CNT-10055,ACC-1055,Angela Vaughn,Head of AI Platform Engineering,angela.vaughn@andersongroupdig.com,(33) 971 8707286,1,EMEA,2026-10-16
+CNT-10080,ACC-1080,Cathy Robinson,Cloud Architect,cathy.robinson@novakandsonsclou.com,621.850.1631,1,Americas,2026-11-06
+CNT-10183,ACC-1046,Dr. Paul Morgan,Cloud Architect,dr..paul.morgan@harrellllchealth.com,(007) 432-9271,0,Americas,2026-11-11
+CNT-10128,ACC-1128,Kristen Davis,Cloud Architect,kristen.davis@patton-jenkinsho.com,648.149.1778,1,Americas,2026-01-29
+CNT-10104,ACC-1104,Susan Serrano,Cloud Architect,,91.97236.88767,1,APAC,2026-08-16
+CNT-10118,ACC-1118,Donna Landry,IT Procurement Manager,donna.landry@pattersonglobal.com,(31) 262 2189092,1,EMEA,2026-06-29

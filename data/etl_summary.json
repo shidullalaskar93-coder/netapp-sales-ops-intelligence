@@ -1,0 +1,20 @@
+{
+  "run_timestamp": "2026-12-22T13:30:06",
+  "db_path": "C:\\Users\\Administrator\\Desktop\\antigravity work place\\NetApp-Style Sales Operations & Revenue Intelligence Suite\\netapp-sales-ops-intelligence\\data\\sales_ops.db",
+  "table_counts": {
+    "accounts": 150,
+    "sales_reps": 15,
+    "contacts": 249,
+    "orders": 715,
+    "expenses_and_labor": 216,
+    "customer_inquiries": 440,
+    "schedules_appointments": 320,
+    "etl_audit_log": 12
+  },
+  "hygiene_totals": {
+    "issues_found": 445,
+    "records_fixed": 356,
+    "records_dropped": 27,
+    "records_flagged": 241
+  }
+}

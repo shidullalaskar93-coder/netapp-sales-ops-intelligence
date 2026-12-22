@@ -1,0 +1,321 @@
+appointment_id,account_id,rep_id,contact_id,meeting_type,scheduled_date,duration_minutes,status,region,outcome_notes
+APT-0001,ACC-1104,REP-13,CNT-10104,AI Workload Discovery,2026-05-22,90,Cancelled,APAC,Consolidated into QBR review
+APT-0002,ACC-1107,REP-14,CNT-10216,Executive Briefing,2026-08-31,45,Completed,APAC,Progressed to technical POC
+APT-0003,ACC-1081,REP-07,CNT-10228,Executive Briefing,2026-07-31,60,Cancelled,EMEA,Consolidated into QBR review
+APT-0004,ACC-1048,REP-13,CNT-10048,Cloud Architecture Review,2026-06-10,60,No-Show,APAC,Follow-up outreach scheduled via Sales Ops
+APT-0005,ACC-1125,REP-06,CNT-10125,Executive Briefing,2026-10-08,45,Completed,Americas,Progressed to technical POC
+APT-0006,ACC-1128,REP-03,CNT-10128,QBR,2026-07-02,45,Completed,Americas,Progressed to technical POC
+APT-0007,ACC-1071,REP-14,CNT-10071,Product Demo,2026-03-05,90,Completed,APAC,Confirmed FY2027 budget expansion
+APT-0008,ACC-1025,REP-11,CNT-10025,Product Demo,2026-08-26,90,Completed,EMEA,Confirmed FY2027 budget expansion
+APT-0009,ACC-1098,REP-06,CNT-10098,AI Workload Discovery,2026-05-28,45,Completed,Americas,Progressed to technical POC
+APT-0010,ACC-1060,REP-11,CNT-10060,Renewal Review,2026-10-02,90,Completed,EMEA,Aligned on multicloud migration roadmap
+APT-0011,ACC-1009,REP-14,CNT-10009,Cloud Architecture Review,2026-02-21,30,Cancelled,APAC,Consolidated into QBR review
+APT-0012,ACC-1102,REP-14,CNT-10161,Executive Briefing,2026-12-03,45,Rescheduled,APAC,Stakeholder conflict; moved to next sprint
+APT-0013,ACC-1038,REP-15,CNT-10165,AI Workload Discovery,2026-06-09,90,Completed,APAC,Progressed to technical POC
+APT-0014,ACC-1064,REP-15,CNT-10064,Product Demo,2026-02-21,90,Completed,APAC,Progressed to technical POC
+APT-0015,ACC-1059,REP-13,CNT-10163,Cloud Architecture Review,2026-12-24,30,Scheduled,APAC,Agenda distributed; awaiting architecture diagram
+APT-0016,ACC-1131,REP-11,CNT-10131,QBR,2026-02-11,30,Completed,EMEA,Progressed to technical POC
+APT-0017,ACC-1135,REP-01,CNT-10150,Renewal Review,2026-02-24,30,Rescheduled,Americas,Stakeholder conflict; moved to next sprint
+APT-0018,ACC-1129,REP-15,CNT-10164,Renewal Review,2026-02-23,45,No-Show,APAC,Follow-up outreach scheduled via Sales Ops
+APT-0019,ACC-1143,REP-07,CNT-10264,QBR,2026-02-20,90,Completed,EMEA,Aligned on multicloud migration roadmap
+APT-0020,ACC-1006,REP-12,CNT-10006,QBR,2026-04-16,45,Cancelled,APAC,Consolidated into QBR review
+APT-0021,ACC-1035,REP-07,CNT-10035,Product Demo,2026-03-27,90,Completed,EMEA,Progressed to technical POC
+APT-0022,ACC-1089,REP-11,CNT-10247,Renewal Review,2026-04-27,30,Completed,EMEA,Executive sponsor approved security review
+APT-0023,ACC-1145,REP-01,,Cloud Architecture Review,2026-11-12,45,Completed,Americas,Confirmed FY2027 budget expansion
+APT-0024,ACC-1131,REP-10,CNT-10131,Executive Briefing,2026-09-04,45,Completed,EMEA,Executive sponsor approved security review
+APT-0025,ACC-1061,REP-01,CNT-10061,Executive Briefing,2026-08-03,30,Completed,Americas,Confirmed FY2027 budget expansion
+APT-0026,ACC-1129,REP-12,CNT-10164,AI Workload Discovery,2026-06-30,30,Completed,APAC,Progressed to technical POC
+APT-0027,ACC-1073,REP-06,CNT-10227,Cloud Architecture Review,2026-04-10,45,Rescheduled,Americas,Stakeholder conflict; moved to next sprint
+APT-0028,ACC-1053,REP-12,CNT-10174,Renewal Review,2026-10-27,90,Completed,APAC,Aligned on multicloud migration roadmap
+APT-0029,ACC-1065,REP-15,CNT-10065,Renewal Review,2026-01-11,60,Completed,APAC,Progressed to technical POC
+APT-0030,ACC-1027,REP-02,CNT-10176,Cloud Architecture Review,2026-07-06,30,Completed,Americas,Aligned on multicloud migration roadmap
+APT-0031,ACC-1026,REP-04,CNT-10026,Executive Briefing,2026-03-16,90,Completed,Americas,Progressed to technical POC
+APT-0032,ACC-1111,REP-01,CNT-10111,Cloud Architecture Review,2026-09-25,60,Rescheduled,Americas,Stakeholder conflict; moved to next sprint
+APT-0033,ACC-1035,REP-11,CNT-10035,AI Workload Discovery,2026-10-23,60,Completed,EMEA,Progressed to technical POC
+APT-0034,ACC-1004,REP-03,CNT-10254,Executive Briefing,2026-08-06,30,Completed,Americas,Aligned on multicloud migration roadmap
+APT-0035,ACC-1011,REP-13,CNT-10011,Renewal Review,2026-07-08,90,No-Show,APAC,Follow-up outreach scheduled via Sales Ops
+APT-0036,ACC-1129,REP-15,CNT-10164,Cloud Architecture Review,2026-07-26,45,Completed,APAC,Aligned on multicloud migration roadmap
+APT-0037,ACC-1022,REP-01,CNT-10219,Executive Briefing,2026-06-16,60,Completed,Americas,Executive sponsor approved security review
+APT-0038,ACC-1032,REP-04,CNT-10205,Cloud Architecture Review,2026-03-04,60,Completed,Americas,Aligned on multicloud migration roadmap
+APT-0039,ACC-1038,REP-13,CNT-10165,QBR,2026-08-18,30,No-Show,APAC,Follow-up outreach scheduled via Sales Ops
+APT-0040,ACC-1113,REP-05,CNT-10113,QBR,2026-09-17,60,Completed,Americas,Confirmed FY2027 budget expansion
+APT-0041,ACC-1013,REP-06,CNT-10013,Renewal Review,2026-03-24,30,Completed,Americas,Confirmed FY2027 budget expansion
+APT-0042,ACC-1086,REP-04,CNT-10180,Renewal Review,2026-05-24,90,Completed,Americas,Confirmed FY2027 budget expansion
+APT-0043,ACC-1018,REP-04,CNT-10018,Executive Briefing,2026-01-14,90,Completed,Americas,Progressed to technical POC
+APT-0044,ACC-1074,REP-06,CNT-10074,Cloud Architecture Review,2026-09-30,90,Cancelled,Americas,Consolidated into QBR review
+APT-0045,ACC-1139,REP-03,CNT-10139,Cloud Architecture Review,2026-04-27,90,Completed,Americas,Aligned on multicloud migration roadmap
+APT-0046,ACC-1076,REP-14,CNT-10213,Executive Briefing,2026-12-10,45,Completed,APAC,Confirmed FY2027 budget expansion
+APT-0047,ACC-1117,REP-06,CNT-10117,Cloud Architecture Review,2026-03-17,60,No-Show,Americas,Follow-up outreach scheduled via Sales Ops
+APT-0048,ACC-1087,REP-09,CNT-10087,Renewal Review,2026-01-06,45,Completed,EMEA,Confirmed FY2027 budget expansion
+APT-0049,ACC-1021,REP-08,CNT-10200,Renewal Review,2026-04-17,90,Completed,EMEA,Executive sponsor approved security review
+APT-0050,ACC-1079,REP-11,CNT-10175,Renewal Review,2026-04-22,90,No-Show,EMEA,Follow-up outreach scheduled via Sales Ops
+APT-0051,ACC-1007,REP-03,CNT-10007,Cloud Architecture Review,2026-10-30,30,Completed,Americas,Aligned on multicloud migration roadmap
+APT-0052,ACC-1064,REP-14,CNT-10064,Product Demo,2026-06-27,45,Rescheduled,APAC,Stakeholder conflict; moved to next sprint
+APT-0053,ACC-1125,REP-06,CNT-10125,Renewal Review,2026-06-17,90,Completed,Americas,Aligned on multicloud migration roadmap
+APT-0054,ACC-1084,REP-13,CNT-10177,Product Demo,2026-07-30,90,Completed,APAC,Executive sponsor approved security review
+APT-0055,ACC-1072,REP-09,CNT-10072,Executive Briefing,2026-03-23,30,Completed,EMEA,Confirmed FY2027 budget expansion
+APT-0056,ACC-1124,REP-14,CNT-10124,Renewal Review,2026-04-03,45,Completed,APAC,Executive sponsor approved security review
+APT-0057,ACC-1045,REP-07,CNT-10045,Cloud Architecture Review,2026-03-31,90,Cancelled,EMEA,Consolidated into QBR review
+APT-0058,ACC-1019,REP-04,CNT-10220,Renewal Review,2026-11-30,30,No-Show,Americas,Follow-up outreach scheduled via Sales Ops
+APT-0059,ACC-1039,REP-01,CNT-10039,AI Workload Discovery,2026-03-22,60,Completed,Americas,Progressed to technical POC
+APT-0060,ACC-1120,REP-05,CNT-10120,Executive Briefing,2026-01-17,90,Completed,Americas,Progressed to technical POC
+APT-0061,ACC-1040,REP-02,CNT-10040,AI Workload Discovery,2026-04-03,30,Rescheduled,Americas,Stakeholder conflict; moved to next sprint
+APT-0062,ACC-1071,REP-13,CNT-10071,Executive Briefing,2026-05-18,30,Completed,APAC,Executive sponsor approved security review
+APT-0063,ACC-1021,REP-10,CNT-10200,Executive Briefing,2026-01-10,90,Cancelled,EMEA,Consolidated into QBR review
+APT-0064,ACC-1010,REP-09,CNT-10010,Cloud Architecture Review,2026-01-17,45,Completed,EMEA,Confirmed FY2027 budget expansion
+APT-0065,ACC-1133,REP-02,CNT-10256,Cloud Architecture Review,2026-05-24,30,Completed,Americas,Executive sponsor approved security review
+APT-0066,ACC-1078,REP-04,CNT-10215,Executive Briefing,2026-05-04,45,No-Show,Americas,Follow-up outreach scheduled via Sales Ops
+APT-0067,ACC-1084,REP-14,CNT-10084,AI Workload Discovery,2026-03-22,60,No-Show,APAC,Follow-up outreach scheduled via Sales Ops
+APT-0068,ACC-1050,REP-11,CNT-10050,Cloud Architecture Review,2026-03-07,90,Completed,EMEA,Confirmed FY2027 budget expansion
+APT-0069,ACC-1025,REP-08,CNT-10025,Product Demo,2026-07-18,30,Completed,EMEA,Aligned on multicloud migration roadmap
+APT-0070,ACC-1136,REP-15,CNT-10136,Product Demo,2026-03-06,90,Rescheduled,APAC,Stakeholder conflict; moved to next sprint
+APT-0071,ACC-1097,REP-02,CNT-10097,QBR,2026-03-27,60,Completed,Americas,Confirmed FY2027 budget expansion
+APT-0072,ACC-1055,REP-11,CNT-10055,Executive Briefing,2026-01-12,90,Completed,EMEA,Aligned on multicloud migration roadmap
+APT-0073,ACC-1105,REP-15,CNT-10245,Executive Briefing,2026-07-31,45,Rescheduled,APAC,Stakeholder conflict; moved to next sprint
+APT-0074,ACC-1034,REP-11,CNT-10214,Cloud Architecture Review,2026-11-01,30,Completed,EMEA,Aligned on multicloud migration roadmap
+APT-0075,ACC-1076,REP-13,CNT-10213,AI Workload Discovery,2026-05-24,30,Completed,APAC,Confirmed FY2027 budget expansion
+APT-0076,ACC-1033,REP-03,CNT-10033,Executive Briefing,2026-05-07,45,Completed,Americas,Confirmed FY2027 budget expansion
+APT-0077,ACC-1013,REP-02,CNT-10013,QBR,2026-11-30,30,Rescheduled,Americas,Stakeholder conflict; moved to next sprint
+APT-0078,ACC-1050,REP-09,CNT-10050,Product Demo,2026-06-18,30,Rescheduled,EMEA,Stakeholder conflict; moved to next sprint
+APT-0079,ACC-1141,REP-14,CNT-10141,Cloud Architecture Review,2026-11-16,45,Completed,APAC,Confirmed FY2027 budget expansion
+APT-0080,ACC-1070,REP-04,CNT-10070,Executive Briefing,2026-10-31,30,Completed,Americas,Aligned on multicloud migration roadmap
+APT-0081,ACC-1112,REP-08,CNT-10152,QBR,2026-03-06,60,Rescheduled,EMEA,Stakeholder conflict; moved to next sprint
+APT-0082,ACC-1017,REP-04,CNT-10186,AI Workload Discovery,2026-11-03,45,Completed,Americas,Progressed to technical POC
+APT-0083,ACC-1070,REP-04,CNT-10070,Renewal Review,2026-04-12,60,Completed,Americas,Aligned on multicloud migration roadmap
+APT-0084,ACC-1018,REP-01,CNT-10155,QBR,2026-04-04,30,Completed,Americas,Confirmed FY2027 budget expansion
+APT-0085,ACC-1096,REP-12,CNT-10096,Executive Briefing,2026-04-03,45,Completed,APAC,Progressed to technical POC
+APT-0086,ACC-1050,REP-10,CNT-10050,QBR,2026-08-05,90,Rescheduled,EMEA,Stakeholder conflict; moved to next sprint
+APT-0087,ACC-1145,REP-06,,Executive Briefing,2026-07-24,45,Completed,Americas,Progressed to technical POC
+APT-0088,ACC-1106,REP-12,CNT-10106,AI Workload Discovery,2026-04-28,45,Completed,APAC,Aligned on multicloud migration roadmap
+APT-0089,ACC-1029,REP-03,CNT-10029,Executive Briefing,2026-04-08,30,Completed,Americas,Aligned on multicloud migration roadmap
+APT-0090,ACC-1072,REP-09,CNT-10147,Cloud Architecture Review,2026-06-12,45,Completed,EMEA,Progressed to technical POC
+APT-0091,ACC-1034,REP-09,CNT-10214,AI Workload Discovery,2026-12-08,90,Rescheduled,EMEA,Stakeholder conflict; moved to next sprint
+APT-0092,ACC-1110,REP-13,CNT-10110,Cloud Architecture Review,2026-08-27,60,Completed,APAC,Aligned on multicloud migration roadmap
+APT-0093,ACC-1048,REP-12,CNT-10048,QBR,2026-12-29,60,Scheduled,APAC,Agenda distributed; awaiting architecture diagram
+APT-0094,ACC-1001,REP-09,CNT-10001,Renewal Review,2026-09-10,90,Completed,EMEA,Confirmed FY2027 budget expansion
+APT-0095,ACC-1064,REP-13,CNT-10207,AI Workload Discovery,2026-07-01,30,Completed,APAC,Confirmed FY2027 budget expansion
+APT-0096,ACC-1086,REP-04,CNT-10180,QBR,2026-01-30,60,No-Show,Americas,Follow-up outreach scheduled via Sales Ops
+APT-0097,ACC-1126,REP-13,CNT-10126,Renewal Review,2026-12-25,90,Scheduled,APAC,Agenda distributed; awaiting architecture diagram
+APT-0098,ACC-1040,REP-01,CNT-10040,Product Demo,2026-07-23,45,Completed,Americas,Aligned on multicloud migration roadmap
+APT-0099,ACC-1057,REP-06,CNT-10057,AI Workload Discovery,2026-07-11,90,Completed,Americas,Confirmed FY2027 budget expansion
+APT-0100,ACC-1045,REP-08,CNT-10045,AI Workload Discovery,2026-01-05,45,Rescheduled,EMEA,Stakeholder conflict; moved to next sprint
+APT-0101,ACC-1149,REP-10,,QBR,2026-03-28,90,Rescheduled,EMEA,Stakeholder conflict; moved to next sprint
+APT-0102,ACC-1047,REP-11,CNT-10047,Executive Briefing,2026-04-03,45,Completed,EMEA,Confirmed FY2027 budget expansion
+APT-0103,ACC-1078,REP-01,CNT-10215,AI Workload Discovery,2026-10-19,30,Completed,Americas,Progressed to technical POC
+APT-0104,ACC-1150,REP-10,,Product Demo,2026-07-21,90,Completed,EMEA,Progressed to technical POC
+APT-0105,ACC-1120,REP-01,CNT-10120,Executive Briefing,2026-06-25,60,Rescheduled,Americas,Stakeholder conflict; moved to next sprint
+APT-0106,ACC-1018,REP-04,CNT-10155,Product Demo,2026-11-28,45,Completed,Americas,Progressed to technical POC
+APT-0107,ACC-1020,REP-05,CNT-10020,Cloud Architecture Review,2026-05-06,45,Completed,Americas,Confirmed FY2027 budget expansion
+APT-0108,ACC-1134,REP-01,CNT-10166,Executive Briefing,2026-10-31,30,Completed,Americas,Executive sponsor approved security review
+APT-0109,ACC-1124,REP-13,CNT-10124,QBR,2026-09-06,90,Completed,APAC,Aligned on multicloud migration roadmap
+APT-0110,ACC-1125,REP-01,CNT-10125,Renewal Review,2026-08-12,60,No-Show,Americas,Follow-up outreach scheduled via Sales Ops
+APT-0111,ACC-1079,REP-07,CNT-10175,Renewal Review,2026-10-21,45,Completed,EMEA,Confirmed FY2027 budget expansion
+APT-0112,ACC-1022,REP-04,CNT-10022,Cloud Architecture Review,2026-12-04,30,Completed,Americas,Confirmed FY2027 budget expansion
+APT-0113,ACC-1059,REP-15,CNT-10163,AI Workload Discovery,2026-01-07,60,Completed,APAC,Aligned on multicloud migration roadmap
+APT-0114,ACC-1087,REP-09,CNT-10087,Renewal Review,2026-04-13,60,Completed,EMEA,Aligned on multicloud migration roadmap
+APT-0115,ACC-1075,REP-12,CNT-10075,Renewal Review,2026-08-24,90,Completed,APAC,Aligned on multicloud migration roadmap
+APT-0116,ACC-1085,REP-07,CNT-10085,QBR,2026-12-21,60,Completed,EMEA,Confirmed FY2027 budget expansion
+APT-0117,ACC-1010,REP-09,CNT-10249,QBR,2026-02-05,30,Completed,EMEA,Executive sponsor approved security review
+APT-0118,ACC-1022,REP-04,CNT-10219,Cloud Architecture Review,2026-03-30,30,Completed,Americas,Confirmed FY2027 budget expansion
+APT-0119,ACC-1058,REP-04,CNT-10058,Executive Briefing,2026-05-17,90,Rescheduled,Americas,Stakeholder conflict; moved to next sprint
+APT-0120,ACC-1101,REP-04,CNT-10101,Renewal Review,2026-04-11,60,Completed,Americas,Executive sponsor approved security review
+APT-0121,ACC-1001,REP-08,CNT-10001,QBR,2026-05-31,45,Rescheduled,EMEA,Stakeholder conflict; moved to next sprint
+APT-0122,ACC-1042,REP-15,CNT-10042,Cloud Architecture Review,2026-05-24,45,Completed,APAC,Executive sponsor approved security review
+APT-0123,ACC-1060,REP-07,CNT-10060,Cloud Architecture Review,2026-01-02,60,Completed,EMEA,Aligned on multicloud migration roadmap
+APT-0124,ACC-1060,REP-08,CNT-10060,Cloud Architecture Review,2026-07-20,60,Completed,EMEA,Progressed to technical POC
+APT-0125,ACC-1011,REP-13,CNT-10143,Product Demo,2026-10-01,90,Completed,APAC,Progressed to technical POC
+APT-0126,ACC-1122,REP-06,CNT-10122,AI Workload Discovery,2026-05-31,60,Completed,Americas,Aligned on multicloud migration roadmap
+APT-0127,ACC-1015,REP-04,CNT-10015,Renewal Review,2026-02-12,60,Completed,Americas,Executive sponsor approved security review
+APT-0128,ACC-1125,REP-04,CNT-10125,Cloud Architecture Review,2026-12-14,90,No-Show,Americas,Follow-up outreach scheduled via Sales Ops
+APT-0129,ACC-1090,REP-06,CNT-10090,AI Workload Discovery,2026-09-23,30,Completed,Americas,Progressed to technical POC
+APT-0130,ACC-1135,REP-06,CNT-10150,Executive Briefing,2026-10-23,60,Rescheduled,Americas,Stakeholder conflict; moved to next sprint
+APT-0131,ACC-1133,REP-06,CNT-10133,Cloud Architecture Review,2026-01-11,60,Completed,Americas,Executive sponsor approved security review
+APT-0132,ACC-1106,REP-12,CNT-10106,Cloud Architecture Review,2026-01-19,90,Completed,APAC,Aligned on multicloud migration roadmap
+APT-0133,ACC-1141,REP-13,CNT-10141,Product Demo,2026-01-14,90,Completed,APAC,Confirmed FY2027 budget expansion
+APT-0134,ACC-1120,REP-04,CNT-10120,Cloud Architecture Review,2026-10-08,45,Cancelled,Americas,Consolidated into QBR review
+APT-0135,ACC-1135,REP-05,CNT-10135,AI Workload Discovery,2026-02-11,90,Completed,Americas,Executive sponsor approved security review
+APT-0136,ACC-1144,REP-03,CNT-10209,Cloud Architecture Review,2026-07-18,90,Completed,Americas,Confirmed FY2027 budget expansion
+APT-0137,ACC-1039,REP-06,CNT-10039,QBR,2026-07-24,60,Completed,Americas,Progressed to technical POC
+APT-0138,ACC-1076,REP-13,CNT-10213,Executive Briefing,2026-03-02,60,Completed,APAC,Executive sponsor approved security review
+APT-0139,ACC-1014,REP-15,CNT-10014,Renewal Review,2026-08-15,45,Completed,APAC,Confirmed FY2027 budget expansion
+APT-0140,ACC-1014,REP-15,CNT-10182,Product Demo,2026-10-23,30,Cancelled,APAC,Consolidated into QBR review
+APT-0141,ACC-1040,REP-05,CNT-10040,AI Workload Discovery,2026-12-11,45,Cancelled,Americas,Consolidated into QBR review
+APT-0142,ACC-1032,REP-04,CNT-10205,Cloud Architecture Review,2026-04-15,90,Rescheduled,Americas,Stakeholder conflict; moved to next sprint
+APT-0143,ACC-1001,REP-11,CNT-10001,Cloud Architecture Review,2026-06-07,90,Completed,EMEA,Aligned on multicloud migration roadmap
+APT-0144,ACC-1054,REP-06,CNT-10054,Cloud Architecture Review,2026-02-14,60,Completed,Americas,Aligned on multicloud migration roadmap
+APT-0145,ACC-1149,REP-11,,QBR,2026-12-21,60,Completed,EMEA,Executive sponsor approved security review
+APT-0146,ACC-1082,REP-11,CNT-10082,AI Workload Discovery,2026-02-02,90,Completed,EMEA,Confirmed FY2027 budget expansion
+APT-0147,ACC-1074,REP-05,CNT-10074,AI Workload Discovery,2026-05-20,60,Completed,Americas,Confirmed FY2027 budget expansion
+APT-0148,ACC-1048,REP-12,CNT-10048,Renewal Review,2026-10-03,30,Completed,APAC,Executive sponsor approved security review
+APT-0149,ACC-1150,REP-09,,Executive Briefing,2026-12-06,60,Completed,EMEA,Progressed to technical POC
+APT-0150,ACC-1073,REP-05,CNT-10073,QBR,2026-12-01,30,Completed,Americas,Confirmed FY2027 budget expansion
+APT-0151,ACC-1011,REP-12,CNT-10143,Cloud Architecture Review,2026-01-28,90,Cancelled,APAC,Consolidated into QBR review
+APT-0152,ACC-1015,REP-02,CNT-10015,Executive Briefing,2026-09-20,30,Completed,Americas,Executive sponsor approved security review
+APT-0153,ACC-1032,REP-05,CNT-10032,AI Workload Discovery,2026-11-04,45,Cancelled,Americas,Consolidated into QBR review
+APT-0154,ACC-1124,REP-14,CNT-10124,Renewal Review,2026-12-05,45,Rescheduled,APAC,Stakeholder conflict; moved to next sprint
+APT-0155,ACC-1056,REP-15,CNT-10056,AI Workload Discovery,2026-02-15,30,Completed,APAC,Executive sponsor approved security review
+APT-0156,ACC-1038,REP-15,CNT-10165,Renewal Review,2026-03-29,90,Rescheduled,APAC,Stakeholder conflict; moved to next sprint
+APT-0157,ACC-1008,REP-05,CNT-10008,Executive Briefing,2026-01-09,90,Completed,Americas,Progressed to technical POC
+APT-0158,ACC-1045,REP-10,CNT-10045,QBR,2026-12-11,60,No-Show,EMEA,Follow-up outreach scheduled via Sales Ops
+APT-0159,ACC-1114,REP-06,CNT-10114,AI Workload Discovery,2026-11-25,90,Completed,Americas,Progressed to technical POC
+APT-0160,ACC-1004,REP-06,CNT-10004,Product Demo,2026-06-01,45,Rescheduled,Americas,Stakeholder conflict; moved to next sprint
+APT-0161,ACC-1113,REP-02,CNT-10113,Executive Briefing,2026-11-02,45,Completed,Americas,Confirmed FY2027 budget expansion
+APT-0162,ACC-1051,REP-07,CNT-10051,AI Workload Discovery,2026-10-10,90,No-Show,EMEA,Follow-up outreach scheduled via Sales Ops
+APT-0163,ACC-1012,REP-13,CNT-10238,Renewal Review,2026-07-12,30,Completed,APAC,Confirmed FY2027 budget expansion
+APT-0164,ACC-1075,REP-13,CNT-10075,Product Demo,2026-06-12,60,Completed,APAC,Progressed to technical POC
+APT-0165,ACC-1058,REP-06,CNT-10058,Executive Briefing,2026-05-11,90,Completed,Americas,Aligned on multicloud migration roadmap
+APT-0166,ACC-1071,REP-12,CNT-10071,QBR,2026-07-24,45,Rescheduled,APAC,Stakeholder conflict; moved to next sprint
+APT-0167,ACC-1132,REP-04,,QBR,2026-05-08,90,Completed,Americas,Executive sponsor approved security review
+APT-0168,ACC-1052,REP-02,CNT-10261,Renewal Review,2026-08-08,90,Completed,Americas,Executive sponsor approved security review
+APT-0169,ACC-1019,REP-02,CNT-10220,Renewal Review,2026-10-25,45,Completed,Americas,Confirmed FY2027 budget expansion
+APT-0170,ACC-1065,REP-13,CNT-10065,Renewal Review,2026-04-05,45,Completed,APAC,Progressed to technical POC
+APT-0171,ACC-1117,REP-01,CNT-10117,Cloud Architecture Review,2026-10-19,45,Completed,Americas,Aligned on multicloud migration roadmap
+APT-0172,ACC-1032,REP-05,CNT-10032,AI Workload Discovery,2026-04-21,90,Completed,Americas,Executive sponsor approved security review
+APT-0173,ACC-1089,REP-10,CNT-10173,Renewal Review,2026-11-09,30,Completed,EMEA,Aligned on multicloud migration roadmap
+APT-0174,ACC-1073,REP-05,CNT-10073,QBR,2026-01-26,45,Completed,Americas,Progressed to technical POC
+APT-0175,ACC-1147,REP-06,,AI Workload Discovery,2026-04-08,30,Cancelled,Americas,Consolidated into QBR review
+APT-0176,ACC-1104,REP-12,CNT-10104,QBR,2026-01-03,60,No-Show,APAC,Follow-up outreach scheduled via Sales Ops
+APT-0177,ACC-1089,REP-10,CNT-10247,Executive Briefing,2026-11-12,60,Completed,EMEA,Confirmed FY2027 budget expansion
+APT-0178,ACC-1075,REP-12,CNT-10075,Cloud Architecture Review,2026-06-03,90,Completed,APAC,Aligned on multicloud migration roadmap
+APT-0179,ACC-1135,REP-02,CNT-10150,Renewal Review,2026-10-30,60,Completed,Americas,Executive sponsor approved security review
+APT-0180,ACC-1029,REP-03,CNT-10029,Product Demo,2026-06-18,45,Completed,Americas,Progressed to technical POC
+APT-0181,ACC-1050,REP-09,CNT-10050,Renewal Review,2026-01-16,90,Completed,EMEA,Executive sponsor approved security review
+APT-0182,ACC-1034,REP-11,CNT-10034,Renewal Review,2026-10-14,45,No-Show,EMEA,Follow-up outreach scheduled via Sales Ops
+APT-0183,ACC-1081,REP-10,CNT-10081,Executive Briefing,2026-03-09,90,No-Show,EMEA,Follow-up outreach scheduled via Sales Ops
+APT-0184,ACC-1003,REP-04,CNT-10003,AI Workload Discovery,2026-07-29,90,Completed,Americas,Aligned on multicloud migration roadmap
+APT-0185,ACC-1048,REP-14,CNT-10048,QBR,2026-06-08,90,Completed,APAC,Aligned on multicloud migration roadmap
+APT-0186,ACC-1033,REP-03,CNT-10033,Renewal Review,2026-02-07,60,Completed,Americas,Executive sponsor approved security review
+APT-0187,ACC-1015,REP-04,CNT-10015,Cloud Architecture Review,2026-09-11,30,Completed,Americas,Executive sponsor approved security review
+APT-0188,ACC-1100,REP-12,CNT-10248,AI Workload Discovery,2026-08-03,45,Completed,APAC,Progressed to technical POC
+APT-0189,ACC-1097,REP-05,CNT-10235,Executive Briefing,2026-10-26,45,Completed,Americas,Executive sponsor approved security review
+APT-0190,ACC-1133,REP-01,CNT-10239,QBR,2026-06-02,60,Completed,Americas,Aligned on multicloud migration roadmap
+APT-0191,ACC-1075,REP-12,CNT-10075,Renewal Review,2026-09-10,90,Completed,APAC,Confirmed FY2027 budget expansion
+APT-0192,ACC-1084,REP-12,CNT-10084,Renewal Review,2026-12-21,60,Rescheduled,APAC,Stakeholder conflict; moved to next sprint
+APT-0193,ACC-1142,REP-12,CNT-10208,Product Demo,2026-11-19,60,Completed,APAC,Progressed to technical POC
+APT-0194,ACC-1051,REP-08,CNT-10051,Renewal Review,2026-02-10,45,Completed,EMEA,Aligned on multicloud migration roadmap
+APT-0195,ACC-1019,REP-05,CNT-10220,QBR,2026-09-18,30,Completed,Americas,Progressed to technical POC
+APT-0196,ACC-1132,REP-03,,AI Workload Discovery,2026-05-19,90,Completed,Americas,Aligned on multicloud migration roadmap
+APT-0197,ACC-1026,REP-04,CNT-10026,Renewal Review,2026-11-28,30,Completed,Americas,Progressed to technical POC
+APT-0198,ACC-1070,REP-01,CNT-10070,Executive Briefing,2026-06-13,60,No-Show,Americas,Follow-up outreach scheduled via Sales Ops
+APT-0199,ACC-1064,REP-13,CNT-10064,Executive Briefing,2026-02-11,45,Rescheduled,APAC,Stakeholder conflict; moved to next sprint
+APT-0200,ACC-1033,REP-06,CNT-10033,AI Workload Discovery,2026-05-03,90,Completed,Americas,Aligned on multicloud migration roadmap
+APT-0201,ACC-1002,REP-10,CNT-10002,Cloud Architecture Review,2026-03-19,60,Completed,EMEA,Progressed to technical POC
+APT-0202,ACC-1103,REP-14,CNT-10103,AI Workload Discovery,2026-12-30,45,Scheduled,APAC,Agenda distributed; awaiting architecture diagram
+APT-0203,ACC-1072,REP-10,CNT-10147,Cloud Architecture Review,2026-04-13,90,Completed,EMEA,Aligned on multicloud migration roadmap
+APT-0204,ACC-1005,REP-05,CNT-10005,AI Workload Discovery,2026-08-10,90,Completed,Americas,Progressed to technical POC
+APT-0205,ACC-1010,REP-07,CNT-10010,Product Demo,2026-10-04,60,Rescheduled,EMEA,Stakeholder conflict; moved to next sprint
+APT-0206,ACC-1052,REP-06,CNT-10261,Executive Briefing,2026-07-19,60,Completed,Americas,Aligned on multicloud migration roadmap
+APT-0207,ACC-1118,REP-07,CNT-10118,Cloud Architecture Review,2026-03-25,45,Rescheduled,EMEA,Stakeholder conflict; moved to next sprint
+APT-0208,ACC-1120,REP-01,CNT-10120,Product Demo,2026-08-21,45,Rescheduled,Americas,Stakeholder conflict; moved to next sprint
+APT-0209,ACC-1058,REP-05,CNT-10058,Renewal Review,2026-12-14,60,Completed,Americas,Aligned on multicloud migration roadmap
+APT-0210,ACC-1066,REP-10,CNT-10066,Product Demo,2026-09-30,45,Completed,EMEA,Confirmed FY2027 budget expansion
+APT-0211,ACC-1018,REP-03,CNT-10155,AI Workload Discovery,2026-02-07,60,Rescheduled,Americas,Stakeholder conflict; moved to next sprint
+APT-0212,ACC-1085,REP-10,CNT-10085,Renewal Review,2026-07-28,45,Completed,EMEA,Confirmed FY2027 budget expansion
+APT-0213,ACC-1114,REP-01,CNT-10114,Cloud Architecture Review,2026-04-29,90,Cancelled,Americas,Consolidated into QBR review
+APT-0214,ACC-1067,REP-07,CNT-10067,AI Workload Discovery,2026-07-11,90,Completed,EMEA,Progressed to technical POC
+APT-0215,ACC-1116,REP-05,CNT-10116,Executive Briefing,2026-01-25,90,Completed,Americas,Confirmed FY2027 budget expansion
+APT-0216,ACC-1117,REP-02,CNT-10117,Cloud Architecture Review,2026-01-05,30,Completed,Americas,Executive sponsor approved security review
+APT-0217,ACC-1004,REP-05,CNT-10004,Cloud Architecture Review,2026-10-28,30,Completed,Americas,Progressed to technical POC
+APT-0218,ACC-1012,REP-13,CNT-10238,Cloud Architecture Review,2026-01-15,30,Completed,APAC,Aligned on multicloud migration roadmap
+APT-0219,ACC-1052,REP-04,CNT-10052,AI Workload Discovery,2026-10-19,60,Completed,Americas,Confirmed FY2027 budget expansion
+APT-0220,ACC-1136,REP-13,CNT-10136,Product Demo,2026-01-22,90,Completed,APAC,Progressed to technical POC
+APT-0221,ACC-1134,REP-03,CNT-10191,QBR,2026-06-01,60,Completed,Americas,Confirmed FY2027 budget expansion
+APT-0222,ACC-1080,REP-06,CNT-10080,QBR,2026-12-22,45,Completed,Americas,Progressed to technical POC
+APT-0223,ACC-1005,REP-06,CNT-10005,QBR,2026-10-08,60,Completed,Americas,Confirmed FY2027 budget expansion
+APT-0224,ACC-1080,REP-03,CNT-10080,Cloud Architecture Review,2026-07-27,60,Completed,Americas,Confirmed FY2027 budget expansion
+APT-0225,ACC-1140,REP-01,CNT-10140,Renewal Review,2026-12-25,90,Scheduled,Americas,Agenda distributed; awaiting architecture diagram
+APT-0226,ACC-1122,REP-01,CNT-10179,Renewal Review,2026-03-13,30,Completed,Americas,Executive sponsor approved security review
+APT-0227,ACC-1132,REP-06,,Renewal Review,2026-03-20,30,Rescheduled,Americas,Stakeholder conflict; moved to next sprint
+APT-0228,ACC-1018,REP-03,CNT-10155,Cloud Architecture Review,2026-01-14,30,Completed,Americas,Progressed to technical POC
+APT-0229,ACC-1149,REP-07,,Executive Briefing,2026-08-05,60,Completed,EMEA,Executive sponsor approved security review
+APT-0230,ACC-1147,REP-04,,Cloud Architecture Review,2026-10-20,45,Completed,Americas,Aligned on multicloud migration roadmap
+APT-0231,ACC-1054,REP-02,CNT-10054,QBR,2026-06-07,30,Completed,Americas,Executive sponsor approved security review
+APT-0232,ACC-1102,REP-13,CNT-10161,Product Demo,2026-12-15,90,Rescheduled,APAC,Stakeholder conflict; moved to next sprint
+APT-0233,ACC-1133,REP-01,CNT-10250,Product Demo,2026-11-26,90,Cancelled,Americas,Consolidated into QBR review
+APT-0234,ACC-1076,REP-15,CNT-10213,Executive Briefing,2026-08-08,45,Completed,APAC,Confirmed FY2027 budget expansion
+APT-0235,ACC-1142,REP-15,CNT-10208,Renewal Review,2026-11-18,90,Completed,APAC,Progressed to technical POC
+APT-0236,ACC-1134,REP-01,CNT-10166,Product Demo,2026-05-05,90,Cancelled,Americas,Consolidated into QBR review
+APT-0237,ACC-1031,REP-14,CNT-10237,Executive Briefing,2026-01-04,45,Rescheduled,APAC,Stakeholder conflict; moved to next sprint
+APT-0238,ACC-1111,REP-04,CNT-10158,Cloud Architecture Review,2026-05-04,90,Completed,Americas,Confirmed FY2027 budget expansion
+APT-0239,ACC-1042,REP-13,CNT-10042,Cloud Architecture Review,2026-05-29,45,Completed,APAC,Aligned on multicloud migration roadmap
+APT-0240,ACC-1033,REP-04,CNT-10033,AI Workload Discovery,2026-07-12,45,Completed,Americas,Aligned on multicloud migration roadmap
+APT-0241,ACC-1135,REP-02,CNT-10150,QBR,2026-04-25,45,Completed,Americas,Progressed to technical POC
+APT-0242,ACC-1041,REP-01,CNT-10041,Executive Briefing,2026-05-09,30,Completed,Americas,Executive sponsor approved security review
+APT-0243,ACC-1050,REP-08,CNT-10050,QBR,2026-05-31,90,Completed,EMEA,Progressed to technical POC
+APT-0244,ACC-1108,REP-08,CNT-10108,QBR,2026-12-11,30,Completed,EMEA,Aligned on multicloud migration roadmap
+APT-0245,ACC-1096,REP-13,CNT-10096,Renewal Review,2026-01-30,60,No-Show,APAC,Follow-up outreach scheduled via Sales Ops
+APT-0246,ACC-1138,REP-11,CNT-10138,Cloud Architecture Review,2026-04-14,30,Completed,EMEA,Progressed to technical POC
+APT-0247,ACC-1117,REP-03,CNT-10195,Cloud Architecture Review,2026-04-20,90,Completed,Americas,Confirmed FY2027 budget expansion
+APT-0248,ACC-1119,REP-15,CNT-10226,Executive Briefing,2026-08-28,90,Completed,APAC,Progressed to technical POC
+APT-0249,ACC-1104,REP-14,CNT-10104,Renewal Review,2026-01-15,30,Cancelled,APAC,Consolidated into QBR review
+APT-0250,ACC-1016,REP-08,CNT-10016,QBR,2026-01-18,45,Completed,EMEA,Aligned on multicloud migration roadmap
+APT-0251,ACC-1080,REP-01,CNT-10080,Product Demo,2026-11-24,60,Completed,Americas,Progressed to technical POC
+APT-0252,ACC-1140,REP-03,CNT-10156,Renewal Review,2026-12-12,90,Completed,Americas,Aligned on multicloud migration roadmap
+APT-0253,ACC-1087,REP-10,CNT-10087,Executive Briefing,2026-03-12,90,Completed,EMEA,Confirmed FY2027 budget expansion
+APT-0254,ACC-1013,REP-02,CNT-10013,Product Demo,2026-04-08,60,Rescheduled,Americas,Stakeholder conflict; moved to next sprint
+APT-0255,ACC-1065,REP-15,CNT-10065,QBR,2026-05-25,60,Completed,APAC,Executive sponsor approved security review
+APT-0256,ACC-1049,REP-07,CNT-10049,AI Workload Discovery,2026-10-28,90,Completed,EMEA,Aligned on multicloud migration roadmap
+APT-0257,ACC-1142,REP-12,CNT-10208,AI Workload Discovery,2026-11-03,90,No-Show,APAC,Follow-up outreach scheduled via Sales Ops
+APT-0258,ACC-1143,REP-09,CNT-10264,AI Workload Discovery,2026-01-08,45,No-Show,EMEA,Follow-up outreach scheduled via Sales Ops
+APT-0259,ACC-1106,REP-14,CNT-10240,Cloud Architecture Review,2026-03-07,60,Completed,APAC,Executive sponsor approved security review
+APT-0260,ACC-1023,REP-02,CNT-10023,Executive Briefing,2026-12-05,60,No-Show,Americas,Follow-up outreach scheduled via Sales Ops
+APT-0261,ACC-1072,REP-08,CNT-10072,Executive Briefing,2026-01-09,45,Completed,EMEA,Executive sponsor approved security review
+APT-0262,ACC-1033,REP-02,CNT-10033,Product Demo,2026-10-30,60,Cancelled,Americas,Consolidated into QBR review
+APT-0263,ACC-1033,REP-03,CNT-10033,Product Demo,2026-08-25,90,Rescheduled,Americas,Stakeholder conflict; moved to next sprint
+APT-0264,ACC-1123,REP-13,CNT-10145,Product Demo,2026-04-15,90,Completed,APAC,Progressed to technical POC
+APT-0265,ACC-1086,REP-01,CNT-10180,Product Demo,2026-09-25,30,Completed,Americas,Confirmed FY2027 budget expansion
+APT-0266,ACC-1055,REP-11,CNT-10055,Product Demo,2026-07-25,60,Completed,EMEA,Executive sponsor approved security review
+APT-0267,ACC-1095,REP-05,CNT-10095,QBR,2026-12-18,90,Completed,Americas,Confirmed FY2027 budget expansion
+APT-0268,ACC-1126,REP-13,CNT-10169,Renewal Review,2026-11-14,45,Rescheduled,APAC,Stakeholder conflict; moved to next sprint
+APT-0269,ACC-1027,REP-01,CNT-10176,Cloud Architecture Review,2026-01-31,90,Completed,Americas,Progressed to technical POC
+APT-0270,ACC-1028,REP-01,CNT-10204,QBR,2026-08-03,90,Completed,Americas,Executive sponsor approved security review
+APT-0271,ACC-1096,REP-15,CNT-10096,QBR,2026-06-15,90,Completed,APAC,Aligned on multicloud migration roadmap
+APT-0272,ACC-1040,REP-03,CNT-10040,Executive Briefing,2026-08-09,30,Completed,Americas,Executive sponsor approved security review
+APT-0273,ACC-1072,REP-11,CNT-10072,QBR,2026-09-29,30,Rescheduled,EMEA,Stakeholder conflict; moved to next sprint
+APT-0274,ACC-1114,REP-03,CNT-10114,Cloud Architecture Review,2026-06-16,60,Completed,Americas,Aligned on multicloud migration roadmap
+APT-0275,ACC-1145,REP-05,,QBR,2026-11-10,30,Completed,Americas,Confirmed FY2027 budget expansion
+APT-0276,ACC-1059,REP-13,CNT-10221,Renewal Review,2026-07-28,30,No-Show,APAC,Follow-up outreach scheduled via Sales Ops
+APT-0277,ACC-1115,REP-12,CNT-10115,Cloud Architecture Review,2026-08-20,90,Completed,APAC,Confirmed FY2027 budget expansion
+APT-0278,ACC-1090,REP-03,CNT-10090,Renewal Review,2026-04-19,30,Completed,Americas,Confirmed FY2027 budget expansion
+APT-0279,ACC-1097,REP-06,CNT-10241,AI Workload Discovery,2026-10-04,45,Completed,Americas,Progressed to technical POC
+APT-0280,ACC-1071,REP-12,CNT-10071,Executive Briefing,2026-05-18,90,Completed,APAC,Progressed to technical POC
+APT-0281,ACC-1115,REP-15,CNT-10229,QBR,2026-03-11,45,Rescheduled,APAC,Stakeholder conflict; moved to next sprint
+APT-0282,ACC-1111,REP-04,CNT-10111,QBR,2026-05-19,60,Completed,Americas,Progressed to technical POC
+APT-0283,ACC-1079,REP-10,CNT-10255,AI Workload Discovery,2026-09-09,30,Completed,EMEA,Aligned on multicloud migration roadmap
+APT-0284,ACC-1149,REP-08,,Executive Briefing,2026-10-21,60,Completed,EMEA,Progressed to technical POC
+APT-0285,ACC-1128,REP-01,CNT-10178,Cloud Architecture Review,2026-11-12,30,Completed,Americas,Confirmed FY2027 budget expansion
+APT-0286,ACC-1100,REP-13,CNT-10100,Executive Briefing,2026-09-24,90,Completed,APAC,Confirmed FY2027 budget expansion
+APT-0287,ACC-1048,REP-12,CNT-10048,Renewal Review,2026-02-19,90,Completed,APAC,Executive sponsor approved security review
+APT-0288,ACC-1128,REP-04,CNT-10259,Executive Briefing,2026-11-09,60,Completed,Americas,Progressed to technical POC
+APT-0289,ACC-1087,REP-09,CNT-10087,AI Workload Discovery,2026-04-14,45,Completed,EMEA,Aligned on multicloud migration roadmap
+APT-0290,ACC-1124,REP-15,CNT-10124,Cloud Architecture Review,2026-02-24,45,Completed,APAC,Confirmed FY2027 budget expansion
+APT-0291,ACC-1127,REP-01,CNT-10127,AI Workload Discovery,2026-10-08,60,Completed,Americas,Confirmed FY2027 budget expansion
+APT-0292,ACC-1091,REP-09,CNT-10091,Renewal Review,2026-02-20,45,Rescheduled,EMEA,Stakeholder conflict; moved to next sprint
+APT-0293,ACC-1041,REP-05,CNT-10041,Product Demo,2026-12-03,30,Cancelled,Americas,Consolidated into QBR review
+APT-0294,ACC-1147,REP-01,,Cloud Architecture Review,2026-08-28,60,Completed,Americas,Confirmed FY2027 budget expansion
+APT-0295,ACC-1102,REP-14,CNT-10102,AI Workload Discovery,2026-06-09,30,Completed,APAC,Executive sponsor approved security review
+APT-0296,ACC-1064,REP-13,CNT-10207,Renewal Review,2026-03-15,30,Completed,APAC,Executive sponsor approved security review
+APT-0297,ACC-1131,REP-07,CNT-10131,Product Demo,2026-03-29,30,Completed,EMEA,Progressed to technical POC
+APT-0298,ACC-1087,REP-09,CNT-10087,Renewal Review,2026-10-05,30,Completed,EMEA,Aligned on multicloud migration roadmap
+APT-0299,ACC-1107,REP-14,CNT-10216,Renewal Review,2026-02-06,90,Completed,APAC,Executive sponsor approved security review
+APT-0300,ACC-1052,REP-05,CNT-10261,Product Demo,2026-10-06,30,Completed,Americas,Executive sponsor approved security review
+APT-0301,ACC-1110,REP-12,CNT-10110,Renewal Review,2026-10-26,30,Completed,APAC,Aligned on multicloud migration roadmap
+APT-0302,ACC-1116,REP-02,CNT-10116,QBR,2026-10-09,90,Completed,Americas,Executive sponsor approved security review
+APT-0303,ACC-1005,REP-02,CNT-10005,Executive Briefing,2026-12-17,45,Completed,Americas,Confirmed FY2027 budget expansion
+APT-0304,ACC-1034,REP-08,CNT-10214,AI Workload Discovery,2026-11-20,30,Rescheduled,EMEA,Stakeholder conflict; moved to next sprint
+APT-0305,ACC-1118,REP-11,CNT-10118,Product Demo,2026-03-21,90,Cancelled,EMEA,Consolidated into QBR review
+APT-0306,ACC-1036,REP-07,CNT-10190,Renewal Review,2026-09-08,90,Completed,EMEA,Progressed to technical POC
+APT-0307,ACC-1012,REP-15,CNT-10238,Cloud Architecture Review,2026-03-09,45,Completed,APAC,Executive sponsor approved security review
+APT-0308,ACC-1050,REP-08,CNT-10050,AI Workload Discovery,2026-12-28,90,Scheduled,EMEA,Agenda distributed; awaiting architecture diagram
+APT-0309,ACC-1089,REP-07,CNT-10247,Renewal Review,2026-06-11,60,Completed,EMEA,Executive sponsor approved security review
+APT-0310,ACC-1085,REP-11,CNT-10085,Product Demo,2026-04-08,90,Completed,EMEA,Progressed to technical POC
+APT-0311,ACC-1107,REP-13,CNT-10107,Product Demo,2026-03-29,45,Rescheduled,APAC,Stakeholder conflict; moved to next sprint
+APT-0312,ACC-1098,REP-06,CNT-10189,QBR,2026-12-15,90,Rescheduled,Americas,Stakeholder conflict; moved to next sprint
+APT-0313,ACC-1022,REP-05,CNT-10022,Product Demo,2026-11-13,45,Completed,Americas,Aligned on multicloud migration roadmap
+APT-0314,ACC-1060,REP-09,CNT-10060,AI Workload Discovery,2026-06-09,45,Completed,EMEA,Progressed to technical POC
+APT-0315,ACC-1076,REP-12,CNT-10213,Product Demo,2026-09-05,30,Cancelled,APAC,Consolidated into QBR review
+APT-0316,ACC-1084,REP-12,CNT-10084,Renewal Review,2026-07-25,30,Completed,APAC,Aligned on multicloud migration roadmap
+APT-0317,ACC-1083,REP-11,CNT-10083,Renewal Review,2026-01-20,90,Completed,EMEA,Executive sponsor approved security review
+APT-0318,ACC-1043,REP-08,CNT-10199,Renewal Review,2026-11-18,60,Completed,EMEA,Aligned on multicloud migration roadmap
+APT-0319,ACC-1135,REP-05,CNT-10135,Cloud Architecture Review,2026-01-13,90,No-Show,Americas,Follow-up outreach scheduled via Sales Ops
+APT-0320,ACC-1009,REP-12,CNT-10009,AI Workload Discovery,2026-04-22,60,Cancelled,APAC,Consolidated into QBR review

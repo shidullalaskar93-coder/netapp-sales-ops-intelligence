@@ -1,0 +1,151 @@
+account_id,account_name,industry,segment,region,country,hub_city,annual_revenue_usd,cloud_primary,account_status,created_date,updated_at
+ACC-1001,Rodriguez Health,Telecommunications,Mid-Market,EMEA,United Kingdom,London,523690000.0,Hybrid / Multi-Cloud,Active,2021-10-13,2026-12-03T09:30:00
+ACC-1002,Doyle Ltd Health,Telecommunications,Enterprise,EMEA,United Kingdom,London,25607030000.0,Google Cloud,Active,2023-11-01,2026-12-18T09:30:00
+ACC-1003,Mcclain Financial Group,Financial Services,Mid-Market,Americas,Brazil,Sao Paulo,244510000.0,AWS,Active,2024-11-30,2026-12-11T09:30:00
+ACC-1004,Davis and Sons Analytics,Retail & E-Commerce,Enterprise,Americas,Canada,Toronto,33054140000.0,Azure,Prospect,2022-06-26,2026-12-13T09:30:00
+ACC-1005,Guzman Analytics,Retail & E-Commerce,Mid-Market,Americas,United States,Chicago,82080000.0,AWS,Active,2022-01-29,2026-12-10T09:30:00
+ACC-1006,Bengaluru Transit Agency,Government & Defense,Public Sector,APAC,India,Bengaluru,5024570000.0,AWS,Active,2022-07-24,2026-12-12T09:30:00
+ACC-1007,Gardner Analytics,Cloud & SaaS,Mid-Market,Americas,United States,Chicago,560390000.0,AWS,Active,2024-07-24,2026-12-13T09:30:00
+ACC-1008,Blake and Sons Health,Financial Services,Mid-Market,Americas,United States,Seattle,270820000.0,AWS,Active,2025-08-11,2026-12-07T09:30:00
+ACC-1009,Henderson Digital,Energy & Utilities,Enterprise,APAC,Singapore,Singapore,12507700000.0,AWS,Active,2024-08-09,2026-12-18T09:30:00
+ACC-1010,Garcia-James Holdings,Semiconductors & AI,Mid-Market,EMEA,UAE,Dubai,146830000.0,Azure,Churned,2022-03-26,2026-12-02T09:30:00
+ACC-1011,Abbott-Munoz Analytics,Semiconductors & AI,Mid-Market,APAC,India,Hyderabad,467120000.0,Azure,Active,2021-05-11,2026-12-09T09:30:00
+ACC-1012,Blair PLC Global,Cloud & SaaS,Mid-Market,APAC,India,Hyderabad,588020000.0,Azure,Active,2024-01-05,2026-12-10T09:30:00
+ACC-1013,Dudley Group BioLabs,Manufacturing & Auto,Enterprise,Americas,Brazil,Sao Paulo,41138150000.0,Hybrid / Multi-Cloud,Active,2025-04-10,2026-12-10T09:30:00
+ACC-1014,Arnold Ltd BioLabs,Healthcare & Life Sciences,Enterprise,APAC,India,Bengaluru,41397410000.0,Google Cloud,At Risk,2025-05-14,2026-12-16T09:30:00
+ACC-1015,Washington D.C. Federal Health Agency,Government & Defense,Public Sector,Americas,United States,Washington D.C.,5282700000.0,Hybrid / Multi-Cloud,Active,2022-05-06,2026-12-03T09:30:00
+ACC-1016,London Defense Agency,Government & Defense,Public Sector,EMEA,United Kingdom,London,3999330000.0,Hybrid / Multi-Cloud,Active,2025-04-18,2026-12-06T09:30:00
+ACC-1017,Toronto Defense Agency,Government & Defense,Public Sector,Americas,Canada,Toronto,1302770000.0,Azure,Active,2025-03-27,2026-12-12T09:30:00
+ACC-1018,Mcclure Technologies,Telecommunications,Enterprise,Americas,Brazil,Sao Paulo,25283330000.0,Google Cloud,Active,2022-11-24,2026-12-01T09:30:00
+ACC-1019,Williams and Sons Holdings,Financial Services,Enterprise,Americas,United States,San Jose,13108700000.0,Azure,Active,2021-05-26,2026-12-18T09:30:00
+ACC-1020,Galloway-Wyatt Digital,Energy & Utilities,Enterprise,Americas,Brazil,Sao Paulo,29927040000.0,Azure,Active,2022-01-25,2026-12-14T09:30:00
+ACC-1021,James Group Systems,Cloud & SaaS,Enterprise,EMEA,UAE,Dubai,36186190000.0,AWS,Active,2023-04-05,2026-12-07T09:30:00
+ACC-1022,Flowers Cloud Corp,Healthcare & Life Sciences,Enterprise,Americas,Brazil,Sao Paulo,41608340000.0,Azure,Active,2023-08-06,2026-12-18T09:30:00
+ACC-1023,San Jose Public Cloud Agency,Government & Defense,Public Sector,Americas,United States,San Jose,2950390000.0,Hybrid / Multi-Cloud,Active,2021-12-07,2026-12-02T09:30:00
+ACC-1024,San Jose Federal Health Agency,Government & Defense,Public Sector,Americas,United States,San Jose,1797270000.0,Google Cloud,Prospect,2025-05-25,2026-12-18T09:30:00
+ACC-1025,Adams Health,Manufacturing & Auto,Enterprise,EMEA,Netherlands,Amsterdam,24765030000.0,Google Cloud,Active,2021-04-30,2026-12-02T09:30:00
+ACC-1026,Reid Systems,Healthcare & Life Sciences,Enterprise,Americas,Brazil,Sao Paulo,9013460000.0,Google Cloud,Active,2023-11-07,2026-12-08T09:30:00
+ACC-1027,Gray-Mayo Analytics,Financial Services,Mid-Market,Americas,United States,Seattle,458570000.0,Azure,Active,2021-06-17,2026-12-09T09:30:00
+ACC-1028,Watts Financial Group,Semiconductors & AI,Enterprise,Americas,United States,Washington D.C.,21009330000.0,Hybrid / Multi-Cloud,Active,2024-10-07,2026-12-03T09:30:00
+ACC-1029,Perez Inc BioLabs,Telecommunications,Enterprise,Americas,United States,New York,16226190000.0,AWS,Active,2022-06-28,2026-12-08T09:30:00
+ACC-1030,Morales-Jones Analytics,Manufacturing & Auto,Enterprise,Americas,United States,Austin,1145780000.0,Hybrid / Multi-Cloud,Active,2025-07-11,2026-12-10T09:30:00
+ACC-1031,Bengaluru Public Cloud Agency,Government & Defense,Public Sector,APAC,India,Bengaluru,749370000.0,Azure,Active,2022-06-26,2026-12-09T09:30:00
+ACC-1032,Walter Global,Telecommunications,Mid-Market,Americas,United States,Seattle,403790000.0,AWS,Prospect,2024-07-22,2026-12-02T09:30:00
+ACC-1033,Wilkerson-Day Systems,Financial Services,Mid-Market,Americas,Canada,Toronto,495980000.0,AWS,Active,2022-11-15,2026-12-15T09:30:00
+ACC-1034,Baker and Sons Technologies,Cloud & SaaS,Mid-Market,EMEA,Netherlands,Amsterdam,431910000.0,Hybrid / Multi-Cloud,At Risk,2024-11-16,2026-12-19T09:30:00
+ACC-1035,Hoffman Holdings,Manufacturing & Auto,Enterprise,EMEA,Netherlands,Amsterdam,2563350000.0,Azure,Churned,2025-06-19,2026-12-08T09:30:00
+ACC-1036,Ross Analytics,Semiconductors & AI,Mid-Market,EMEA,France,Paris,700920000.0,Hybrid / Multi-Cloud,Active,2025-03-15,2026-12-06T09:30:00
+ACC-1037,Snyder Digital,Retail & E-Commerce,Enterprise,APAC,India,Hyderabad,33289540000.0,AWS,Active,2025-07-01,2026-12-06T09:30:00
+ACC-1038,Burton Ltd Networks,Financial Services,Enterprise,APAC,India,Bengaluru,41395570000.0,Azure,Active,2022-04-01,2026-12-08T09:30:00
+ACC-1039,Carlson-Cruz Technologies,Manufacturing & Auto,Enterprise,Americas,United States,Seattle,29153490000.0,Azure,Active,2025-05-03,2026-12-18T09:30:00
+ACC-1040,Ferrell Financial Group,Manufacturing & Auto,Enterprise,Americas,United States,San Jose,12533610000.0,AWS,Churned,2024-04-04,2026-12-14T09:30:00
+ACC-1041,Frazier Inc Digital,Cloud & SaaS,Enterprise,Americas,United States,Washington D.C.,2761880000.0,Azure,Active,2024-03-26,2026-12-17T09:30:00
+ACC-1042,Dyer Global,Cloud & SaaS,Enterprise,APAC,India,Bengaluru,30121730000.0,AWS,Active,2022-11-08,2026-12-10T09:30:00
+ACC-1043,Rodriguez-Graham Cloud Corp,Semiconductors & AI,Enterprise,EMEA,UAE,Dubai,19383730000.0,Hybrid / Multi-Cloud,Active,2024-02-10,2026-12-06T09:30:00
+ACC-1044,Smith-Bowen Cloud Corp,Financial Services,Enterprise,EMEA,France,Paris,35530540000.0,Google Cloud,Active,2022-08-11,2026-12-11T09:30:00
+ACC-1045,Baker Financial Group,Energy & Utilities,Mid-Market,EMEA,Netherlands,Amsterdam,410820000.0,Google Cloud,Active,2024-09-11,2026-12-11T09:30:00
+ACC-1046,Harrell LLC Health,Telecommunications,Mid-Market,Americas,United States,Seattle,221390000.0,Azure,Active,2021-10-29,2026-12-03T09:30:00
+ACC-1047,Romero Networks,Semiconductors & AI,Mid-Market,EMEA,UAE,Dubai,509240000.0,AWS,Active,2023-03-30,2026-12-04T09:30:00
+ACC-1048,Ryan PLC Systems,Energy & Utilities,Enterprise,APAC,India,Bengaluru,38296470000.0,Azure,Active,2024-02-16,2026-12-15T09:30:00
+ACC-1049,George Group Analytics,Energy & Utilities,Mid-Market,EMEA,Switzerland,Zurich,403340000.0,Hybrid / Multi-Cloud,Active,2025-07-28,2026-12-18T09:30:00
+ACC-1050,Rodriguez LLC Networks,Energy & Utilities,Mid-Market,EMEA,Germany,Munich,637900000.0,AWS,Active,2022-06-15,2026-12-17T09:30:00
+ACC-1051,Allen-Allen Cloud Corp,Cloud & SaaS,Enterprise,EMEA,Germany,Munich,14931160000.0,Azure,Active,2022-04-26,2026-12-05T09:30:00
+ACC-1052,Arroyo Technologies,Telecommunications,Mid-Market,Americas,Canada,Toronto,429830000.0,Azure,Active,2023-04-30,2026-12-07T09:30:00
+ACC-1053,Tokyo Defense Agency,Government & Defense,Public Sector,APAC,Japan,Tokyo,5298260000.0,Azure,Active,2024-11-25,2026-12-16T09:30:00
+ACC-1054,Spence PLC Digital,Semiconductors & AI,Enterprise,Americas,United States,Washington D.C.,24939050000.0,Google Cloud,Active,2024-01-08,2026-12-08T09:30:00
+ACC-1055,Anderson Group Digital,Financial Services,Enterprise,EMEA,France,Paris,36077890000.0,Google Cloud,Active,2022-11-20,2026-12-15T09:30:00
+ACC-1056,Hyderabad Defense Agency,Government & Defense,Public Sector,APAC,India,Hyderabad,613610000.0,Azure,Active,2024-03-01,2026-12-15T09:30:00
+ACC-1057,Martin Networks,Telecommunications,Enterprise,Americas,United States,Chicago,39680090000.0,AWS,Active,2022-11-01,2026-12-14T09:30:00
+ACC-1058,Hickman Ltd Holdings,Financial Services,Enterprise,Americas,United States,New York,35330500000.0,Google Cloud,Active,2022-04-05,2026-12-01T09:30:00
+ACC-1059,Harris Health,Healthcare & Life Sciences,Mid-Market,APAC,India,Bengaluru,130070000.0,Hybrid / Multi-Cloud,Active,2021-09-16,2026-12-15T09:30:00
+ACC-1060,Brooks Financial Group,Cloud & SaaS,Enterprise,EMEA,France,Paris,1934990000.0,Azure,Active,2022-09-30,2026-12-13T09:30:00
+ACC-1061,Walker LLC Technologies,Telecommunications,Enterprise,Americas,United States,Seattle,38382960000.0,Google Cloud,Active,2024-11-28,2026-12-04T09:30:00
+ACC-1062,Chapman and Sons Global,Semiconductors & AI,Enterprise,APAC,India,Hyderabad,29421410000.0,AWS,Active,2023-01-29,2026-12-14T09:30:00
+ACC-1063,Robinson Global,Retail & E-Commerce,Enterprise,APAC,India,Bengaluru,7562210000.0,AWS,Active,2025-08-25,2026-12-17T09:30:00
+ACC-1064,Jones Inc Networks,Energy & Utilities,Mid-Market,APAC,India,Mumbai,464730000.0,Azure,Prospect,2023-06-12,2026-12-08T09:30:00
+ACC-1065,Jones-Young Health,Energy & Utilities,Enterprise,APAC,India,Bengaluru,27776660000.0,Azure,Active,2025-03-17,2026-12-01T09:30:00
+ACC-1066,Washington Holdings,Telecommunications,Enterprise,EMEA,France,Paris,13160910000.0,Google Cloud,Active,2025-06-22,2026-12-09T09:30:00
+ACC-1067,Zurich Civic Data Agency,Government & Defense,Public Sector,EMEA,Switzerland,Zurich,2992840000.0,Google Cloud,Active,2022-05-10,2026-12-16T09:30:00
+ACC-1068,Johnston Technologies,Financial Services,Enterprise,EMEA,Netherlands,Amsterdam,31376990000.0,AWS,Active,2022-08-26,2026-12-19T09:30:00
+ACC-1069,Lee-Davis Holdings,Retail & E-Commerce,Enterprise,Americas,United States,Washington D.C.,14352740000.0,AWS,Active,2024-12-10,2026-12-07T09:30:00
+ACC-1070,Gomez-Jenkins Cloud Corp,Energy & Utilities,Enterprise,Americas,United States,Austin,34401190000.0,Google Cloud,Active,2025-01-23,2026-12-04T09:30:00
+ACC-1071,Brown Cloud Corp,Healthcare & Life Sciences,Enterprise,APAC,India,Mumbai,6394970000.0,AWS,Active,2021-01-29,2026-12-02T09:30:00
+ACC-1072,Dubai Transit Agency,Government & Defense,Public Sector,EMEA,UAE,Dubai,3495500000.0,Azure,Prospect,2021-07-30,2026-12-15T09:30:00
+ACC-1073,Powell LLC Technologies,Energy & Utilities,Enterprise,Americas,United States,San Jose,22535200000.0,Azure,Active,2025-08-11,2026-12-02T09:30:00
+ACC-1074,Wright and Sons Technologies,Telecommunications,Enterprise,Americas,United States,Chicago,27599240000.0,Hybrid / Multi-Cloud,Active,2024-02-17,2026-12-08T09:30:00
+ACC-1075,West Cloud Corp,Energy & Utilities,Enterprise,APAC,Japan,Tokyo,14297810000.0,Google Cloud,Churned,2024-04-20,2026-12-20T09:30:00
+ACC-1076,Wright Global,Government & Defense,Public Sector,APAC,India,Bengaluru,597380000.0,AWS,Active,2022-03-09,2026-12-18T09:30:00
+ACC-1077,Ramos PLC Cloud Corp,Energy & Utilities,Enterprise,Americas,United States,San Jose,32047450000.0,Google Cloud,Active,2021-03-08,2026-12-15T09:30:00
+ACC-1078,Seattle Defense Agency,Government & Defense,Public Sector,Americas,United States,Seattle,1283180000.0,AWS,Prospect,2024-09-16,2026-12-08T09:30:00
+ACC-1079,Williams PLC Systems,Cloud & SaaS,Mid-Market,EMEA,France,Paris,466530000.0,Hybrid / Multi-Cloud,Prospect,2021-12-06,2026-12-10T09:30:00
+ACC-1080,Novak and Sons Cloud Corp,Semiconductors & AI,Mid-Market,Americas,Brazil,Sao Paulo,356430000.0,Google Cloud,Active,2023-10-22,2026-12-14T09:30:00
+ACC-1081,Russell Group Health,Cloud & SaaS,Enterprise,EMEA,Switzerland,Zurich,26223800000.0,Hybrid / Multi-Cloud,Prospect,2024-10-12,2026-12-09T09:30:00
+ACC-1082,Hancock Inc Cloud Corp,Energy & Utilities,Enterprise,EMEA,Germany,Munich,20066120000.0,Hybrid / Multi-Cloud,Churned,2022-01-07,2026-12-03T09:30:00
+ACC-1083,Gray Group Financial Group,Cloud & SaaS,Enterprise,EMEA,Netherlands,Amsterdam,22699730000.0,Google Cloud,Active,2022-11-07,2026-12-13T09:30:00
+ACC-1084,House-Glover Cloud Corp,Retail & E-Commerce,Enterprise,APAC,India,Hyderabad,34946620000.0,Hybrid / Multi-Cloud,Active,2022-10-25,2026-12-01T09:30:00
+ACC-1085,Henderson-Bernard Health,Financial Services,Enterprise,EMEA,Switzerland,Zurich,34234790000.0,Google Cloud,Active,2023-11-28,2026-12-02T09:30:00
+ACC-1086,Austin Transit Agency,Government & Defense,Public Sector,Americas,United States,Austin,289750000.0,Google Cloud,Active,2024-12-01,2026-12-08T09:30:00
+ACC-1087,Stanley Technologies,Semiconductors & AI,Mid-Market,EMEA,France,Paris,689050000.0,Azure,Churned,2022-04-06,2026-12-04T09:30:00
+ACC-1088,Novak PLC BioLabs,Manufacturing & Auto,Enterprise,EMEA,Germany,Munich,37694800000.0,Hybrid / Multi-Cloud,Active,2024-12-15,2026-12-08T09:30:00
+ACC-1089,Daniels Technologies,Healthcare & Life Sciences,Enterprise,EMEA,Germany,Munich,38565030000.0,Azure,Active,2022-07-20,2026-12-17T09:30:00
+ACC-1090,Woods Analytics,Manufacturing & Auto,Enterprise,Americas,United States,San Jose,22442100000.0,AWS,Churned,2024-04-02,2026-12-18T09:30:00
+ACC-1091,Yu Inc Networks,Semiconductors & AI,Mid-Market,EMEA,France,Paris,736540000.0,AWS,Prospect,2022-10-22,2026-12-13T09:30:00
+ACC-1092,Jones Inc Digital,Energy & Utilities,Enterprise,Americas,Canada,Toronto,35823800000.0,Google Cloud,Churned,2023-03-02,2026-12-05T09:30:00
+ACC-1093,Hensley Technologies,Retail & E-Commerce,Enterprise,EMEA,United Kingdom,London,24047040000.0,Azure,Active,2025-09-27,2026-12-05T09:30:00
+ACC-1094,Sanchez Holdings,Manufacturing & Auto,Enterprise,Americas,United States,Austin,29522780000.0,Hybrid / Multi-Cloud,Active,2024-06-30,2026-12-18T09:30:00
+ACC-1095,Sandoval-Cunningham BioLabs,Energy & Utilities,Mid-Market,Americas,United States,Washington D.C.,214340000.0,Google Cloud,Active,2021-03-15,2026-12-10T09:30:00
+ACC-1096,Donovan-Harris Global,Cloud & SaaS,Enterprise,APAC,India,Bengaluru,20410590000.0,Google Cloud,Prospect,2024-12-12,2026-12-01T09:30:00
+ACC-1097,Edwards Digital,Retail & E-Commerce,Enterprise,Americas,United States,San Jose,19012690000.0,Google Cloud,Active,2021-10-26,2026-12-06T09:30:00
+ACC-1098,Evans Analytics,Semiconductors & AI,Mid-Market,Americas,United States,New York,688980000.0,AWS,Active,2024-10-31,2026-12-15T09:30:00
+ACC-1099,Smith PLC Networks,Financial Services,Enterprise,EMEA,Netherlands,Amsterdam,7782520000.0,Azure,Active,2022-08-13,2026-12-12T09:30:00
+ACC-1100,Ferrell Cloud Corp,Semiconductors & AI,Mid-Market,APAC,India,Mumbai,189450000.0,Azure,Prospect,2023-07-25,2026-12-16T09:30:00
+ACC-1101,Anderson-Bailey Cloud Corp,Manufacturing & Auto,Mid-Market,Americas,Canada,Toronto,510760000.0,AWS,Churned,2021-02-14,2026-12-19T09:30:00
+ACC-1102,Hyderabad Transit Agency,Government & Defense,Public Sector,APAC,India,Hyderabad,1802820000.0,Hybrid / Multi-Cloud,At Risk,2025-09-02,2026-12-20T09:30:00
+ACC-1103,Suarez LLC Global,Manufacturing & Auto,Mid-Market,APAC,India,Bengaluru,511430000.0,Hybrid / Multi-Cloud,Active,2025-03-28,2026-12-04T09:30:00
+ACC-1104,Moore-Bass Systems,Energy & Utilities,Enterprise,APAC,India,Hyderabad,6608400000.0,Hybrid / Multi-Cloud,Active,2024-04-01,2026-12-11T09:30:00
+ACC-1105,Turner BioLabs,Retail & E-Commerce,Enterprise,APAC,India,Hyderabad,37506890000.0,AWS,At Risk,2023-10-25,2026-12-16T09:30:00
+ACC-1106,Smith Technologies,Retail & E-Commerce,Mid-Market,APAC,India,Mumbai,148530000.0,Hybrid / Multi-Cloud,Churned,2023-08-18,2026-12-13T09:30:00
+ACC-1107,Garcia Systems,Semiconductors & AI,Enterprise,APAC,Singapore,Singapore,20901540000.0,Google Cloud,Active,2022-06-26,2026-12-09T09:30:00
+ACC-1108,Dubai Civic Data Agency,Government & Defense,Public Sector,EMEA,UAE,Dubai,267140000.0,Hybrid / Multi-Cloud,Active,2024-10-14,2026-12-18T09:30:00
+ACC-1109,Newton and Sons Cloud Corp,Energy & Utilities,Mid-Market,Americas,United States,Seattle,147840000.0,Hybrid / Multi-Cloud,Active,2024-08-22,2026-12-10T09:30:00
+ACC-1110,Campbell-Clark Digital,Healthcare & Life Sciences,Enterprise,APAC,India,Bengaluru,42762630000.0,Google Cloud,Active,2023-07-19,2026-12-18T09:30:00
+ACC-1111,Austin Civic Data Agency,Government & Defense,Public Sector,Americas,United States,Austin,2519720000.0,Hybrid / Multi-Cloud,Active,2025-09-04,2026-12-02T09:30:00
+ACC-1112,Harris-Walters Holdings,Telecommunications,Enterprise,EMEA,Germany,Munich,17036210000.0,Hybrid / Multi-Cloud,Churned,2021-07-23,2026-12-12T09:30:00
+ACC-1113,Wagner-King Networks,Cloud & SaaS,Enterprise,Americas,United States,Chicago,29163340000.0,Google Cloud,Active,2021-07-07,2026-12-01T09:30:00
+ACC-1114,Davis Group Analytics,Healthcare & Life Sciences,Enterprise,Americas,United States,Washington D.C.,34619960000.0,AWS,Active,2022-02-25,2026-12-07T09:30:00
+ACC-1115,Williams-Cook Analytics,Healthcare & Life Sciences,Enterprise,APAC,India,Bengaluru,44294040000.0,Hybrid / Multi-Cloud,Active,2021-01-06,2026-12-18T09:30:00
+ACC-1116,Walsh LLC Financial Group,Financial Services,Enterprise,Americas,United States,Austin,35648670000.0,Google Cloud,Active,2021-01-31,2026-12-01T09:30:00
+ACC-1117,Figueroa PLC BioLabs,Semiconductors & AI,Enterprise,Americas,United States,San Jose,21850070000.0,Google Cloud,Active,2021-08-21,2026-12-17T09:30:00
+ACC-1118,Patterson Global,Financial Services,Enterprise,EMEA,Netherlands,Amsterdam,29235660000.0,AWS,Active,2023-12-04,2026-12-16T09:30:00
+ACC-1119,Mckee Networks,Energy & Utilities,Mid-Market,APAC,Japan,Tokyo,275480000.0,AWS,At Risk,2021-05-31,2026-12-05T09:30:00
+ACC-1120,Tran Networks,Manufacturing & Auto,Enterprise,Americas,United States,Washington D.C.,5183690000.0,Google Cloud,Active,2023-11-02,2026-12-18T09:30:00
+ACC-1121,Nolan-Flynn Digital,Telecommunications,Enterprise,EMEA,Germany,Munich,18423870000.0,Google Cloud,Prospect,2022-11-26,2026-12-11T09:30:00
+ACC-1122,Nolan and Sons Global,Healthcare & Life Sciences,Enterprise,Americas,United States,Chicago,37564320000.0,AWS,Active,2023-08-30,2026-12-04T09:30:00
+ACC-1123,Wright Analytics,Financial Services,Mid-Market,APAC,Singapore,Singapore,519010000.0,Azure,Active,2024-02-25,2026-12-14T09:30:00
+ACC-1124,Henson Cloud Corp,Government & Defense,Public Sector,APAC,India,Hyderabad,3103590000.0,AWS,Active,2022-12-22,2026-12-16T09:30:00
+ACC-1125,Dickson-Brady Technologies,Retail & E-Commerce,Enterprise,Americas,United States,New York,10796230000.0,Azure,Active,2025-04-11,2026-12-18T09:30:00
+ACC-1126,Hancock and Sons Systems,Manufacturing & Auto,Mid-Market,APAC,India,Hyderabad,583690000.0,Hybrid / Multi-Cloud,Active,2022-01-05,2026-12-12T09:30:00
+ACC-1127,Johnson-Doyle Technologies,Semiconductors & AI,Mid-Market,Americas,United States,Austin,730270000.0,AWS,Active,2021-10-18,2026-12-17T09:30:00
+ACC-1128,Patton-Jenkins Holdings,Healthcare & Life Sciences,Enterprise,Americas,Canada,Toronto,35136130000.0,Azure,Active,2022-10-01,2026-12-03T09:30:00
+ACC-1129,Shields Global,Financial Services,Enterprise,APAC,India,Hyderabad,30057690000.0,Azure,Active,2021-06-17,2026-12-15T09:30:00
+ACC-1130,Rodriguez Holdings,Cloud & SaaS,Mid-Market,Americas,United States,Seattle,524750000.0,Google Cloud,Active,2023-05-31,2026-12-17T09:30:00
+ACC-1131,Gonzalez Group Systems,Financial Services,Enterprise,EMEA,United Kingdom,London,10136540000.0,AWS,Active,2022-02-23,2026-12-09T09:30:00
+ACC-1132,Torres-Pope Financial Group,Semiconductors & AI,Enterprise,Americas,United States,New York,31902270000.0,Azure,Active,2021-09-22,2026-12-12T09:30:00
+ACC-1133,Walker Ltd Technologies,Energy & Utilities,Enterprise,Americas,United States,San Jose,26144270000.0,Google Cloud,Active,2022-10-04,2026-12-14T09:30:00
+ACC-1134,Ross LLC Financial Group,Retail & E-Commerce,Enterprise,Americas,Canada,Toronto,21136280000.0,Google Cloud,At Risk,2025-06-30,2026-12-12T09:30:00
+ACC-1135,Rasmussen LLC BioLabs,Semiconductors & AI,Enterprise,Americas,United States,New York,14514140000.0,Azure,Active,2021-06-11,2026-12-11T09:30:00
+ACC-1136,May-Ross BioLabs,Cloud & SaaS,Enterprise,APAC,India,Bengaluru,35109290000.0,Azure,Active,2023-11-11,2026-12-05T09:30:00
+ACC-1137,Rivera Analytics,Healthcare & Life Sciences,Enterprise,Americas,United States,Austin,29773500000.0,AWS,Active,2021-11-10,2026-12-16T09:30:00
+ACC-1138,White-Estes Global,Energy & Utilities,Mid-Market,EMEA,Switzerland,Zurich,740570000.0,Azure,Active,2024-03-02,2026-12-11T09:30:00
+ACC-1139,Johnson-Carlson Cloud Corp,Manufacturing & Auto,Enterprise,Americas,United States,New York,23224290000.0,Azure,Active,2024-04-26,2026-12-15T09:30:00
+ACC-1140,Chandler-Edwards Global,Cloud & SaaS,Mid-Market,Americas,United States,Washington D.C.,404950000.0,Azure,Active,2021-07-04,2026-12-18T09:30:00
+ACC-1141,Joyce Holdings,Telecommunications,Enterprise,APAC,India,Hyderabad,7468060000.0,AWS,Active,2024-05-24,2026-12-04T09:30:00
+ACC-1142,Singapore Civic Data Agency,Government & Defense,Public Sector,APAC,Singapore,Singapore,350160000.0,Google Cloud,Active,2023-10-31,2026-12-15T09:30:00
+ACC-1143,Scott Ltd Cloud Corp,Retail & E-Commerce,Enterprise,EMEA,Switzerland,Zurich,15755830000.0,Google Cloud,Active,2023-03-05,2026-12-11T09:30:00
+ACC-1144,Smith-Frost Cloud Corp,Semiconductors & AI,Mid-Market,Americas,United States,New York,509590000.0,Hybrid / Multi-Cloud,Active,2022-06-01,2026-12-05T09:30:00
+ACC-1145,Austin Federal Health Agency,Government & Defense,Public Sector,Americas,United States,Austin,2424710000.0,Google Cloud,Active,2024-09-05,2026-12-03T09:30:00
+ACC-1146,Mcdaniel Financial Group,Retail & E-Commerce,Mid-Market,Americas,Canada,Toronto,712980000.0,Hybrid / Multi-Cloud,Active,2024-10-04,2026-12-17T09:30:00
+ACC-1147,Diaz Inc Holdings,Financial Services,Enterprise,Americas,Canada,Toronto,10267320000.0,Hybrid / Multi-Cloud,Active,2022-09-25,2026-12-16T09:30:00
+ACC-1148,Mccall Technologies,Manufacturing & Auto,Enterprise,Americas,United States,Austin,37712300000.0,Hybrid / Multi-Cloud,Active,2023-11-06,2026-12-02T09:30:00
+ACC-1149,Cortez LLC Financial Group,Semiconductors & AI,Enterprise,EMEA,Switzerland,Zurich,31423780000.0,Google Cloud,Active,2021-11-29,2026-12-06T09:30:00
+ACC-1150,Parker Networks,Telecommunications,Enterprise,EMEA,United Kingdom,London,33885310000.0,Azure,Active,2024-06-04,2026-12-18T09:30:00

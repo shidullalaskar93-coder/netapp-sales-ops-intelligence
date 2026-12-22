@@ -1,0 +1,441 @@
+inquiry_id,account_id,product_line,category,priority,channel,created_at,resolved_at,sla_target_hours,resolution_hours,sla_breached,status,csat_score,assigned_team
+INQ-10001,ACC-1148,AI Data Pipeline,Performance Tuning,Low,Phone,2026-05-31T05:40,2026-06-01T14:34,48.0,32.9,0,Resolved,4.4,AI & GPU Solutions Desk
+INQ-10002,ACC-1043,Cloud Storage (Google Cloud),Performance Tuning,High,Portal,2026-04-10T17:57,2026-04-10T21:27,8.0,3.5,0,Closed,4.9,Cloud Ops — GCP Pod
+INQ-10003,ACC-1088,Cloud Storage (Azure),Billing & Licensing,High,Portal,2026-09-30T10:46,2026-09-30T17:40,8.0,6.9,0,Closed,4.9,Cloud Ops — Azure Pod
+INQ-10004,ACC-1095,Cloud Storage (Azure),Technical Support,Medium,Portal,2026-10-29T07:55,2026-10-29T23:01,24.0,15.1,0,Closed,5.0,Cloud Ops — Azure Pod
+INQ-10005,ACC-1133,Data Security & Resilience,Performance Tuning,Medium,Slack Connect,2026-10-14T22:25,2026-10-16T20:19,24.0,45.9,1,Resolved,3.6,Cyber Resilience Escalation
+INQ-10006,ACC-1067,Data Security & Resilience,Cloud Migration,Medium,Portal,2026-01-09T19:20,2026-01-10T04:44,24.0,9.4,0,Closed,4.6,Cyber Resilience Escalation
+INQ-10007,ACC-1124,AI Data Pipeline,Cloud Migration,Medium,Portal,2026-12-12T16:52,2026-12-14T09:58,24.0,41.1,1,Closed,3.3,AI & GPU Solutions Desk
+INQ-10008,ACC-1101,Cloud Storage (AWS),Performance Tuning,Medium,Portal,2026-10-25T07:17,2026-10-26T20:53,24.0,37.6,1,Closed,2.9,Cloud Ops — AWS Pod
+INQ-10009,ACC-1055,AI Data Pipeline,Billing & Licensing,Critical,Email,2026-06-17T06:06,2026-06-17T13:36,4.0,7.5,1,Resolved,3.4,AI & GPU Solutions Desk
+INQ-10010,ACC-1069,Cloud Storage (Google Cloud),Cloud Migration,Medium,Phone,2026-05-02T13:28,2026-05-04T20:40,24.0,55.2,1,Closed,2.9,Cloud Ops — GCP Pod
+INQ-10011,ACC-1032,Cloud Storage (Azure),Renewal Inquiry,Critical,Email,2026-02-14T01:49,2026-02-14T04:19,4.0,2.5,0,Resolved,4.5,Cloud Ops — Azure Pod
+INQ-10012,ACC-1135,Cloud Storage (AWS),Security & Compliance,Critical,Slack Connect,2026-03-09T15:00,2026-03-09T23:36,4.0,8.6,1,Resolved,4.1,Cloud Ops — AWS Pod
+INQ-10013,ACC-1015,AI Data Pipeline,Performance Tuning,High,Slack Connect,2026-03-12T10:35,2026-03-12T14:35,8.0,4.0,0,Closed,4.0,AI & GPU Solutions Desk
+INQ-10014,ACC-1087,Cloud Storage (Azure),Security & Compliance,Medium,Portal,2026-08-19T17:28,2026-08-20T00:16,24.0,6.8,0,Resolved,4.9,Cloud Ops — Azure Pod
+INQ-10015,ACC-1082,Cloud Storage (Azure),Renewal Inquiry,Medium,Phone,2026-10-05T20:21,2026-10-06T07:09,24.0,10.8,0,Closed,5.0,Cloud Ops — Azure Pod
+INQ-10016,ACC-1086,AI Data Pipeline,Technical Support,Medium,Portal,2026-06-05T19:58,2026-06-07T19:16,24.0,47.3,1,Resolved,3.1,AI & GPU Solutions Desk
+INQ-10017,ACC-1060,Cloud Storage (Google Cloud),Technical Support,Low,Slack Connect,2026-01-22T04:51,2026-01-23T10:21,48.0,29.5,0,Resolved,3.6,Cloud Ops — GCP Pod
+INQ-10018,ACC-1124,Enterprise Storage,Technical Support,Low,Email,2026-03-01T10:55,2026-03-02T07:01,48.0,20.1,0,Resolved,4.2,Core Infrastructure Support
+INQ-10019,ACC-1099,Cloud Storage (Azure),Billing & Licensing,Medium,Email,2026-04-04T21:06,2026-04-05T10:42,24.0,13.6,0,Resolved,5.0,Cloud Ops — Azure Pod
+INQ-10020,ACC-1113,Data Security & Resilience,Renewal Inquiry,Medium,Slack Connect,2026-09-13T22:59,2026-09-14T14:35,24.0,15.6,0,Resolved,4.4,Cyber Resilience Escalation
+INQ-10021,ACC-1095,Cloud Storage (Azure),Performance Tuning,High,Portal,2026-01-04T04:23,2026-01-04T09:59,8.0,5.6,0,Closed,4.0,Cloud Ops — Azure Pod
+INQ-10022,ACC-1017,Data Security & Resilience,Cloud Migration,Medium,Portal,2026-03-30T22:34,2026-04-01T05:22,24.0,30.8,1,Closed,2.8,Cyber Resilience Escalation
+INQ-10023,ACC-1024,Enterprise Storage,Security & Compliance,Low,Portal,2026-01-04T20:19,2026-01-08T21:37,48.0,97.3,1,Closed,3.8,Core Infrastructure Support
+INQ-10024,ACC-1133,AI Data Pipeline,Renewal Inquiry,High,Portal,2026-10-11T14:22,2026-10-12T03:58,8.0,13.6,1,Resolved,3.6,AI & GPU Solutions Desk
+INQ-10025,ACC-1069,Cloud Storage (AWS),Billing & Licensing,Low,Portal,2026-06-29T15:29,2026-06-30T12:59,48.0,21.5,0,Resolved,4.3,Cloud Ops — AWS Pod
+INQ-10026,ACC-1117,Enterprise Storage,Billing & Licensing,Medium,Slack Connect,2026-01-17T10:09,2026-01-18T04:15,24.0,18.1,0,Closed,4.3,Core Infrastructure Support
+INQ-10027,ACC-1121,Cloud Storage (AWS),Cloud Migration,Medium,Portal,2026-07-20T01:35,2026-07-20T22:59,24.0,21.4,0,Closed,4.3,Cloud Ops — AWS Pod
+INQ-10028,ACC-1008,Cloud Storage (Azure),Performance Tuning,High,Portal,2026-04-22T18:41,2026-04-23T01:05,8.0,6.4,0,Closed,4.1,Cloud Ops — Azure Pod
+INQ-10029,ACC-1110,Enterprise Storage,Performance Tuning,Low,Email,2026-11-11T06:47,,48.0,24.1,0,Open,,Core Infrastructure Support
+INQ-10030,ACC-1094,Cloud Storage (Azure),Renewal Inquiry,Medium,Slack Connect,2026-05-01T17:35,2026-05-02T03:41,24.0,10.1,0,Resolved,5.0,Cloud Ops — Azure Pod
+INQ-10031,ACC-1126,Cloud Storage (Google Cloud),Renewal Inquiry,Low,Email,2026-10-04T06:20,2026-10-05T05:50,48.0,23.5,0,Closed,4.3,Cloud Ops — GCP Pod
+INQ-10032,ACC-1086,Cloud Storage (Azure),Performance Tuning,Low,Slack Connect,2026-04-23T05:51,2026-04-23T15:09,48.0,9.3,0,Resolved,5.0,Cloud Ops — Azure Pod
+INQ-10033,ACC-1150,Cloud Storage (Azure),Billing & Licensing,Low,Portal,2026-09-13T19:45,2026-09-14T20:15,48.0,24.5,0,Closed,5.0,Cloud Ops — Azure Pod
+INQ-10034,ACC-1135,Cloud Storage (Azure),Billing & Licensing,Medium,Phone,2026-03-24T01:21,2026-03-24T13:57,24.0,12.6,0,Resolved,4.9,Cloud Ops — Azure Pod
+INQ-10035,ACC-1034,AI Data Pipeline,Cloud Migration,Medium,Portal,2026-06-17T04:37,2026-06-17T18:07,24.0,13.5,0,Closed,4.3,AI & GPU Solutions Desk
+INQ-10036,ACC-1049,Cloud Storage (Azure),Cloud Migration,Low,Portal,2026-03-10T11:25,2026-03-10T22:01,48.0,10.6,0,Closed,4.6,Cloud Ops — Azure Pod
+INQ-10037,ACC-1130,Enterprise Storage,Security & Compliance,Medium,Email,2026-09-08T19:51,2026-09-09T09:21,24.0,13.5,0,Closed,4.4,Core Infrastructure Support
+INQ-10038,ACC-1016,Cloud Storage (Azure),Technical Support,Medium,Portal,2026-07-10T21:32,2026-07-11T11:20,24.0,13.8,0,Resolved,4.1,Cloud Ops — Azure Pod
+INQ-10039,ACC-1029,AI Data Pipeline,Billing & Licensing,High,Portal,2026-07-18T20:05,2026-07-19T00:53,8.0,4.8,0,Closed,4.6,AI & GPU Solutions Desk
+INQ-10040,ACC-1039,Cloud Storage (Google Cloud),Renewal Inquiry,High,Email,2026-04-18T23:36,2026-04-19T01:12,8.0,1.6,0,Closed,4.0,Cloud Ops — GCP Pod
+INQ-10041,ACC-1071,Cloud Storage (Google Cloud),Renewal Inquiry,Medium,Slack Connect,2026-10-28T23:22,2026-10-30T08:04,24.0,32.7,1,Closed,4.0,Cloud Ops — GCP Pod
+INQ-10042,ACC-1128,Cloud Storage (AWS),Technical Support,Critical,Email,2026-04-11T00:36,2026-04-11T01:54,4.0,1.3,0,Resolved,4.3,Cloud Ops — AWS Pod
+INQ-10043,ACC-1118,Enterprise Storage,Billing & Licensing,Medium,Email,2026-11-21T04:46,,24.0,12.7,0,Open,,Core Infrastructure Support
+INQ-10044,ACC-1034,Cloud Storage (Azure),Cloud Migration,Critical,Portal,2026-11-07T23:43,,4.0,3.8,0,Open,,Cloud Ops — Azure Pod
+INQ-10045,ACC-1064,Cloud Storage (Azure),Cloud Migration,Critical,Slack Connect,2026-03-11T23:21,2026-03-12T02:21,4.0,3.0,0,Closed,4.5,Cloud Ops — Azure Pod
+INQ-10046,ACC-1046,Cloud Storage (Azure),Billing & Licensing,High,Email,2026-05-31T18:12,2026-05-31T22:48,8.0,4.6,0,Resolved,4.6,Cloud Ops — Azure Pod
+INQ-10047,ACC-1073,Cloud Storage (Azure),Technical Support,High,Phone,2026-09-24T03:09,2026-09-24T05:09,8.0,2.0,0,Closed,4.3,Cloud Ops — Azure Pod
+INQ-10048,ACC-1039,Cloud Storage (Azure),Security & Compliance,Medium,Portal,2026-03-13T10:55,2026-03-14T08:43,24.0,21.8,0,Resolved,4.7,Cloud Ops — Azure Pod
+INQ-10049,ACC-1098,Enterprise Storage,Technical Support,Low,Phone,2026-10-30T06:44,2026-10-31T03:50,48.0,21.1,0,Closed,4.3,Core Infrastructure Support
+INQ-10050,ACC-1150,Cloud Storage (Azure),Billing & Licensing,Critical,Phone,2026-04-20T22:42,2026-04-21T01:42,4.0,3.0,0,Closed,4.8,Cloud Ops — Azure Pod
+INQ-10051,ACC-1084,Cloud Storage (Google Cloud),Security & Compliance,High,Portal,2026-08-21T03:09,2026-08-21T06:45,8.0,3.6,0,Resolved,3.9,Cloud Ops — GCP Pod
+INQ-10052,ACC-1007,AI Data Pipeline,Cloud Migration,Low,Slack Connect,2026-04-19T00:16,2026-04-20T12:34,48.0,36.3,0,Closed,4.5,AI & GPU Solutions Desk
+INQ-10053,ACC-1043,Data Security & Resilience,Security & Compliance,Medium,Email,2026-07-05T19:10,2026-07-06T04:28,24.0,9.3,0,Resolved,5.0,Cyber Resilience Escalation
+INQ-10054,ACC-1033,Cloud Storage (AWS),Performance Tuning,Medium,Email,2026-02-13T13:27,2026-02-14T23:03,24.0,33.6,1,Closed,2.4,Cloud Ops — AWS Pod
+INQ-10055,ACC-1002,Data Security & Resilience,Cloud Migration,Critical,Phone,2026-06-13T08:55,2026-06-13T11:31,4.0,2.6,0,Resolved,4.2,Cyber Resilience Escalation
+INQ-10056,ACC-1128,Cloud Storage (Google Cloud),Security & Compliance,Critical,Slack Connect,2026-01-31T03:01,2026-01-31T04:55,4.0,1.9,0,Closed,4.7,Cloud Ops — GCP Pod
+INQ-10057,ACC-1090,Cloud Storage (Azure),Performance Tuning,Medium,Portal,2026-06-07T19:04,2026-06-08T13:10,24.0,18.1,0,Resolved,4.5,Cloud Ops — Azure Pod
+INQ-10058,ACC-1112,Cloud Storage (Google Cloud),Technical Support,Low,Portal,2026-05-09T15:53,2026-05-10T09:29,48.0,17.6,0,Resolved,4.6,Cloud Ops — GCP Pod
+INQ-10059,ACC-1106,Cloud Storage (AWS),Security & Compliance,Medium,Portal,2026-09-21T03:02,2026-09-21T20:26,24.0,17.4,0,Resolved,4.7,Cloud Ops — AWS Pod
+INQ-10060,ACC-1025,Cloud Storage (AWS),Renewal Inquiry,High,Phone,2026-02-16T15:10,2026-02-17T00:16,8.0,9.1,1,Resolved,3.6,Cloud Ops — AWS Pod
+INQ-10061,ACC-1051,Cloud Storage (AWS),Security & Compliance,High,Portal,2026-01-16T23:06,2026-01-17T03:18,8.0,4.2,0,Closed,4.9,Cloud Ops — AWS Pod
+INQ-10062,ACC-1074,Cloud Storage (AWS),Performance Tuning,High,Slack Connect,2026-08-25T22:14,2026-08-26T04:32,8.0,6.3,0,Resolved,4.6,Cloud Ops — AWS Pod
+INQ-10063,ACC-1112,Data Security & Resilience,Cloud Migration,Medium,Portal,2026-04-13T12:11,2026-04-13T16:47,24.0,4.6,0,Resolved,4.3,Cyber Resilience Escalation
+INQ-10064,ACC-1031,Cloud Storage (Google Cloud),Security & Compliance,Medium,Portal,2026-08-17T13:45,2026-08-17T18:33,24.0,4.8,0,Resolved,4.7,Cloud Ops — GCP Pod
+INQ-10065,ACC-1066,Enterprise Storage,Billing & Licensing,Medium,Slack Connect,2026-04-13T19:25,2026-04-14T16:25,24.0,21.0,0,Resolved,5.0,Core Infrastructure Support
+INQ-10066,ACC-1122,Cloud Storage (AWS),Technical Support,High,Portal,2026-06-30T18:04,2026-06-30T23:40,8.0,5.6,0,Closed,4.4,Cloud Ops — AWS Pod
+INQ-10067,ACC-1018,Data Security & Resilience,Technical Support,Medium,Portal,2026-08-06T03:19,2026-08-06T08:07,24.0,4.8,0,Closed,4.0,Cyber Resilience Escalation
+INQ-10068,ACC-1140,Cloud Storage (Azure),Security & Compliance,Medium,Portal,2026-03-05T08:02,2026-03-05T22:44,24.0,14.7,0,Resolved,4.9,Cloud Ops — Azure Pod
+INQ-10069,ACC-1082,Cloud Storage (Azure),Cloud Migration,Medium,Portal,2026-11-20T22:17,2026-11-21T15:11,24.0,16.9,0,Resolved,4.4,Cloud Ops — Azure Pod
+INQ-10070,ACC-1102,Cloud Storage (Azure),Security & Compliance,Medium,Email,2026-10-29T09:41,2026-10-30T06:29,24.0,20.8,0,Closed,3.5,Cloud Ops — Azure Pod
+INQ-10071,ACC-1098,Cloud Storage (AWS),Security & Compliance,High,Email,2026-02-03T06:29,2026-02-03T12:47,8.0,6.3,0,Closed,4.8,Cloud Ops — AWS Pod
+INQ-10072,ACC-1123,AI Data Pipeline,Security & Compliance,Medium,Portal,2026-07-15T03:09,2026-07-15T08:21,24.0,5.2,0,Resolved,4.2,AI & GPU Solutions Desk
+INQ-10073,ACC-1075,AI Data Pipeline,Security & Compliance,High,Email,2026-06-15T13:11,2026-06-15T17:41,8.0,4.5,0,Resolved,4.4,AI & GPU Solutions Desk
+INQ-10074,ACC-1036,Enterprise Storage,Technical Support,Medium,Portal,2026-01-08T02:45,2026-01-08T22:45,24.0,20.0,0,Closed,4.6,Core Infrastructure Support
+INQ-10075,ACC-1008,Enterprise Storage,Renewal Inquiry,Medium,Phone,2026-10-04T05:06,2026-10-05T12:42,24.0,31.6,1,Resolved,3.3,Core Infrastructure Support
+INQ-10076,ACC-1132,Cloud Storage (Azure),Security & Compliance,Critical,Email,2026-10-07T02:15,2026-10-07T04:45,4.0,2.5,0,Resolved,4.7,Cloud Ops — Azure Pod
+INQ-10077,ACC-1138,Data Security & Resilience,Security & Compliance,Medium,Email,2026-03-17T03:05,2026-03-17T20:23,24.0,17.3,0,Closed,4.3,Cyber Resilience Escalation
+INQ-10078,ACC-1103,Data Security & Resilience,Performance Tuning,Low,Portal,2026-09-18T00:52,2026-09-19T04:58,48.0,28.1,0,Closed,4.7,Cyber Resilience Escalation
+INQ-10079,ACC-1113,Enterprise Storage,Security & Compliance,Medium,Portal,2026-08-20T11:33,2026-08-21T02:03,24.0,14.5,0,Closed,4.3,Core Infrastructure Support
+INQ-10080,ACC-1024,Data Security & Resilience,Cloud Migration,Medium,Phone,2026-02-01T00:16,2026-02-01T10:16,24.0,10.0,0,Closed,4.8,Cyber Resilience Escalation
+INQ-10081,ACC-1128,Cloud Storage (AWS),Renewal Inquiry,Critical,Phone,2026-11-01T12:05,2026-11-01T14:17,4.0,2.2,0,Closed,4.7,Cloud Ops — AWS Pod
+INQ-10082,ACC-1123,AI Data Pipeline,Renewal Inquiry,High,Email,2026-12-10T13:35,2026-12-10T17:23,8.0,3.8,0,Resolved,4.1,AI & GPU Solutions Desk
+INQ-10083,ACC-1109,AI Data Pipeline,Technical Support,Medium,Portal,2026-04-28T22:07,2026-04-29T16:31,24.0,18.4,0,Resolved,4.9,AI & GPU Solutions Desk
+INQ-10084,ACC-1142,Enterprise Storage,Security & Compliance,Low,Portal,2026-11-25T07:11,,48.0,75.0,1,In Progress,,Core Infrastructure Support
+INQ-10085,ACC-1047,Cloud Storage (Azure),Performance Tuning,High,Email,2026-08-24T18:51,2026-08-25T00:03,8.0,5.2,0,Closed,4.2,Cloud Ops — Azure Pod
+INQ-10086,ACC-1110,Data Security & Resilience,Technical Support,Low,Portal,2026-11-24T09:53,2026-11-25T03:53,48.0,18.0,0,Resolved,4.8,Cyber Resilience Escalation
+INQ-10087,ACC-1092,Cloud Storage (AWS),Security & Compliance,High,Phone,2026-08-16T00:09,2026-08-16T10:33,8.0,10.4,1,Closed,3.4,Cloud Ops — AWS Pod
+INQ-10088,ACC-1057,Cloud Storage (Google Cloud),Performance Tuning,Medium,Email,2026-10-05T17:08,2026-10-06T14:32,24.0,21.4,0,Resolved,5.0,Cloud Ops — GCP Pod
+INQ-10089,ACC-1039,Cloud Storage (AWS),Security & Compliance,Medium,Email,2026-11-11T01:56,,24.0,22.6,0,Escalated,,Cloud Ops — AWS Pod
+INQ-10090,ACC-1064,Cloud Storage (Azure),Performance Tuning,Medium,Email,2026-11-16T02:05,,24.0,38.3,1,Open,,Cloud Ops — Azure Pod
+INQ-10091,ACC-1105,Data Security & Resilience,Technical Support,Medium,Portal,2026-03-25T06:45,2026-03-25T19:33,24.0,12.8,0,Resolved,4.4,Cyber Resilience Escalation
+INQ-10092,ACC-1006,Data Security & Resilience,Cloud Migration,Critical,Portal,2026-05-11T10:35,2026-05-11T13:35,4.0,3.0,0,Closed,4.3,Cyber Resilience Escalation
+INQ-10093,ACC-1009,Data Security & Resilience,Cloud Migration,Medium,Phone,2026-09-11T04:16,2026-09-12T16:34,24.0,36.3,1,Resolved,3.1,Cyber Resilience Escalation
+INQ-10094,ACC-1017,AI Data Pipeline,Security & Compliance,Low,Portal,2026-08-02T12:54,2026-08-03T14:42,48.0,25.8,0,Resolved,4.3,AI & GPU Solutions Desk
+INQ-10095,ACC-1103,AI Data Pipeline,Billing & Licensing,Medium,Phone,2026-10-07T20:02,2026-10-08T13:20,24.0,17.3,0,Closed,4.8,AI & GPU Solutions Desk
+INQ-10096,ACC-1084,Enterprise Storage,Security & Compliance,High,Portal,2026-08-15T08:26,2026-08-15T14:32,8.0,6.1,0,Closed,3.8,Core Infrastructure Support
+INQ-10097,ACC-1064,Cloud Storage (AWS),Renewal Inquiry,Medium,Slack Connect,2026-05-16T17:27,2026-05-17T12:03,24.0,18.6,0,Closed,4.0,Cloud Ops — AWS Pod
+INQ-10098,ACC-1024,Cloud Storage (AWS),Performance Tuning,Medium,Portal,2026-08-14T09:59,2026-08-15T02:35,24.0,16.6,0,Closed,4.0,Cloud Ops — AWS Pod
+INQ-10099,ACC-1047,AI Data Pipeline,Technical Support,High,Phone,2026-12-04T01:07,,8.0,10.0,1,Open,,AI & GPU Solutions Desk
+INQ-10100,ACC-1019,Cloud Storage (Google Cloud),Billing & Licensing,Low,Portal,2026-05-07T22:59,2026-05-08T20:05,48.0,21.1,0,Resolved,4.8,Cloud Ops — GCP Pod
+INQ-10101,ACC-1106,Cloud Storage (Azure),Renewal Inquiry,Critical,Email,2026-11-02T17:48,2026-11-02T23:48,4.0,6.0,1,Closed,4.4,Cloud Ops — Azure Pod
+INQ-10102,ACC-1147,Enterprise Storage,Performance Tuning,Medium,Phone,2026-06-17T11:38,2026-06-17T16:50,24.0,5.2,0,Resolved,4.4,Core Infrastructure Support
+INQ-10103,ACC-1071,AI Data Pipeline,Renewal Inquiry,Low,Slack Connect,2026-05-09T05:03,2026-05-10T03:03,48.0,22.0,0,Resolved,4.4,AI & GPU Solutions Desk
+INQ-10104,ACC-1080,Cloud Storage (Azure),Performance Tuning,Medium,Email,2026-07-30T01:20,2026-07-30T05:56,24.0,4.6,0,Closed,4.5,Cloud Ops — Azure Pod
+INQ-10105,ACC-1082,AI Data Pipeline,Cloud Migration,Medium,Portal,2026-06-24T17:57,2026-06-25T15:09,24.0,21.2,0,Resolved,4.9,AI & GPU Solutions Desk
+INQ-10106,ACC-1098,Cloud Storage (AWS),Cloud Migration,Medium,Slack Connect,2026-08-06T04:15,2026-08-06T22:45,24.0,18.5,0,Closed,4.1,Cloud Ops — AWS Pod
+INQ-10107,ACC-1059,Enterprise Storage,Technical Support,Medium,Portal,2026-05-29T01:06,2026-05-29T16:12,24.0,15.1,0,Resolved,4.6,Core Infrastructure Support
+INQ-10108,ACC-1116,Data Security & Resilience,Billing & Licensing,Medium,Slack Connect,2026-04-06T03:11,2026-04-06T21:05,24.0,17.9,0,Resolved,4.9,Cyber Resilience Escalation
+INQ-10109,ACC-1027,Cloud Storage (AWS),Technical Support,Medium,Portal,2026-06-09T12:08,2026-06-09T23:20,24.0,11.2,0,Closed,4.7,Cloud Ops — AWS Pod
+INQ-10110,ACC-1100,Cloud Storage (Azure),Technical Support,Critical,Portal,2026-07-10T16:52,2026-07-10T19:10,4.0,2.3,0,Closed,4.5,Cloud Ops — Azure Pod
+INQ-10111,ACC-1144,Data Security & Resilience,Cloud Migration,Medium,Portal,2026-02-25T15:37,2026-02-26T08:31,24.0,16.9,0,Closed,4.9,Cyber Resilience Escalation
+INQ-10112,ACC-1115,Enterprise Storage,Cloud Migration,Medium,Slack Connect,2026-07-03T14:59,2026-07-05T17:35,24.0,50.6,1,Closed,1.1,Core Infrastructure Support
+INQ-10113,ACC-1043,Cloud Storage (AWS),Technical Support,High,Portal,2026-03-26T20:51,2026-03-26T22:57,8.0,2.1,0,Resolved,4.7,Cloud Ops — AWS Pod
+INQ-10114,ACC-1137,AI Data Pipeline,Technical Support,Medium,Email,2026-09-03T10:14,2026-09-04T03:32,24.0,17.3,0,Resolved,4.2,AI & GPU Solutions Desk
+INQ-10115,ACC-1143,AI Data Pipeline,Renewal Inquiry,Low,Phone,2026-03-28T11:16,2026-03-29T00:28,48.0,13.2,0,Closed,3.7,AI & GPU Solutions Desk
+INQ-10116,ACC-1095,Cloud Storage (AWS),Performance Tuning,Low,Email,2026-07-05T08:03,2026-07-06T01:45,48.0,17.7,0,Resolved,4.7,Cloud Ops — AWS Pod
+INQ-10117,ACC-1115,AI Data Pipeline,Performance Tuning,High,Phone,2026-04-11T02:07,2026-04-11T20:19,8.0,18.2,1,Resolved,4.2,AI & GPU Solutions Desk
+INQ-10118,ACC-1102,Cloud Storage (Azure),Cloud Migration,Medium,Portal,2026-09-09T21:39,2026-09-10T09:57,24.0,12.3,0,Closed,4.4,Cloud Ops — Azure Pod
+INQ-10119,ACC-1098,AI Data Pipeline,Renewal Inquiry,Medium,Portal,2026-03-27T15:10,2026-03-28T05:22,24.0,14.2,0,Resolved,4.9,AI & GPU Solutions Desk
+INQ-10120,ACC-1100,Enterprise Storage,Cloud Migration,Medium,Phone,2026-01-07T20:34,2026-01-08T11:40,24.0,15.1,0,Resolved,5.0,Core Infrastructure Support
+INQ-10121,ACC-1140,AI Data Pipeline,Security & Compliance,Medium,Phone,2026-04-10T01:24,2026-04-10T09:48,24.0,8.4,0,Closed,5.0,AI & GPU Solutions Desk
+INQ-10122,ACC-1027,AI Data Pipeline,Security & Compliance,Low,Portal,2026-06-19T07:56,2026-06-23T20:02,48.0,108.1,1,Resolved,4.4,AI & GPU Solutions Desk
+INQ-10123,ACC-1045,Cloud Storage (Google Cloud),Performance Tuning,Medium,Portal,2026-09-16T09:32,2026-09-16T20:02,24.0,10.5,0,Closed,4.8,Cloud Ops — GCP Pod
+INQ-10124,ACC-1093,Data Security & Resilience,Renewal Inquiry,Low,Portal,2026-05-14T08:27,2026-05-15T22:09,48.0,37.7,0,Resolved,4.5,Cyber Resilience Escalation
+INQ-10125,ACC-1083,Cloud Storage (Azure),Cloud Migration,High,Email,2026-10-10T03:00,2026-10-10T09:48,8.0,6.8,0,Closed,3.8,Cloud Ops — Azure Pod
+INQ-10126,ACC-1146,Enterprise Storage,Security & Compliance,Medium,Email,2026-09-15T16:42,2026-09-16T03:54,24.0,11.2,0,Resolved,4.3,Core Infrastructure Support
+INQ-10127,ACC-1149,Cloud Storage (Azure),Renewal Inquiry,Medium,Portal,2026-03-21T22:38,2026-03-22T08:32,24.0,9.9,0,Resolved,4.1,Cloud Ops — Azure Pod
+INQ-10128,ACC-1139,Cloud Storage (AWS),Renewal Inquiry,High,Slack Connect,2026-08-19T21:08,2026-08-20T03:20,8.0,6.2,0,Resolved,5.0,Cloud Ops — AWS Pod
+INQ-10129,ACC-1134,Cloud Storage (Azure),Cloud Migration,High,Portal,2026-03-09T06:53,2026-03-09T10:59,8.0,4.1,0,Closed,4.4,Cloud Ops — Azure Pod
+INQ-10130,ACC-1041,Cloud Storage (Google Cloud),Security & Compliance,High,Portal,2026-02-27T20:42,2026-02-28T14:42,8.0,18.0,1,Closed,3.2,Cloud Ops — GCP Pod
+INQ-10131,ACC-1012,Enterprise Storage,Technical Support,Low,Portal,2026-01-26T22:36,2026-01-27T12:24,48.0,13.8,0,Closed,4.7,Core Infrastructure Support
+INQ-10132,ACC-1012,AI Data Pipeline,Technical Support,Low,Email,2026-01-09T02:44,2026-01-10T00:50,48.0,22.1,0,Closed,4.5,AI & GPU Solutions Desk
+INQ-10133,ACC-1076,Cloud Storage (Azure),Cloud Migration,Medium,Portal,2026-10-13T21:30,2026-10-15T16:30,24.0,43.0,1,Closed,4.4,Cloud Ops — Azure Pod
+INQ-10134,ACC-1022,Cloud Storage (Google Cloud),Security & Compliance,High,Email,2026-05-01T17:18,2026-05-01T22:30,8.0,5.2,0,Closed,4.2,Cloud Ops — GCP Pod
+INQ-10135,ACC-1081,Enterprise Storage,Renewal Inquiry,Medium,Phone,2026-08-04T17:41,2026-08-05T05:17,24.0,11.6,0,Resolved,4.5,Core Infrastructure Support
+INQ-10136,ACC-1072,Enterprise Storage,Performance Tuning,High,Slack Connect,2026-01-09T14:53,2026-01-09T16:23,8.0,1.5,0,Closed,4.1,Core Infrastructure Support
+INQ-10137,ACC-1100,Cloud Storage (Azure),Billing & Licensing,Medium,Portal,2026-02-08T10:01,2026-02-10T01:43,24.0,39.7,1,Closed,2.2,Cloud Ops — Azure Pod
+INQ-10138,ACC-1058,Enterprise Storage,Performance Tuning,Low,Portal,2026-07-21T11:19,2026-07-22T20:55,48.0,33.6,0,Closed,4.2,Core Infrastructure Support
+INQ-10139,ACC-1121,Cloud Storage (AWS),Technical Support,High,Email,2026-07-24T19:52,2026-07-25T01:52,8.0,6.0,0,Closed,4.4,Cloud Ops — AWS Pod
+INQ-10140,ACC-1137,Enterprise Storage,Renewal Inquiry,Medium,Email,2026-04-10T13:26,2026-04-10T20:14,24.0,6.8,0,Closed,4.3,Core Infrastructure Support
+INQ-10141,ACC-1143,Cloud Storage (Azure),Security & Compliance,High,Slack Connect,2026-11-07T14:50,,8.0,8.0,0,Open,,Cloud Ops — Azure Pod
+INQ-10142,ACC-1095,Cloud Storage (AWS),Security & Compliance,Medium,Email,2026-12-16T21:41,,24.0,21.5,0,In Progress,,Cloud Ops — AWS Pod
+INQ-10143,ACC-1006,AI Data Pipeline,Technical Support,Low,Portal,2026-10-19T14:57,2026-10-20T07:57,48.0,17.0,0,Resolved,4.2,AI & GPU Solutions Desk
+INQ-10144,ACC-1048,Data Security & Resilience,Billing & Licensing,Medium,Portal,2026-07-03T14:54,2026-07-04T05:06,24.0,14.2,0,Closed,3.9,Cyber Resilience Escalation
+INQ-10145,ACC-1093,Data Security & Resilience,Performance Tuning,Medium,Email,2026-01-03T18:23,2026-01-04T12:35,24.0,18.2,0,Closed,4.4,Cyber Resilience Escalation
+INQ-10146,ACC-1076,Data Security & Resilience,Billing & Licensing,High,Email,2026-09-07T14:18,2026-09-07T16:36,8.0,2.3,0,Closed,3.8,Cyber Resilience Escalation
+INQ-10147,ACC-1104,Cloud Storage (Google Cloud),Cloud Migration,Critical,Email,2026-12-11T20:35,,4.0,5.7,1,Open,,Cloud Ops — GCP Pod
+INQ-10148,ACC-1068,Enterprise Storage,Renewal Inquiry,High,Phone,2026-09-02T10:32,2026-09-02T16:44,8.0,6.2,0,Closed,4.8,Core Infrastructure Support
+INQ-10149,ACC-1082,AI Data Pipeline,Billing & Licensing,High,Phone,2026-10-11T11:43,2026-10-11T18:07,8.0,6.4,0,Resolved,4.5,AI & GPU Solutions Desk
+INQ-10150,ACC-1148,Enterprise Storage,Technical Support,Low,Slack Connect,2026-03-14T04:54,2026-03-14T13:30,48.0,8.6,0,Closed,3.8,Core Infrastructure Support
+INQ-10151,ACC-1044,Enterprise Storage,Cloud Migration,Medium,Phone,2026-04-23T22:57,2026-04-24T04:15,24.0,5.3,0,Resolved,4.3,Core Infrastructure Support
+INQ-10152,ACC-1072,AI Data Pipeline,Technical Support,Low,Portal,2026-04-01T16:10,2026-04-03T08:22,48.0,40.2,0,Closed,4.1,AI & GPU Solutions Desk
+INQ-10153,ACC-1035,Cloud Storage (AWS),Billing & Licensing,Medium,Portal,2026-09-22T05:10,2026-09-22T13:46,24.0,8.6,0,Closed,4.6,Cloud Ops — AWS Pod
+INQ-10154,ACC-1016,Data Security & Resilience,Technical Support,Medium,Portal,2026-07-11T00:30,2026-07-11T21:36,24.0,21.1,0,Resolved,5.0,Cyber Resilience Escalation
+INQ-10155,ACC-1081,Cloud Storage (AWS),Cloud Migration,Critical,Email,2026-04-02T14:56,2026-04-02T17:38,4.0,2.7,0,Closed,3.7,Cloud Ops — AWS Pod
+INQ-10156,ACC-1035,Cloud Storage (Azure),Cloud Migration,Critical,Portal,2026-07-05T07:52,2026-07-05T10:58,4.0,3.1,0,Closed,4.5,Cloud Ops — Azure Pod
+INQ-10157,ACC-1023,Cloud Storage (AWS),Security & Compliance,Low,Email,2026-10-31T10:43,2026-11-01T04:25,48.0,17.7,0,Resolved,4.4,Cloud Ops — AWS Pod
+INQ-10158,ACC-1106,AI Data Pipeline,Security & Compliance,Medium,Email,2026-05-31T07:51,2026-05-31T21:27,24.0,13.6,0,Closed,4.7,AI & GPU Solutions Desk
+INQ-10159,ACC-1106,AI Data Pipeline,Renewal Inquiry,Low,Portal,2026-06-26T04:38,2026-06-27T16:26,48.0,35.8,0,Resolved,4.5,AI & GPU Solutions Desk
+INQ-10160,ACC-1019,Cloud Storage (Azure),Technical Support,Medium,Portal,2026-03-14T15:12,2026-03-14T21:00,24.0,5.8,0,Closed,4.1,Cloud Ops — Azure Pod
+INQ-10161,ACC-1076,Enterprise Storage,Cloud Migration,High,Slack Connect,2026-10-15T21:39,2026-10-15T23:27,8.0,1.8,0,Resolved,4.3,Core Infrastructure Support
+INQ-10162,ACC-1039,Cloud Storage (Google Cloud),Billing & Licensing,Medium,Email,2026-08-13T08:33,2026-08-13T18:51,24.0,10.3,0,Closed,4.1,Cloud Ops — GCP Pod
+INQ-10163,ACC-1057,Cloud Storage (AWS),Renewal Inquiry,High,Slack Connect,2026-10-07T13:02,2026-10-07T17:56,8.0,4.9,0,Closed,4.9,Cloud Ops — AWS Pod
+INQ-10164,ACC-1098,Data Security & Resilience,Renewal Inquiry,Low,Slack Connect,2026-09-15T06:35,2026-09-16T19:41,48.0,37.1,0,Resolved,4.5,Cyber Resilience Escalation
+INQ-10165,ACC-1071,AI Data Pipeline,Renewal Inquiry,Low,Portal,2026-10-04T01:21,2026-10-05T01:45,48.0,24.4,0,Resolved,5.0,AI & GPU Solutions Desk
+INQ-10166,ACC-1003,AI Data Pipeline,Security & Compliance,Medium,Portal,2026-06-30T02:23,2026-07-01T21:53,24.0,43.5,1,Closed,3.1,AI & GPU Solutions Desk
+INQ-10167,ACC-1027,Data Security & Resilience,Cloud Migration,Low,Portal,2026-06-16T03:02,2026-06-17T13:38,48.0,34.6,0,Closed,4.2,Cyber Resilience Escalation
+INQ-10168,ACC-1076,Enterprise Storage,Renewal Inquiry,Critical,Slack Connect,2026-09-17T12:06,2026-09-17T13:12,4.0,1.1,0,Closed,3.8,Core Infrastructure Support
+INQ-10169,ACC-1060,Cloud Storage (Azure),Performance Tuning,Critical,Phone,2026-04-01T05:40,2026-04-01T07:28,4.0,1.8,0,Resolved,3.7,Cloud Ops — Azure Pod
+INQ-10170,ACC-1047,Data Security & Resilience,Billing & Licensing,Medium,Slack Connect,2026-02-12T21:11,2026-02-13T13:23,24.0,16.2,0,Closed,3.8,Cyber Resilience Escalation
+INQ-10171,ACC-1013,Cloud Storage (Google Cloud),Technical Support,Low,Portal,2026-07-02T01:00,2026-07-03T14:30,48.0,37.5,0,Resolved,4.6,Cloud Ops — GCP Pod
+INQ-10172,ACC-1087,AI Data Pipeline,Technical Support,Low,Email,2026-04-04T11:51,2026-04-05T05:45,48.0,17.9,0,Closed,4.7,AI & GPU Solutions Desk
+INQ-10173,ACC-1013,Enterprise Storage,Performance Tuning,Low,Phone,2026-02-21T14:45,2026-02-22T20:33,48.0,29.8,0,Resolved,3.8,Core Infrastructure Support
+INQ-10174,ACC-1101,Cloud Storage (Azure),Performance Tuning,Medium,Slack Connect,2026-01-15T07:42,2026-01-16T10:54,24.0,27.2,1,Closed,3.8,Cloud Ops — Azure Pod
+INQ-10175,ACC-1033,Cloud Storage (Azure),Technical Support,Low,Slack Connect,2026-01-07T06:44,2026-01-08T01:14,48.0,18.5,0,Closed,4.2,Cloud Ops — Azure Pod
+INQ-10176,ACC-1057,Cloud Storage (AWS),Renewal Inquiry,Medium,Portal,2026-05-26T02:04,2026-05-26T22:34,24.0,20.5,0,Closed,4.5,Cloud Ops — AWS Pod
+INQ-10177,ACC-1146,Cloud Storage (Azure),Performance Tuning,Low,Portal,2026-10-07T11:22,2026-10-08T09:16,48.0,21.9,0,Closed,5.0,Cloud Ops — Azure Pod
+INQ-10178,ACC-1102,AI Data Pipeline,Security & Compliance,Critical,Email,2026-01-31T13:31,2026-01-31T16:07,4.0,2.6,0,Closed,4.8,AI & GPU Solutions Desk
+INQ-10179,ACC-1062,Data Security & Resilience,Billing & Licensing,Low,Email,2026-01-31T02:34,2026-01-31T20:34,48.0,18.0,0,Resolved,4.3,Cyber Resilience Escalation
+INQ-10180,ACC-1096,Cloud Storage (Azure),Cloud Migration,High,Portal,2026-04-22T21:12,2026-04-23T02:06,8.0,4.9,0,Closed,4.1,Cloud Ops — Azure Pod
+INQ-10181,ACC-1003,Cloud Storage (AWS),Technical Support,Medium,Email,2026-03-22T10:20,2026-03-22T20:50,24.0,10.5,0,Resolved,3.5,Cloud Ops — AWS Pod
+INQ-10182,ACC-1150,Data Security & Resilience,Technical Support,High,Email,2026-03-08T12:11,2026-03-08T15:05,8.0,2.9,0,Resolved,4.1,Cyber Resilience Escalation
+INQ-10183,ACC-1004,Cloud Storage (Azure),Renewal Inquiry,Medium,Phone,2026-03-18T07:50,2026-03-18T13:50,24.0,6.0,0,Resolved,4.4,Cloud Ops — Azure Pod
+INQ-10184,ACC-1139,Cloud Storage (Azure),Security & Compliance,Medium,Slack Connect,2026-08-04T21:02,2026-08-06T22:26,24.0,49.4,1,Resolved,2.4,Cloud Ops — Azure Pod
+INQ-10185,ACC-1002,Cloud Storage (AWS),Performance Tuning,High,Slack Connect,2026-03-19T03:05,2026-03-19T09:11,8.0,6.1,0,Resolved,4.4,Cloud Ops — AWS Pod
+INQ-10186,ACC-1140,AI Data Pipeline,Billing & Licensing,Low,Portal,2026-08-22T10:48,2026-08-23T23:30,48.0,36.7,0,Closed,4.5,AI & GPU Solutions Desk
+INQ-10187,ACC-1012,Cloud Storage (AWS),Cloud Migration,High,Slack Connect,2026-03-29T18:47,2026-03-29T21:11,8.0,2.4,0,Closed,4.4,Cloud Ops — AWS Pod
+INQ-10188,ACC-1048,AI Data Pipeline,Technical Support,Medium,Portal,2026-04-02T00:56,2026-04-02T11:32,24.0,10.6,0,Closed,4.2,AI & GPU Solutions Desk
+INQ-10189,ACC-1058,Data Security & Resilience,Renewal Inquiry,Low,Phone,2026-11-02T04:00,2026-11-03T18:30,48.0,38.5,0,Resolved,4.5,Cyber Resilience Escalation
+INQ-10190,ACC-1091,Enterprise Storage,Security & Compliance,High,Phone,2026-03-28T03:41,2026-03-28T06:11,8.0,2.5,0,Closed,4.6,Core Infrastructure Support
+INQ-10191,ACC-1129,Cloud Storage (AWS),Billing & Licensing,Low,Portal,2026-01-03T21:23,2026-01-05T09:29,48.0,36.1,0,Closed,4.0,Cloud Ops — AWS Pod
+INQ-10192,ACC-1121,Cloud Storage (AWS),Cloud Migration,Medium,Phone,2026-02-11T23:37,2026-02-12T12:13,24.0,12.6,0,Closed,5.0,Cloud Ops — AWS Pod
+INQ-10193,ACC-1123,Enterprise Storage,Security & Compliance,Medium,Phone,2026-01-23T22:03,2026-01-24T18:39,24.0,20.6,0,Closed,4.4,Core Infrastructure Support
+INQ-10194,ACC-1123,Cloud Storage (Azure),Cloud Migration,Low,Phone,2026-02-04T17:24,2026-02-06T10:18,48.0,40.9,0,Closed,4.5,Cloud Ops — Azure Pod
+INQ-10195,ACC-1123,AI Data Pipeline,Cloud Migration,Low,Portal,2026-06-09T01:42,2026-06-09T16:18,48.0,14.6,0,Resolved,4.7,AI & GPU Solutions Desk
+INQ-10196,ACC-1040,Enterprise Storage,Technical Support,High,Portal,2026-05-31T17:08,2026-05-31T19:56,8.0,2.8,0,Closed,4.5,Core Infrastructure Support
+INQ-10197,ACC-1029,AI Data Pipeline,Technical Support,Medium,Email,2026-05-23T20:13,2026-05-24T15:49,24.0,19.6,0,Closed,4.9,AI & GPU Solutions Desk
+INQ-10198,ACC-1033,Data Security & Resilience,Technical Support,High,Email,2026-11-05T22:12,2026-11-06T04:00,8.0,5.8,0,Closed,4.6,Cyber Resilience Escalation
+INQ-10199,ACC-1033,Data Security & Resilience,Renewal Inquiry,High,Slack Connect,2026-03-18T07:54,2026-03-18T12:18,8.0,4.4,0,Resolved,4.2,Cyber Resilience Escalation
+INQ-10200,ACC-1065,AI Data Pipeline,Billing & Licensing,Medium,Portal,2026-01-22T04:32,2026-01-22T09:44,24.0,5.2,0,Resolved,4.6,AI & GPU Solutions Desk
+INQ-10201,ACC-1118,Cloud Storage (Azure),Performance Tuning,Low,Portal,2026-06-26T22:50,2026-06-27T23:08,48.0,24.3,0,Closed,4.0,Cloud Ops — Azure Pod
+INQ-10202,ACC-1023,Cloud Storage (Azure),Billing & Licensing,Medium,Phone,2026-04-25T04:49,2026-04-26T12:31,24.0,31.7,1,Resolved,3.2,Cloud Ops — Azure Pod
+INQ-10203,ACC-1041,Cloud Storage (Google Cloud),Security & Compliance,Low,Phone,2026-02-07T15:19,2026-02-09T06:31,48.0,39.2,0,Resolved,4.4,Cloud Ops — GCP Pod
+INQ-10204,ACC-1018,Cloud Storage (AWS),Security & Compliance,High,Portal,2026-01-15T08:15,2026-01-15T14:33,8.0,6.3,0,Closed,4.4,Cloud Ops — AWS Pod
+INQ-10205,ACC-1143,Enterprise Storage,Performance Tuning,Medium,Slack Connect,2026-04-14T03:26,2026-04-14T14:14,24.0,10.8,0,Closed,4.4,Core Infrastructure Support
+INQ-10206,ACC-1101,Cloud Storage (AWS),Cloud Migration,Low,Portal,2026-07-21T14:48,2026-07-24T10:24,48.0,67.6,1,Closed,1.7,Cloud Ops — AWS Pod
+INQ-10207,ACC-1077,Cloud Storage (AWS),Renewal Inquiry,Medium,Portal,2026-07-05T01:19,2026-07-05T19:31,24.0,18.2,0,Closed,4.2,Cloud Ops — AWS Pod
+INQ-10208,ACC-1107,Data Security & Resilience,Performance Tuning,Medium,Portal,2026-04-11T21:19,2026-04-12T05:37,24.0,8.3,0,Closed,4.5,Cyber Resilience Escalation
+INQ-10209,ACC-1031,Cloud Storage (Azure),Technical Support,Medium,Portal,2026-08-21T06:08,2026-08-21T18:08,24.0,12.0,0,Closed,4.5,Cloud Ops — Azure Pod
+INQ-10210,ACC-1143,Enterprise Storage,Renewal Inquiry,High,Portal,2026-07-30T21:08,2026-07-31T04:08,8.0,7.0,0,Closed,4.0,Core Infrastructure Support
+INQ-10211,ACC-1026,Cloud Storage (Azure),Renewal Inquiry,Critical,Email,2026-09-21T16:40,2026-09-22T00:46,4.0,8.1,1,Closed,4.1,Cloud Ops — Azure Pod
+INQ-10212,ACC-1057,Cloud Storage (AWS),Cloud Migration,Medium,Email,2026-06-09T22:05,2026-06-10T09:11,24.0,11.1,0,Closed,4.1,Cloud Ops — AWS Pod
+INQ-10213,ACC-1061,Cloud Storage (Google Cloud),Cloud Migration,Low,Portal,2026-05-25T14:11,2026-05-26T11:47,48.0,21.6,0,Closed,4.9,Cloud Ops — GCP Pod
+INQ-10214,ACC-1136,Data Security & Resilience,Billing & Licensing,Low,Portal,2026-01-18T22:15,2026-01-19T19:51,48.0,21.6,0,Resolved,4.6,Cyber Resilience Escalation
+INQ-10215,ACC-1069,Cloud Storage (AWS),Billing & Licensing,Medium,Portal,2026-07-09T14:49,2026-07-10T05:07,24.0,14.3,0,Closed,4.2,Cloud Ops — AWS Pod
+INQ-10216,ACC-1052,Cloud Storage (AWS),Performance Tuning,Medium,Slack Connect,2026-05-18T23:49,2026-05-19T10:07,24.0,10.3,0,Closed,5.0,Cloud Ops — AWS Pod
+INQ-10217,ACC-1017,Cloud Storage (AWS),Billing & Licensing,Medium,Portal,2026-05-19T12:24,2026-05-20T01:36,24.0,13.2,0,Closed,3.9,Cloud Ops — AWS Pod
+INQ-10218,ACC-1086,AI Data Pipeline,Security & Compliance,Critical,Slack Connect,2026-06-25T09:23,2026-06-25T10:05,4.0,0.7,0,Resolved,4.8,AI & GPU Solutions Desk
+INQ-10219,ACC-1096,AI Data Pipeline,Security & Compliance,Critical,Portal,2026-06-24T05:48,2026-06-24T14:06,4.0,8.3,1,Resolved,3.9,AI & GPU Solutions Desk
+INQ-10220,ACC-1095,AI Data Pipeline,Renewal Inquiry,Medium,Email,2026-02-27T07:00,2026-02-27T13:42,24.0,6.7,0,Resolved,4.2,AI & GPU Solutions Desk
+INQ-10221,ACC-1150,Enterprise Storage,Cloud Migration,High,Portal,2026-03-04T09:03,2026-03-04T14:21,8.0,5.3,0,Closed,5.0,Core Infrastructure Support
+INQ-10222,ACC-1015,Data Security & Resilience,Billing & Licensing,Low,Email,2026-03-01T09:49,2026-03-02T20:01,48.0,34.2,0,Resolved,4.3,Cyber Resilience Escalation
+INQ-10223,ACC-1032,AI Data Pipeline,Billing & Licensing,Medium,Slack Connect,2026-04-26T03:58,2026-04-27T22:34,24.0,42.6,1,Closed,3.4,AI & GPU Solutions Desk
+INQ-10224,ACC-1143,Cloud Storage (Google Cloud),Performance Tuning,Low,Portal,2026-03-14T03:05,2026-03-14T14:59,48.0,11.9,0,Resolved,4.6,Cloud Ops — GCP Pod
+INQ-10225,ACC-1067,Enterprise Storage,Performance Tuning,Low,Phone,2026-12-03T08:47,2026-12-04T21:47,48.0,37.0,0,Resolved,4.4,Core Infrastructure Support
+INQ-10226,ACC-1007,Cloud Storage (Azure),Renewal Inquiry,Medium,Email,2026-01-25T03:31,2026-01-25T23:19,24.0,19.8,0,Resolved,4.8,Cloud Ops — Azure Pod
+INQ-10227,ACC-1103,Cloud Storage (Google Cloud),Renewal Inquiry,Low,Portal,2026-03-17T07:57,2026-03-18T13:03,48.0,29.1,0,Resolved,4.8,Cloud Ops — GCP Pod
+INQ-10228,ACC-1092,Enterprise Storage,Cloud Migration,Medium,Phone,2026-02-27T08:58,2026-02-28T05:40,24.0,20.7,0,Resolved,3.7,Core Infrastructure Support
+INQ-10229,ACC-1039,Data Security & Resilience,Billing & Licensing,Critical,Slack Connect,2026-07-08T10:41,2026-07-08T11:29,4.0,0.8,0,Closed,5.0,Cyber Resilience Escalation
+INQ-10230,ACC-1109,Enterprise Storage,Technical Support,High,Email,2026-06-08T05:20,2026-06-08T07:56,8.0,2.6,0,Resolved,3.8,Core Infrastructure Support
+INQ-10231,ACC-1127,AI Data Pipeline,Cloud Migration,Medium,Slack Connect,2026-03-05T06:48,2026-03-05T23:24,24.0,16.6,0,Resolved,4.9,AI & GPU Solutions Desk
+INQ-10232,ACC-1007,Enterprise Storage,Security & Compliance,High,Email,2026-11-15T11:22,2026-11-15T18:10,8.0,6.8,0,Closed,4.9,Core Infrastructure Support
+INQ-10233,ACC-1055,Cloud Storage (Azure),Cloud Migration,Medium,Portal,2026-09-06T07:22,2026-09-06T22:34,24.0,15.2,0,Resolved,4.0,Cloud Ops — Azure Pod
+INQ-10234,ACC-1045,Enterprise Storage,Technical Support,Medium,Portal,2026-08-15T07:44,2026-08-15T22:44,24.0,15.0,0,Closed,4.3,Core Infrastructure Support
+INQ-10235,ACC-1090,Cloud Storage (Google Cloud),Technical Support,Medium,Email,2026-04-24T11:14,2026-04-24T17:08,24.0,5.9,0,Resolved,4.0,Cloud Ops — GCP Pod
+INQ-10236,ACC-1031,Enterprise Storage,Security & Compliance,Critical,Phone,2026-08-24T01:32,2026-08-24T04:38,4.0,3.1,0,Resolved,4.4,Core Infrastructure Support
+INQ-10237,ACC-1142,Cloud Storage (Google Cloud),Cloud Migration,High,Slack Connect,2026-01-20T03:00,2026-01-20T05:00,8.0,2.0,0,Closed,4.3,Cloud Ops — GCP Pod
+INQ-10238,ACC-1112,Cloud Storage (AWS),Renewal Inquiry,Medium,Phone,2026-04-04T22:05,2026-04-05T16:29,24.0,18.4,0,Closed,4.8,Cloud Ops — AWS Pod
+INQ-10239,ACC-1054,Cloud Storage (AWS),Cloud Migration,High,Slack Connect,2026-07-26T15:12,2026-07-26T17:24,8.0,2.2,0,Resolved,5.0,Cloud Ops — AWS Pod
+INQ-10240,ACC-1065,Data Security & Resilience,Cloud Migration,High,Portal,2026-03-24T22:32,2026-03-25T13:26,8.0,14.9,1,Resolved,4.2,Cyber Resilience Escalation
+INQ-10241,ACC-1048,Data Security & Resilience,Cloud Migration,Low,Phone,2026-10-17T04:45,2026-10-18T11:51,48.0,31.1,0,Closed,4.2,Cyber Resilience Escalation
+INQ-10242,ACC-1063,AI Data Pipeline,Renewal Inquiry,Critical,Phone,2026-04-04T19:21,2026-04-04T22:45,4.0,3.4,0,Resolved,4.4,AI & GPU Solutions Desk
+INQ-10243,ACC-1126,Cloud Storage (AWS),Performance Tuning,Low,Portal,2026-02-04T20:07,2026-02-06T05:01,48.0,32.9,0,Closed,3.7,Cloud Ops — AWS Pod
+INQ-10244,ACC-1144,AI Data Pipeline,Performance Tuning,Medium,Portal,2026-06-11T07:54,2026-06-11T14:24,24.0,6.5,0,Closed,4.1,AI & GPU Solutions Desk
+INQ-10245,ACC-1103,Data Security & Resilience,Cloud Migration,Critical,Email,2026-07-17T05:25,2026-07-17T07:01,4.0,1.6,0,Closed,4.9,Cyber Resilience Escalation
+INQ-10246,ACC-1082,Cloud Storage (Azure),Performance Tuning,Medium,Email,2026-07-17T02:20,2026-07-17T07:26,24.0,5.1,0,Closed,5.0,Cloud Ops — Azure Pod
+INQ-10247,ACC-1020,Cloud Storage (Google Cloud),Security & Compliance,Low,Phone,2026-12-04T02:23,,48.0,36.1,0,Escalated,,Cloud Ops — GCP Pod
+INQ-10248,ACC-1055,Cloud Storage (Azure),Security & Compliance,High,Portal,2026-05-20T00:36,2026-05-20T16:42,8.0,16.1,1,Closed,2.2,Cloud Ops — Azure Pod
+INQ-10249,ACC-1044,Cloud Storage (AWS),Billing & Licensing,High,Slack Connect,2026-04-05T01:30,2026-04-05T03:00,8.0,1.5,0,Closed,4.2,Cloud Ops — AWS Pod
+INQ-10250,ACC-1019,Cloud Storage (Azure),Cloud Migration,Critical,Email,2026-11-30T15:06,,4.0,2.3,0,In Progress,,Cloud Ops — Azure Pod
+INQ-10251,ACC-1134,Cloud Storage (Google Cloud),Billing & Licensing,Medium,Portal,2026-11-14T12:29,2026-11-15T02:53,24.0,14.4,0,Closed,4.4,Cloud Ops — GCP Pod
+INQ-10252,ACC-1113,Enterprise Storage,Renewal Inquiry,Medium,Portal,2026-09-05T07:05,2026-09-05T14:41,24.0,7.6,0,Closed,4.6,Core Infrastructure Support
+INQ-10253,ACC-1140,Cloud Storage (Google Cloud),Billing & Licensing,Medium,Portal,2026-06-23T22:36,2026-06-24T11:24,24.0,12.8,0,Closed,4.1,Cloud Ops — GCP Pod
+INQ-10254,ACC-1024,Cloud Storage (Google Cloud),Renewal Inquiry,Low,Phone,2026-11-20T21:36,2026-11-21T10:18,48.0,12.7,0,Closed,4.6,Cloud Ops — GCP Pod
+INQ-10255,ACC-1032,AI Data Pipeline,Cloud Migration,High,Portal,2026-09-20T21:46,2026-09-21T00:16,8.0,2.5,0,Closed,4.3,AI & GPU Solutions Desk
+INQ-10256,ACC-1117,Enterprise Storage,Performance Tuning,Critical,Email,2026-01-13T11:31,2026-01-13T13:07,4.0,1.6,0,Closed,4.4,Core Infrastructure Support
+INQ-10257,ACC-1112,Cloud Storage (Azure),Billing & Licensing,Critical,Portal,2026-08-04T17:29,2026-08-04T20:11,4.0,2.7,0,Resolved,4.7,Cloud Ops — Azure Pod
+INQ-10258,ACC-1009,Cloud Storage (Azure),Performance Tuning,Medium,Slack Connect,2026-06-08T02:26,2026-06-08T12:56,24.0,10.5,0,Closed,4.5,Cloud Ops — Azure Pod
+INQ-10259,ACC-1099,Enterprise Storage,Performance Tuning,Medium,Email,2026-06-30T10:44,2026-07-01T01:32,24.0,14.8,0,Resolved,4.3,Core Infrastructure Support
+INQ-10260,ACC-1146,Cloud Storage (Azure),Renewal Inquiry,Low,Portal,2026-08-14T02:07,2026-08-14T23:31,48.0,21.4,0,Closed,4.4,Cloud Ops — Azure Pod
+INQ-10261,ACC-1042,AI Data Pipeline,Security & Compliance,Critical,Portal,2026-07-09T18:29,2026-07-10T00:41,4.0,6.2,1,Closed,3.1,AI & GPU Solutions Desk
+INQ-10262,ACC-1144,Cloud Storage (AWS),Security & Compliance,High,Phone,2026-06-03T07:05,2026-06-03T13:59,8.0,6.9,0,Closed,4.3,Cloud Ops — AWS Pod
+INQ-10263,ACC-1068,Cloud Storage (Azure),Performance Tuning,High,Phone,2026-05-25T13:42,2026-05-25T17:06,8.0,3.4,0,Resolved,4.3,Cloud Ops — Azure Pod
+INQ-10264,ACC-1063,AI Data Pipeline,Security & Compliance,High,Portal,2026-02-07T09:39,2026-02-07T14:39,8.0,5.0,0,Resolved,5.0,AI & GPU Solutions Desk
+INQ-10265,ACC-1105,Cloud Storage (Azure),Performance Tuning,Low,Portal,2026-05-22T18:28,2026-05-23T12:40,48.0,18.2,0,Resolved,4.7,Cloud Ops — Azure Pod
+INQ-10266,ACC-1033,Cloud Storage (Google Cloud),Security & Compliance,Low,Phone,2026-10-15T05:09,2026-10-16T07:33,48.0,26.4,0,Resolved,4.3,Cloud Ops — GCP Pod
+INQ-10267,ACC-1070,Cloud Storage (Azure),Technical Support,High,Portal,2026-10-22T21:52,2026-10-23T02:22,8.0,4.5,0,Closed,4.7,Cloud Ops — Azure Pod
+INQ-10268,ACC-1012,Enterprise Storage,Billing & Licensing,Critical,Portal,2026-10-20T14:08,2026-10-20T22:50,4.0,8.7,1,Resolved,2.9,Core Infrastructure Support
+INQ-10269,ACC-1150,Data Security & Resilience,Cloud Migration,Medium,Slack Connect,2026-04-09T09:40,2026-04-09T19:58,24.0,10.3,0,Closed,4.9,Cyber Resilience Escalation
+INQ-10270,ACC-1017,Enterprise Storage,Cloud Migration,High,Phone,2026-01-22T09:17,2026-01-22T12:59,8.0,3.7,0,Closed,4.6,Core Infrastructure Support
+INQ-10271,ACC-1030,AI Data Pipeline,Cloud Migration,Critical,Phone,2026-01-15T04:57,2026-01-15T06:03,4.0,1.1,0,Closed,4.4,AI & GPU Solutions Desk
+INQ-10272,ACC-1121,Cloud Storage (AWS),Technical Support,Low,Email,2026-07-02T16:45,2026-07-03T22:03,48.0,29.3,0,Closed,4.6,Cloud Ops — AWS Pod
+INQ-10273,ACC-1077,Cloud Storage (AWS),Cloud Migration,Low,Portal,2026-10-21T19:13,2026-10-22T16:37,48.0,21.4,0,Closed,3.8,Cloud Ops — AWS Pod
+INQ-10274,ACC-1053,AI Data Pipeline,Performance Tuning,Medium,Slack Connect,2026-02-13T02:14,2026-02-13T07:26,24.0,5.2,0,Closed,4.0,AI & GPU Solutions Desk
+INQ-10275,ACC-1075,Enterprise Storage,Cloud Migration,Medium,Portal,2026-12-10T23:08,,24.0,19.6,0,Open,,Core Infrastructure Support
+INQ-10276,ACC-1102,Enterprise Storage,Security & Compliance,Critical,Phone,2026-06-04T07:42,2026-06-04T09:54,4.0,2.2,0,Resolved,3.9,Core Infrastructure Support
+INQ-10277,ACC-1150,Enterprise Storage,Technical Support,Low,Portal,2026-11-30T10:45,2026-12-01T08:57,48.0,22.2,0,Resolved,4.5,Core Infrastructure Support
+INQ-10278,ACC-1078,Cloud Storage (Google Cloud),Cloud Migration,Critical,Phone,2026-12-06T15:28,2026-12-06T19:10,4.0,3.7,0,Resolved,5.0,Cloud Ops — GCP Pod
+INQ-10279,ACC-1109,Enterprise Storage,Billing & Licensing,High,Portal,2026-07-07T01:10,2026-07-07T08:10,8.0,7.0,0,Resolved,5.0,Core Infrastructure Support
+INQ-10280,ACC-1060,Cloud Storage (AWS),Technical Support,High,Portal,2026-03-23T06:12,2026-03-23T11:18,8.0,5.1,0,Resolved,4.7,Cloud Ops — AWS Pod
+INQ-10281,ACC-1065,Enterprise Storage,Billing & Licensing,Medium,Email,2026-02-25T06:13,2026-02-25T14:25,24.0,8.2,0,Closed,4.7,Core Infrastructure Support
+INQ-10282,ACC-1110,Enterprise Storage,Cloud Migration,Medium,Phone,2026-12-10T13:50,,24.0,8.8,0,Escalated,,Core Infrastructure Support
+INQ-10283,ACC-1054,Cloud Storage (Azure),Technical Support,High,Portal,2026-06-11T07:57,2026-06-11T13:09,8.0,5.2,0,Closed,3.7,Cloud Ops — Azure Pod
+INQ-10284,ACC-1056,Data Security & Resilience,Performance Tuning,Low,Phone,2026-10-25T17:49,2026-10-26T10:49,48.0,17.0,0,Resolved,4.2,Cyber Resilience Escalation
+INQ-10285,ACC-1005,Data Security & Resilience,Technical Support,High,Email,2026-03-07T17:18,2026-03-07T23:30,8.0,6.2,0,Resolved,4.1,Cyber Resilience Escalation
+INQ-10286,ACC-1106,Enterprise Storage,Performance Tuning,High,Email,2026-03-09T09:03,2026-03-10T02:03,8.0,17.0,1,Closed,2.7,Core Infrastructure Support
+INQ-10287,ACC-1106,Cloud Storage (AWS),Technical Support,Medium,Email,2026-02-22T15:41,2026-02-23T10:41,24.0,19.0,0,Closed,4.4,Cloud Ops — AWS Pod
+INQ-10288,ACC-1113,Cloud Storage (Google Cloud),Cloud Migration,Low,Phone,2026-04-04T08:03,2026-04-05T00:45,48.0,16.7,0,Resolved,4.3,Cloud Ops — GCP Pod
+INQ-10289,ACC-1150,Cloud Storage (AWS),Renewal Inquiry,High,Portal,2026-09-16T02:11,2026-09-16T08:23,8.0,6.2,0,Resolved,3.6,Cloud Ops — AWS Pod
+INQ-10290,ACC-1049,Cloud Storage (AWS),Billing & Licensing,Medium,Email,2026-05-11T16:46,2026-05-12T05:40,24.0,12.9,0,Closed,4.8,Cloud Ops — AWS Pod
+INQ-10291,ACC-1132,Data Security & Resilience,Technical Support,Low,Portal,2026-02-21T04:05,2026-02-24T17:11,48.0,85.1,1,Resolved,2.3,Cyber Resilience Escalation
+INQ-10292,ACC-1019,AI Data Pipeline,Billing & Licensing,Medium,Slack Connect,2026-08-01T23:39,2026-08-02T21:21,24.0,21.7,0,Resolved,4.6,AI & GPU Solutions Desk
+INQ-10293,ACC-1065,Cloud Storage (Google Cloud),Renewal Inquiry,Medium,Portal,2026-01-19T20:59,2026-01-20T03:11,24.0,6.2,0,Resolved,5.0,Cloud Ops — GCP Pod
+INQ-10294,ACC-1100,Cloud Storage (Azure),Renewal Inquiry,Medium,Portal,2026-02-26T15:06,2026-02-27T04:12,24.0,13.1,0,Resolved,4.1,Cloud Ops — Azure Pod
+INQ-10295,ACC-1046,AI Data Pipeline,Billing & Licensing,Medium,Phone,2026-03-25T00:23,2026-03-26T06:35,24.0,30.2,1,Closed,1.3,AI & GPU Solutions Desk
+INQ-10296,ACC-1139,Cloud Storage (Azure),Cloud Migration,High,Portal,2026-11-27T12:54,2026-11-27T14:18,8.0,1.4,0,Closed,4.3,Cloud Ops — Azure Pod
+INQ-10297,ACC-1085,AI Data Pipeline,Technical Support,High,Portal,2026-01-10T09:32,2026-01-10T14:32,8.0,5.0,0,Closed,4.9,AI & GPU Solutions Desk
+INQ-10298,ACC-1081,Enterprise Storage,Cloud Migration,High,Phone,2026-07-11T19:43,2026-07-11T23:13,8.0,3.5,0,Resolved,5.0,Core Infrastructure Support
+INQ-10299,ACC-1082,Cloud Storage (AWS),Billing & Licensing,High,Portal,2026-04-04T12:27,2026-04-04T19:27,8.0,7.0,0,Closed,3.9,Cloud Ops — AWS Pod
+INQ-10300,ACC-1005,Enterprise Storage,Billing & Licensing,Low,Portal,2026-08-31T10:50,2026-09-01T15:38,48.0,28.8,0,Resolved,4.7,Core Infrastructure Support
+INQ-10301,ACC-1041,Cloud Storage (AWS),Cloud Migration,Medium,Email,2026-03-14T19:08,2026-03-15T12:20,24.0,17.2,0,Resolved,4.3,Cloud Ops — AWS Pod
+INQ-10302,ACC-1149,Enterprise Storage,Billing & Licensing,High,Portal,2026-07-30T06:02,2026-07-30T11:56,8.0,5.9,0,Resolved,4.4,Core Infrastructure Support
+INQ-10303,ACC-1047,AI Data Pipeline,Technical Support,Medium,Email,2026-03-20T20:26,2026-03-21T06:02,24.0,9.6,0,Resolved,5.0,AI & GPU Solutions Desk
+INQ-10304,ACC-1028,Enterprise Storage,Cloud Migration,Medium,Email,2026-11-16T16:01,2026-11-18T00:55,24.0,32.9,1,Closed,2.0,Core Infrastructure Support
+INQ-10305,ACC-1017,Cloud Storage (Google Cloud),Renewal Inquiry,Critical,Portal,2026-05-20T18:34,2026-05-21T03:16,4.0,8.7,1,Closed,3.3,Cloud Ops — GCP Pod
+INQ-10306,ACC-1029,Cloud Storage (Google Cloud),Renewal Inquiry,Critical,Portal,2026-03-30T02:23,2026-03-30T05:47,4.0,3.4,0,Closed,4.6,Cloud Ops — GCP Pod
+INQ-10307,ACC-1150,Enterprise Storage,Technical Support,Medium,Email,2026-08-02T17:31,2026-08-02T22:01,24.0,4.5,0,Closed,4.9,Core Infrastructure Support
+INQ-10308,ACC-1011,AI Data Pipeline,Billing & Licensing,Medium,Portal,2026-07-19T09:19,2026-07-20T01:37,24.0,16.3,0,Closed,4.5,AI & GPU Solutions Desk
+INQ-10309,ACC-1084,Data Security & Resilience,Renewal Inquiry,Low,Slack Connect,2026-09-12T14:40,2026-09-13T10:28,48.0,19.8,0,Closed,4.6,Cyber Resilience Escalation
+INQ-10310,ACC-1034,Cloud Storage (Azure),Cloud Migration,High,Portal,2026-07-24T23:19,2026-07-25T12:31,8.0,13.2,1,Closed,2.9,Cloud Ops — Azure Pod
+INQ-10311,ACC-1017,Enterprise Storage,Technical Support,Medium,Portal,2026-08-12T04:11,2026-08-12T13:53,24.0,9.7,0,Resolved,4.6,Core Infrastructure Support
+INQ-10312,ACC-1029,Cloud Storage (Azure),Technical Support,Medium,Email,2026-02-27T09:46,2026-02-28T05:40,24.0,19.9,0,Closed,4.3,Cloud Ops — Azure Pod
+INQ-10313,ACC-1135,Cloud Storage (Azure),Technical Support,High,Email,2026-07-28T18:39,2026-07-28T23:27,8.0,4.8,0,Closed,4.7,Cloud Ops — Azure Pod
+INQ-10314,ACC-1044,Cloud Storage (AWS),Renewal Inquiry,High,Portal,2026-10-09T00:03,2026-10-09T03:57,8.0,3.9,0,Resolved,4.3,Cloud Ops — AWS Pod
+INQ-10315,ACC-1001,Enterprise Storage,Performance Tuning,Low,Email,2026-03-24T17:21,2026-03-26T08:57,48.0,39.6,0,Resolved,4.6,Core Infrastructure Support
+INQ-10316,ACC-1142,AI Data Pipeline,Renewal Inquiry,High,Portal,2026-05-06T16:57,2026-05-06T23:57,8.0,7.0,0,Resolved,4.4,AI & GPU Solutions Desk
+INQ-10317,ACC-1102,Cloud Storage (AWS),Security & Compliance,Low,Phone,2026-03-29T21:49,2026-03-30T08:37,48.0,10.8,0,Closed,4.9,Cloud Ops — AWS Pod
+INQ-10318,ACC-1053,Enterprise Storage,Security & Compliance,Medium,Email,2026-08-12T07:54,2026-08-13T05:54,24.0,22.0,0,Resolved,4.4,Core Infrastructure Support
+INQ-10319,ACC-1087,Cloud Storage (AWS),Renewal Inquiry,Low,Portal,2026-04-15T06:52,2026-04-15T18:28,48.0,11.6,0,Closed,3.7,Cloud Ops — AWS Pod
+INQ-10320,ACC-1028,Cloud Storage (Azure),Technical Support,Medium,Slack Connect,2026-07-26T05:25,2026-07-26T19:31,24.0,14.1,0,Resolved,5.0,Cloud Ops — Azure Pod
+INQ-10321,ACC-1139,Enterprise Storage,Security & Compliance,Medium,Phone,2026-03-22T06:57,2026-03-22T13:03,24.0,6.1,0,Resolved,4.1,Core Infrastructure Support
+INQ-10322,ACC-1006,AI Data Pipeline,Billing & Licensing,Low,Slack Connect,2026-08-25T23:38,2026-08-29T09:32,48.0,81.9,1,Closed,2.7,AI & GPU Solutions Desk
+INQ-10323,ACC-1138,Cloud Storage (AWS),Security & Compliance,Medium,Portal,2026-11-30T01:27,2026-11-30T08:45,24.0,7.3,0,Closed,4.2,Cloud Ops — AWS Pod
+INQ-10324,ACC-1118,Cloud Storage (Azure),Security & Compliance,High,Phone,2026-02-08T19:08,2026-02-08T23:02,8.0,3.9,0,Resolved,5.0,Cloud Ops — Azure Pod
+INQ-10325,ACC-1128,AI Data Pipeline,Cloud Migration,Medium,Phone,2026-10-24T17:41,2026-10-25T04:11,24.0,10.5,0,Resolved,3.6,AI & GPU Solutions Desk
+INQ-10326,ACC-1137,Enterprise Storage,Billing & Licensing,Medium,Phone,2026-03-19T22:25,2026-03-20T17:19,24.0,18.9,0,Resolved,5.0,Core Infrastructure Support
+INQ-10327,ACC-1145,Cloud Storage (Azure),Cloud Migration,High,Portal,2026-02-18T04:20,2026-02-18T08:44,8.0,4.4,0,Resolved,4.9,Cloud Ops — Azure Pod
+INQ-10328,ACC-1035,AI Data Pipeline,Security & Compliance,High,Slack Connect,2026-08-11T20:40,2026-08-11T23:52,8.0,3.2,0,Resolved,4.5,AI & GPU Solutions Desk
+INQ-10329,ACC-1078,Enterprise Storage,Technical Support,High,Phone,2026-09-01T04:48,2026-09-01T12:06,8.0,7.3,0,Closed,4.4,Core Infrastructure Support
+INQ-10330,ACC-1128,Cloud Storage (Azure),Performance Tuning,Medium,Email,2026-01-12T17:00,2026-01-13T02:48,24.0,9.8,0,Closed,4.6,Cloud Ops — Azure Pod
+INQ-10331,ACC-1130,Cloud Storage (Azure),Performance Tuning,Low,Portal,2026-05-26T12:17,2026-05-28T01:29,48.0,37.2,0,Resolved,4.7,Cloud Ops — Azure Pod
+INQ-10332,ACC-1137,Cloud Storage (AWS),Technical Support,High,Slack Connect,2026-08-23T16:40,2026-08-23T21:34,8.0,4.9,0,Resolved,4.7,Cloud Ops — AWS Pod
+INQ-10333,ACC-1132,AI Data Pipeline,Billing & Licensing,Medium,Slack Connect,2026-01-15T08:18,2026-01-15T15:36,24.0,7.3,0,Resolved,4.7,AI & GPU Solutions Desk
+INQ-10334,ACC-1075,AI Data Pipeline,Security & Compliance,High,Email,2026-01-17T05:25,2026-01-17T09:13,8.0,3.8,0,Resolved,4.5,AI & GPU Solutions Desk
+INQ-10335,ACC-1057,Enterprise Storage,Technical Support,Low,Email,2026-04-02T08:34,2026-04-02T20:52,48.0,12.3,0,Closed,4.4,Core Infrastructure Support
+INQ-10336,ACC-1061,Cloud Storage (AWS),Security & Compliance,Medium,Email,2026-12-07T01:21,,24.0,27.9,1,In Progress,,Cloud Ops — AWS Pod
+INQ-10337,ACC-1115,Cloud Storage (AWS),Performance Tuning,Low,Slack Connect,2026-02-24T17:22,2026-02-25T02:34,48.0,9.2,0,Resolved,4.4,Cloud Ops — AWS Pod
+INQ-10338,ACC-1092,Enterprise Storage,Renewal Inquiry,High,Portal,2026-12-14T11:46,,8.0,4.0,0,In Progress,,Core Infrastructure Support
+INQ-10339,ACC-1113,Data Security & Resilience,Security & Compliance,Low,Email,2026-07-18T09:06,2026-07-19T00:30,48.0,15.4,0,Closed,4.4,Cyber Resilience Escalation
+INQ-10340,ACC-1005,Data Security & Resilience,Renewal Inquiry,High,Portal,2026-08-18T18:03,2026-08-18T23:45,8.0,5.7,0,Closed,4.9,Cyber Resilience Escalation
+INQ-10341,ACC-1032,Cloud Storage (AWS),Technical Support,Medium,Portal,2026-11-26T01:01,,24.0,23.8,0,Escalated,,Cloud Ops — AWS Pod
+INQ-10342,ACC-1088,Data Security & Resilience,Billing & Licensing,High,Email,2026-05-10T04:38,2026-05-10T18:20,8.0,13.7,1,Closed,3.6,Cyber Resilience Escalation
+INQ-10343,ACC-1033,Data Security & Resilience,Technical Support,Low,Portal,2026-07-11T05:19,2026-07-12T17:55,48.0,36.6,0,Closed,3.2,Cyber Resilience Escalation
+INQ-10344,ACC-1047,AI Data Pipeline,Technical Support,Medium,Email,2026-09-02T04:20,2026-09-02T11:56,24.0,7.6,0,Closed,4.7,AI & GPU Solutions Desk
+INQ-10345,ACC-1079,AI Data Pipeline,Billing & Licensing,High,Slack Connect,2026-11-22T20:42,,8.0,5.9,0,Escalated,,AI & GPU Solutions Desk
+INQ-10346,ACC-1060,AI Data Pipeline,Security & Compliance,High,Portal,2026-06-16T11:38,2026-06-16T14:08,8.0,2.5,0,Resolved,4.5,AI & GPU Solutions Desk
+INQ-10347,ACC-1015,Enterprise Storage,Technical Support,Low,Phone,2026-03-12T09:21,2026-03-12T23:51,48.0,14.5,0,Closed,4.4,Core Infrastructure Support
+INQ-10348,ACC-1037,Cloud Storage (AWS),Renewal Inquiry,Medium,Slack Connect,2026-02-16T02:59,2026-02-16T23:41,24.0,20.7,0,Closed,4.3,Cloud Ops — AWS Pod
+INQ-10349,ACC-1083,Cloud Storage (AWS),Renewal Inquiry,Medium,Phone,2026-05-19T17:41,2026-05-20T04:11,24.0,10.5,0,Closed,4.9,Cloud Ops — AWS Pod
+INQ-10350,ACC-1081,Cloud Storage (AWS),Technical Support,High,Portal,2026-10-27T21:19,2026-10-27T23:37,8.0,2.3,0,Resolved,4.8,Cloud Ops — AWS Pod
+INQ-10351,ACC-1136,Data Security & Resilience,Renewal Inquiry,High,Portal,2026-07-08T19:05,2026-07-09T13:05,8.0,18.0,1,Resolved,2.6,Cyber Resilience Escalation
+INQ-10352,ACC-1055,AI Data Pipeline,Performance Tuning,Critical,Phone,2026-08-18T14:19,2026-08-18T20:37,4.0,6.3,1,Resolved,3.5,AI & GPU Solutions Desk
+INQ-10353,ACC-1077,AI Data Pipeline,Renewal Inquiry,Low,Phone,2026-06-01T03:53,2026-06-02T01:11,48.0,21.3,0,Closed,4.0,AI & GPU Solutions Desk
+INQ-10354,ACC-1008,Cloud Storage (Azure),Cloud Migration,High,Portal,2026-05-29T19:13,2026-05-29T23:43,8.0,4.5,0,Resolved,3.9,Cloud Ops — Azure Pod
+INQ-10355,ACC-1047,Cloud Storage (AWS),Billing & Licensing,Medium,Slack Connect,2026-02-05T22:12,2026-02-06T18:48,24.0,20.6,0,Resolved,4.2,Cloud Ops — AWS Pod
+INQ-10356,ACC-1051,Cloud Storage (AWS),Technical Support,Medium,Portal,2026-03-31T17:04,2026-04-01T07:04,24.0,14.0,0,Resolved,4.8,Cloud Ops — AWS Pod
+INQ-10357,ACC-1084,Cloud Storage (AWS),Renewal Inquiry,High,Portal,2026-12-17T02:20,,8.0,6.5,0,In Progress,,Cloud Ops — AWS Pod
+INQ-10358,ACC-1123,AI Data Pipeline,Cloud Migration,High,Portal,2026-09-20T01:06,2026-09-20T04:36,8.0,3.5,0,Closed,4.9,AI & GPU Solutions Desk
+INQ-10359,ACC-1017,Cloud Storage (Google Cloud),Performance Tuning,Medium,Portal,2026-09-03T14:47,2026-09-04T09:29,24.0,18.7,0,Resolved,4.7,Cloud Ops — GCP Pod
+INQ-10360,ACC-1088,Cloud Storage (Google Cloud),Technical Support,High,Email,2026-11-06T18:16,2026-11-07T01:28,8.0,7.2,0,Closed,4.8,Cloud Ops — GCP Pod
+INQ-10361,ACC-1059,Cloud Storage (Azure),Security & Compliance,Low,Portal,2026-12-20T01:07,,48.0,41.3,0,In Progress,,Cloud Ops — Azure Pod
+INQ-10362,ACC-1105,Data Security & Resilience,Renewal Inquiry,Low,Email,2026-12-17T22:21,,48.0,55.7,1,In Progress,,Cyber Resilience Escalation
+INQ-10363,ACC-1118,Data Security & Resilience,Security & Compliance,High,Portal,2026-05-31T12:17,2026-05-31T16:47,8.0,4.5,0,Closed,4.7,Cyber Resilience Escalation
+INQ-10364,ACC-1033,Enterprise Storage,Security & Compliance,Low,Phone,2026-07-09T15:21,2026-07-11T02:45,48.0,35.4,0,Closed,4.2,Core Infrastructure Support
+INQ-10365,ACC-1019,Cloud Storage (Google Cloud),Cloud Migration,Critical,Portal,2026-03-15T02:28,2026-03-15T04:46,4.0,2.3,0,Closed,4.6,Cloud Ops — GCP Pod
+INQ-10366,ACC-1077,Cloud Storage (AWS),Performance Tuning,Medium,Slack Connect,2026-08-20T02:29,2026-08-20T17:05,24.0,14.6,0,Resolved,4.8,Cloud Ops — AWS Pod
+INQ-10367,ACC-1134,Cloud Storage (Google Cloud),Technical Support,Low,Portal,2026-04-16T13:31,2026-04-18T09:31,48.0,44.0,0,Closed,4.8,Cloud Ops — GCP Pod
+INQ-10368,ACC-1021,Cloud Storage (Azure),Security & Compliance,Medium,Portal,2026-04-18T16:32,2026-04-19T06:20,24.0,13.8,0,Resolved,4.9,Cloud Ops — Azure Pod
+INQ-10369,ACC-1006,Data Security & Resilience,Renewal Inquiry,Medium,Phone,2026-10-03T02:17,2026-10-03T06:47,24.0,4.5,0,Closed,4.7,Cyber Resilience Escalation
+INQ-10370,ACC-1013,Cloud Storage (Azure),Performance Tuning,Low,Portal,2026-10-21T20:54,2026-10-22T22:12,48.0,25.3,0,Resolved,4.6,Cloud Ops — Azure Pod
+INQ-10371,ACC-1081,Cloud Storage (AWS),Renewal Inquiry,Medium,Email,2026-08-05T18:13,2026-08-06T00:07,24.0,5.9,0,Resolved,4.9,Cloud Ops — AWS Pod
+INQ-10372,ACC-1102,Cloud Storage (Google Cloud),Technical Support,Medium,Phone,2026-08-26T23:00,2026-08-27T06:48,24.0,7.8,0,Closed,4.4,Cloud Ops — GCP Pod
+INQ-10373,ACC-1147,Enterprise Storage,Billing & Licensing,Medium,Portal,2026-10-27T02:00,2026-10-27T08:36,24.0,6.6,0,Resolved,4.1,Core Infrastructure Support
+INQ-10374,ACC-1084,Cloud Storage (Azure),Security & Compliance,High,Phone,2026-03-04T07:46,2026-03-04T13:16,8.0,5.5,0,Resolved,4.4,Cloud Ops — Azure Pod
+INQ-10375,ACC-1119,Cloud Storage (Google Cloud),Cloud Migration,Medium,Portal,2026-01-22T09:20,2026-01-23T18:26,24.0,33.1,1,Resolved,2.6,Cloud Ops — GCP Pod
+INQ-10376,ACC-1021,Data Security & Resilience,Cloud Migration,Low,Phone,2026-09-29T15:13,2026-10-01T08:19,48.0,41.1,0,Resolved,4.2,Cyber Resilience Escalation
+INQ-10377,ACC-1002,Cloud Storage (AWS),Renewal Inquiry,Medium,Portal,2026-10-18T07:13,2026-10-18T12:37,24.0,5.4,0,Resolved,4.4,Cloud Ops — AWS Pod
+INQ-10378,ACC-1023,AI Data Pipeline,Renewal Inquiry,Low,Portal,2026-08-09T02:23,2026-08-10T10:41,48.0,32.3,0,Closed,4.1,AI & GPU Solutions Desk
+INQ-10379,ACC-1026,Cloud Storage (AWS),Billing & Licensing,Medium,Portal,2026-10-27T15:36,2026-10-28T11:30,24.0,19.9,0,Resolved,4.3,Cloud Ops — AWS Pod
+INQ-10380,ACC-1047,Cloud Storage (AWS),Billing & Licensing,Medium,Portal,2026-01-22T21:08,2026-01-23T09:50,24.0,12.7,0,Closed,3.7,Cloud Ops — AWS Pod
+INQ-10381,ACC-1134,Enterprise Storage,Technical Support,Medium,Portal,2026-11-29T12:26,,24.0,19.0,0,Escalated,,Core Infrastructure Support
+INQ-10382,ACC-1119,AI Data Pipeline,Performance Tuning,Critical,Email,2026-12-16T13:04,,4.0,7.4,1,Open,,AI & GPU Solutions Desk
+INQ-10383,ACC-1049,Enterprise Storage,Renewal Inquiry,Medium,Email,2026-11-22T09:26,2026-11-22T15:56,24.0,6.5,0,Resolved,4.5,Core Infrastructure Support
+INQ-10384,ACC-1131,Enterprise Storage,Technical Support,Medium,Portal,2026-04-20T00:16,2026-04-20T12:04,24.0,11.8,0,Resolved,4.5,Core Infrastructure Support
+INQ-10385,ACC-1006,AI Data Pipeline,Security & Compliance,High,Portal,2026-03-01T16:48,2026-03-01T22:54,8.0,6.1,0,Closed,4.1,AI & GPU Solutions Desk
+INQ-10386,ACC-1001,Cloud Storage (Google Cloud),Security & Compliance,Medium,Portal,2026-07-25T08:44,2026-07-26T04:20,24.0,19.6,0,Closed,4.7,Cloud Ops — GCP Pod
+INQ-10387,ACC-1090,Cloud Storage (AWS),Technical Support,Medium,Slack Connect,2026-05-23T19:32,2026-05-24T05:32,24.0,10.0,0,Resolved,4.8,Cloud Ops — AWS Pod
+INQ-10388,ACC-1117,AI Data Pipeline,Performance Tuning,Low,Slack Connect,2026-06-18T17:47,2026-06-22T04:29,48.0,82.7,1,Closed,1.9,AI & GPU Solutions Desk
+INQ-10389,ACC-1070,Enterprise Storage,Renewal Inquiry,Low,Phone,2026-10-11T17:07,2026-10-13T07:31,48.0,38.4,0,Closed,4.1,Core Infrastructure Support
+INQ-10390,ACC-1053,Enterprise Storage,Security & Compliance,High,Email,2026-04-17T18:32,2026-04-17T22:56,8.0,4.4,0,Closed,4.1,Core Infrastructure Support
+INQ-10391,ACC-1116,Cloud Storage (Azure),Technical Support,High,Phone,2026-09-20T07:46,2026-09-20T13:40,8.0,5.9,0,Resolved,4.1,Cloud Ops — Azure Pod
+INQ-10392,ACC-1108,Enterprise Storage,Technical Support,Medium,Portal,2026-11-06T00:39,2026-11-06T14:03,24.0,13.4,0,Closed,4.8,Core Infrastructure Support
+INQ-10393,ACC-1060,Enterprise Storage,Technical Support,High,Email,2026-05-16T05:02,2026-05-16T22:20,8.0,17.3,1,Closed,3.0,Core Infrastructure Support
+INQ-10394,ACC-1127,Cloud Storage (Azure),Renewal Inquiry,High,Email,2026-08-25T04:00,2026-08-25T05:36,8.0,1.6,0,Resolved,4.3,Cloud Ops — Azure Pod
+INQ-10395,ACC-1020,Cloud Storage (Azure),Technical Support,Critical,Email,2026-04-21T05:17,2026-04-21T08:29,4.0,3.2,0,Resolved,3.6,Cloud Ops — Azure Pod
+INQ-10396,ACC-1143,Cloud Storage (Azure),Billing & Licensing,High,Portal,2026-11-21T04:09,2026-11-21T09:03,8.0,4.9,0,Closed,4.7,Cloud Ops — Azure Pod
+INQ-10397,ACC-1077,Cloud Storage (AWS),Cloud Migration,High,Portal,2026-10-22T13:13,2026-10-22T20:31,8.0,7.3,0,Resolved,3.9,Cloud Ops — AWS Pod
+INQ-10398,ACC-1014,Enterprise Storage,Technical Support,Low,Portal,2026-11-27T21:13,,48.0,55.2,1,Open,,Core Infrastructure Support
+INQ-10399,ACC-1115,Cloud Storage (AWS),Renewal Inquiry,Medium,Email,2026-12-19T12:13,,24.0,28.1,1,Open,,Cloud Ops — AWS Pod
+INQ-10400,ACC-1107,Enterprise Storage,Renewal Inquiry,Low,Portal,2026-01-18T01:38,2026-01-19T00:08,48.0,22.5,0,Resolved,4.5,Core Infrastructure Support
+INQ-10401,ACC-1008,Cloud Storage (Azure),Technical Support,High,Portal,2026-10-06T18:01,2026-10-06T23:01,8.0,5.0,0,Resolved,4.6,Cloud Ops — Azure Pod
+INQ-10402,ACC-1049,AI Data Pipeline,Technical Support,High,Email,2026-10-16T00:01,2026-10-16T13:31,8.0,13.5,1,Closed,4.2,AI & GPU Solutions Desk
+INQ-10403,ACC-1020,Enterprise Storage,Renewal Inquiry,Critical,Portal,2026-04-15T17:52,2026-04-16T00:52,4.0,7.0,1,Resolved,2.2,Core Infrastructure Support
+INQ-10404,ACC-1029,Enterprise Storage,Billing & Licensing,High,Portal,2026-05-10T10:55,2026-05-10T16:43,8.0,5.8,0,Closed,3.2,Core Infrastructure Support
+INQ-10405,ACC-1014,Enterprise Storage,Cloud Migration,Low,Phone,2026-02-05T15:53,2026-02-06T09:11,48.0,17.3,0,Resolved,4.5,Core Infrastructure Support
+INQ-10406,ACC-1088,Cloud Storage (Google Cloud),Cloud Migration,High,Portal,2026-03-09T05:23,2026-03-09T06:53,8.0,1.5,0,Resolved,5.0,Cloud Ops — GCP Pod
+INQ-10407,ACC-1079,Cloud Storage (Azure),Renewal Inquiry,Medium,Phone,2026-03-14T23:58,2026-03-15T14:40,24.0,14.7,0,Closed,5.0,Cloud Ops — Azure Pod
+INQ-10408,ACC-1091,Cloud Storage (Google Cloud),Performance Tuning,Medium,Portal,2026-04-03T12:39,2026-04-04T00:27,24.0,11.8,0,Resolved,4.5,Cloud Ops — GCP Pod
+INQ-10409,ACC-1035,Data Security & Resilience,Performance Tuning,Medium,Slack Connect,2026-02-10T20:29,2026-02-11T10:41,24.0,14.2,0,Closed,4.2,Cyber Resilience Escalation
+INQ-10410,ACC-1029,Cloud Storage (Google Cloud),Performance Tuning,High,Slack Connect,2026-10-04T11:07,2026-10-04T21:07,8.0,10.0,1,Resolved,3.8,Cloud Ops — GCP Pod
+INQ-10411,ACC-1074,Cloud Storage (AWS),Renewal Inquiry,Low,Email,2026-02-16T05:51,2026-02-18T01:45,48.0,43.9,0,Resolved,4.0,Cloud Ops — AWS Pod
+INQ-10412,ACC-1108,Cloud Storage (AWS),Cloud Migration,Medium,Portal,2026-09-03T17:27,2026-09-04T06:51,24.0,13.4,0,Closed,4.7,Cloud Ops — AWS Pod
+INQ-10413,ACC-1060,Cloud Storage (AWS),Billing & Licensing,Critical,Phone,2026-01-05T16:33,2026-01-05T17:21,4.0,0.8,0,Resolved,4.7,Cloud Ops — AWS Pod
+INQ-10414,ACC-1034,Cloud Storage (AWS),Technical Support,Critical,Email,2026-10-17T03:36,2026-10-17T06:48,4.0,3.2,0,Resolved,4.9,Cloud Ops — AWS Pod
+INQ-10415,ACC-1051,Enterprise Storage,Performance Tuning,Medium,Slack Connect,2026-09-28T06:25,2026-09-28T13:01,24.0,6.6,0,Closed,5.0,Core Infrastructure Support
+INQ-10416,ACC-1058,AI Data Pipeline,Security & Compliance,High,Slack Connect,2026-08-12T08:28,2026-08-12T18:58,8.0,10.5,1,Closed,3.4,AI & GPU Solutions Desk
+INQ-10417,ACC-1052,Cloud Storage (AWS),Renewal Inquiry,High,Phone,2026-04-06T04:45,2026-04-06T12:03,8.0,7.3,0,Closed,4.2,Cloud Ops — AWS Pod
+INQ-10418,ACC-1001,Cloud Storage (Azure),Technical Support,Medium,Portal,2026-01-08T11:57,2026-01-09T05:45,24.0,17.8,0,Resolved,4.4,Cloud Ops — Azure Pod
+INQ-10419,ACC-1002,Cloud Storage (AWS),Technical Support,Medium,Email,2026-05-30T23:45,2026-05-31T14:39,24.0,14.9,0,Closed,3.7,Cloud Ops — AWS Pod
+INQ-10420,ACC-1024,Cloud Storage (Azure),Billing & Licensing,Medium,Email,2026-02-16T03:16,2026-02-16T07:58,24.0,4.7,0,Resolved,4.2,Cloud Ops — Azure Pod
+INQ-10421,ACC-1149,Cloud Storage (Azure),Renewal Inquiry,High,Email,2026-05-01T04:43,2026-05-01T10:31,8.0,5.8,0,Closed,4.3,Cloud Ops — Azure Pod
+INQ-10422,ACC-1140,Cloud Storage (Google Cloud),Technical Support,Medium,Slack Connect,2026-11-13T01:24,,24.0,20.5,0,Escalated,,Cloud Ops — GCP Pod
+INQ-10423,ACC-1132,Cloud Storage (Google Cloud),Performance Tuning,Medium,Phone,2026-09-03T08:24,2026-09-05T14:30,24.0,54.1,1,Resolved,2.8,Cloud Ops — GCP Pod
+INQ-10424,ACC-1134,AI Data Pipeline,Technical Support,High,Portal,2026-02-19T23:53,2026-02-20T06:47,8.0,6.9,0,Resolved,4.5,AI & GPU Solutions Desk
+INQ-10425,ACC-1080,Cloud Storage (Azure),Cloud Migration,Medium,Slack Connect,2026-07-09T22:16,2026-07-10T12:46,24.0,14.5,0,Resolved,4.1,Cloud Ops — Azure Pod
+INQ-10426,ACC-1106,Enterprise Storage,Billing & Licensing,High,Portal,2026-12-07T00:04,,8.0,5.7,0,Open,,Core Infrastructure Support
+INQ-10427,ACC-1104,AI Data Pipeline,Billing & Licensing,Low,Email,2026-11-07T19:16,,48.0,36.5,0,Escalated,,AI & GPU Solutions Desk
+INQ-10428,ACC-1139,Cloud Storage (Azure),Technical Support,Critical,Phone,2026-10-09T04:17,2026-10-09T07:23,4.0,3.1,0,Closed,4.9,Cloud Ops — Azure Pod
+INQ-10429,ACC-1039,Enterprise Storage,Billing & Licensing,High,Portal,2026-04-24T16:28,2026-04-24T23:40,8.0,7.2,0,Closed,4.5,Core Infrastructure Support
+INQ-10430,ACC-1092,Cloud Storage (AWS),Renewal Inquiry,Medium,Slack Connect,2026-02-05T15:16,2026-02-06T03:52,24.0,12.6,0,Closed,4.4,Cloud Ops — AWS Pod
+INQ-10431,ACC-1025,Cloud Storage (AWS),Security & Compliance,High,Slack Connect,2026-04-24T11:29,2026-04-24T13:53,8.0,2.4,0,Resolved,4.3,Cloud Ops — AWS Pod
+INQ-10432,ACC-1084,Cloud Storage (AWS),Performance Tuning,High,Email,2026-10-09T03:43,2026-10-09T14:25,8.0,10.7,1,Resolved,3.3,Cloud Ops — AWS Pod
+INQ-10433,ACC-1015,AI Data Pipeline,Performance Tuning,Low,Email,2026-07-23T03:56,2026-07-23T18:44,48.0,14.8,0,Resolved,4.8,AI & GPU Solutions Desk
+INQ-10434,ACC-1045,Enterprise Storage,Cloud Migration,Critical,Slack Connect,2026-10-15T07:33,2026-10-15T12:27,4.0,4.9,1,Resolved,2.5,Core Infrastructure Support
+INQ-10435,ACC-1068,Enterprise Storage,Security & Compliance,Medium,Phone,2026-11-18T13:04,,24.0,32.0,1,Open,,Core Infrastructure Support
+INQ-10436,ACC-1067,Enterprise Storage,Performance Tuning,Medium,Portal,2026-08-11T10:14,2026-08-12T03:32,24.0,17.3,0,Closed,4.2,Core Infrastructure Support
+INQ-10437,ACC-1077,Enterprise Storage,Billing & Licensing,Low,Phone,2026-12-02T05:57,,48.0,87.9,1,In Progress,,Core Infrastructure Support
+INQ-10438,ACC-1053,Enterprise Storage,Renewal Inquiry,Medium,Portal,2026-06-20T07:00,2026-06-21T01:30,24.0,18.5,0,Resolved,4.3,Core Infrastructure Support
+INQ-10439,ACC-1042,Cloud Storage (Google Cloud),Performance Tuning,High,Phone,2026-06-29T17:26,2026-06-29T22:02,8.0,4.6,0,Resolved,3.9,Cloud Ops — GCP Pod
+INQ-10440,ACC-1108,Cloud Storage (Azure),Renewal Inquiry,High,Phone,2026-08-23T21:11,2026-08-24T01:41,8.0,4.5,0,Resolved,4.1,Cloud Ops — Azure Pod

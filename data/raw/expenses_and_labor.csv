@@ -1,0 +1,217 @@
+expense_id,month_date,region,department,category,budget_usd,actual_usd,variance_usd,headcount,notes
+EXP-0001,2026-01-01,Americas,Field Sales,Base Labor & Benefits,274821.33,274185.16,-636.17,38,Annual merit adjustments applied
+EXP-0002,2026-01-01,Americas,Field Sales,Commissions & SPIFFs,88335.43,91181.28,2845.85,0,Q-end quota attainment bonus true-up
+EXP-0003,2026-01-01,Americas,Field Sales,Travel & Entertainment,29445.14,30081.99,636.85,0,Controlled virtual-first cadence
+EXP-0004,2026-01-01,Americas,Cloud Engineering,Cloud Demo Infrastructure,44167.71,44757.52,589.81,0,Reserved instance optimization savings
+EXP-0005,2026-01-01,Americas,Marketing & Events,Events & Summits,34352.67,33014.15,-1338.52,0,Regional AI roundtable dinners
+EXP-0006,2026-01-01,Americas,Sales Ops,CRM & Analytics Tools,19630.09,19374.01,-256.08,4,Standard recurring SaaS billing
+EXP-0007,2026-01-01,EMEA,Field Sales,Base Labor & Benefits,178986.36,176083.69,-2902.67,26,Annual merit adjustments applied
+EXP-0008,2026-01-01,EMEA,Field Sales,Commissions & SPIFFs,57531.33,63483.58,5952.25,0,AI Pipeline SPIFF accelerator payout
+EXP-0009,2026-01-01,EMEA,Field Sales,Travel & Entertainment,19177.11,19166.73,-10.38,0,Controlled virtual-first cadence
+EXP-0010,2026-01-01,EMEA,Cloud Engineering,Cloud Demo Infrastructure,28765.66,32182.74,3417.08,0,AWS/Azure/GCP sandbox clusters
+EXP-0011,2026-01-01,EMEA,Marketing & Events,Events & Summits,22373.29,23442.09,1068.8,0,AWS re:Invent & Google Cloud Next sponsorship
+EXP-0012,2026-01-01,EMEA,Sales Ops,CRM & Analytics Tools,12784.74,13301.35,516.61,4,Data enrichment & hygiene automation license
+EXP-0013,2026-01-01,APAC,Field Sales,Base Labor & Benefits,139780.52,139015.3,-765.22,24,AI specialist hiring ramp (Hyderabad/San Jose)
+EXP-0014,2026-01-01,APAC,Field Sales,Commissions & SPIFFs,44929.45,37834.42,-7095.03,0,Monthly variable compensation accrual
+EXP-0015,2026-01-01,APAC,Field Sales,Travel & Entertainment,14976.48,14886.34,-90.14,0,Partner co-sell field visits
+EXP-0016,2026-01-01,APAC,Cloud Engineering,Cloud Demo Infrastructure,22464.73,22642.01,177.28,0,GPU benchmark lab utilization spike
+EXP-0017,2026-01-01,APAC,Marketing & Events,Events & Summits,17472.57,16131.72,-1340.85,0,INSIGHT-style customer user summit
+EXP-0018,2026-01-01,APAC,Sales Ops,CRM & Analytics Tools,9984.32,10036.06,51.74,4,Data enrichment & hygiene automation license
+EXP-0019,2026-02-01,Americas,Field Sales,Base Labor & Benefits,274821.33,280580.78,5759.45,38,AI specialist hiring ramp (Hyderabad/San Jose)
+EXP-0020,2026-02-01,Americas,Field Sales,Commissions & SPIFFs,88335.43,84865.12,-3470.31,0,Monthly variable compensation accrual
+EXP-0021,2026-02-01,Americas,Field Sales,Travel & Entertainment,29445.14,29107.4,-337.74,0,Customer executive briefings & QBR travel
+EXP-0022,2026-02-01,Americas,Cloud Engineering,Cloud Demo Infrastructure,44167.71,52832.41,8664.7,0,GPU benchmark lab utilization spike
+EXP-0023,2026-02-01,Americas,Marketing & Events,Events & Summits,34352.67,34478.36,125.69,0,INSIGHT-style customer user summit
+EXP-0024,2026-02-01,Americas,Sales Ops,CRM & Analytics Tools,19630.09,22105.46,2475.37,4,Data enrichment & hygiene automation license
+EXP-0025,2026-02-01,EMEA,Field Sales,Base Labor & Benefits,178986.36,179726.96,740.6,26,AI specialist hiring ramp (Hyderabad/San Jose)
+EXP-0026,2026-02-01,EMEA,Field Sales,Commissions & SPIFFs,57531.33,46044.13,-11487.2,0,Monthly variable compensation accrual
+EXP-0027,2026-02-01,EMEA,Field Sales,Travel & Entertainment,19177.11,19468.61,291.5,0,Customer executive briefings & QBR travel
+EXP-0028,2026-02-01,EMEA,Cloud Engineering,Cloud Demo Infrastructure,28765.66,31368.74,2603.08,0,Reserved instance optimization savings
+EXP-0029,2026-02-01,EMEA,Marketing & Events,Events & Summits,22373.29,24907.72,2534.43,0,INSIGHT-style customer user summit
+EXP-0030,2026-02-01,EMEA,Sales Ops,CRM & Analytics Tools,12784.74,12917.58,132.84,4,"CRM seats, BI licenses & ETL tooling"
+EXP-0031,2026-02-01,APAC,Field Sales,Base Labor & Benefits,139780.52,137898.88,-1881.64,24,Core payroll & statutory benefits
+EXP-0032,2026-02-01,APAC,Field Sales,Commissions & SPIFFs,44929.45,38127.72,-6801.73,0,Q-end quota attainment bonus true-up
+EXP-0033,2026-02-01,APAC,Field Sales,Travel & Entertainment,14976.48,14339.36,-637.12,0,Partner co-sell field visits
+EXP-0034,2026-02-01,APAC,Cloud Engineering,Cloud Demo Infrastructure,22464.73,22284.08,-180.65,0,GPU benchmark lab utilization spike
+EXP-0035,2026-02-01,APAC,Marketing & Events,Events & Summits,17472.57,16036.94,-1435.63,0,Regional AI roundtable dinners
+EXP-0036,2026-02-01,APAC,Sales Ops,CRM & Analytics Tools,9984.32,10037.38,53.06,4,"CRM seats, BI licenses & ETL tooling"
+EXP-0037,2026-03-01,Americas,Field Sales,Base Labor & Benefits,274821.33,283546.25,8724.92,38,Core payroll & statutory benefits
+EXP-0038,2026-03-01,Americas,Field Sales,Commissions & SPIFFs,88335.43,109458.24,21122.81,0,AI Pipeline SPIFF accelerator payout
+EXP-0039,2026-03-01,Americas,Field Sales,Travel & Entertainment,29445.14,26449.01,-2996.13,0,Controlled virtual-first cadence
+EXP-0040,2026-03-01,Americas,Cloud Engineering,Cloud Demo Infrastructure,44167.71,48388.74,4221.03,0,Reserved instance optimization savings
+EXP-0041,2026-03-01,Americas,Marketing & Events,Events & Summits,34352.67,37909.82,3557.15,0,AWS re:Invent & Google Cloud Next sponsorship
+EXP-0042,2026-03-01,Americas,Sales Ops,CRM & Analytics Tools,19630.09,18322.98,-1307.11,4,"CRM seats, BI licenses & ETL tooling"
+EXP-0043,2026-03-01,EMEA,Field Sales,Base Labor & Benefits,178986.36,176596.82,-2389.54,26,Annual merit adjustments applied
+EXP-0044,2026-03-01,EMEA,Field Sales,Commissions & SPIFFs,57531.33,69320.76,11789.43,0,Q-end quota attainment bonus true-up
+EXP-0045,2026-03-01,EMEA,Field Sales,Travel & Entertainment,19177.11,17698.67,-1478.44,0,Partner co-sell field visits
+EXP-0046,2026-03-01,EMEA,Cloud Engineering,Cloud Demo Infrastructure,28765.66,31983.46,3217.8,0,AWS/Azure/GCP sandbox clusters
+EXP-0047,2026-03-01,EMEA,Marketing & Events,Events & Summits,22373.29,21609.49,-763.8,0,Regional AI roundtable dinners
+EXP-0048,2026-03-01,EMEA,Sales Ops,CRM & Analytics Tools,12784.74,12723.01,-61.73,4,Data enrichment & hygiene automation license
+EXP-0049,2026-03-01,APAC,Field Sales,Base Labor & Benefits,139780.52,135281.36,-4499.16,24,Annual merit adjustments applied
+EXP-0050,2026-03-01,APAC,Field Sales,Commissions & SPIFFs,44929.45,52308.16,7378.71,0,Q-end quota attainment bonus true-up
+EXP-0051,2026-03-01,APAC,Field Sales,Travel & Entertainment,14976.48,15176.31,199.83,0,Customer executive briefings & QBR travel
+EXP-0052,2026-03-01,APAC,Cloud Engineering,Cloud Demo Infrastructure,22464.73,23142.57,677.84,0,Reserved instance optimization savings
+EXP-0053,2026-03-01,APAC,Marketing & Events,Events & Summits,17472.57,20250.14,2777.57,0,INSIGHT-style customer user summit
+EXP-0054,2026-03-01,APAC,Sales Ops,CRM & Analytics Tools,9984.32,9445.38,-538.94,4,Standard recurring SaaS billing
+EXP-0055,2026-04-01,Americas,Field Sales,Base Labor & Benefits,274821.33,273616.82,-1204.51,38,AI specialist hiring ramp (Hyderabad/San Jose)
+EXP-0056,2026-04-01,Americas,Field Sales,Commissions & SPIFFs,88335.43,92110.28,3774.85,0,Monthly variable compensation accrual
+EXP-0057,2026-04-01,Americas,Field Sales,Travel & Entertainment,29445.14,26055.95,-3389.19,0,Customer executive briefings & QBR travel
+EXP-0058,2026-04-01,Americas,Cloud Engineering,Cloud Demo Infrastructure,44167.71,40596.1,-3571.61,0,Reserved instance optimization savings
+EXP-0059,2026-04-01,Americas,Marketing & Events,Events & Summits,34352.67,28137.2,-6215.47,0,INSIGHT-style customer user summit
+EXP-0060,2026-04-01,Americas,Sales Ops,CRM & Analytics Tools,19630.09,20528.27,898.18,4,Data enrichment & hygiene automation license
+EXP-0061,2026-04-01,EMEA,Field Sales,Base Labor & Benefits,178986.36,174727.12,-4259.24,26,AI specialist hiring ramp (Hyderabad/San Jose)
+EXP-0062,2026-04-01,EMEA,Field Sales,Commissions & SPIFFs,57531.33,68406.93,10875.6,0,AI Pipeline SPIFF accelerator payout
+EXP-0063,2026-04-01,EMEA,Field Sales,Travel & Entertainment,19177.11,17952.56,-1224.55,0,Partner co-sell field visits
+EXP-0064,2026-04-01,EMEA,Cloud Engineering,Cloud Demo Infrastructure,28765.66,30916.3,2150.64,0,Reserved instance optimization savings
+EXP-0065,2026-04-01,EMEA,Marketing & Events,Events & Summits,22373.29,25497.73,3124.44,0,INSIGHT-style customer user summit
+EXP-0066,2026-04-01,EMEA,Sales Ops,CRM & Analytics Tools,12784.74,13940.04,1155.3,4,Standard recurring SaaS billing
+EXP-0067,2026-04-01,APAC,Field Sales,Base Labor & Benefits,139780.52,145586.67,5806.15,24,AI specialist hiring ramp (Hyderabad/San Jose)
+EXP-0068,2026-04-01,APAC,Field Sales,Commissions & SPIFFs,44929.45,47964.57,3035.12,0,Q-end quota attainment bonus true-up
+EXP-0069,2026-04-01,APAC,Field Sales,Travel & Entertainment,14976.48,15447.4,470.92,0,Controlled virtual-first cadence
+EXP-0070,2026-04-01,APAC,Cloud Engineering,Cloud Demo Infrastructure,22464.73,24877.49,2412.76,0,GPU benchmark lab utilization spike
+EXP-0071,2026-04-01,APAC,Marketing & Events,Events & Summits,17472.57,18518.11,1045.54,0,INSIGHT-style customer user summit
+EXP-0072,2026-04-01,APAC,Sales Ops,CRM & Analytics Tools,9984.32,9354.6,-629.72,4,Data enrichment & hygiene automation license
+EXP-0073,2026-05-01,Americas,Field Sales,Base Labor & Benefits,274821.33,266451.65,-8369.68,38,AI specialist hiring ramp (Hyderabad/San Jose)
+EXP-0074,2026-05-01,Americas,Field Sales,Commissions & SPIFFs,88335.43,84669.18,-3666.25,0,Q-end quota attainment bonus true-up
+EXP-0075,2026-05-01,Americas,Field Sales,Travel & Entertainment,29445.14,28261.12,-1184.02,0,Controlled virtual-first cadence
+EXP-0076,2026-05-01,Americas,Cloud Engineering,Cloud Demo Infrastructure,44167.71,45216.33,1048.62,0,GPU benchmark lab utilization spike
+EXP-0077,2026-05-01,Americas,Marketing & Events,Events & Summits,34352.67,43716.97,9364.3,0,Regional AI roundtable dinners
+EXP-0078,2026-05-01,Americas,Sales Ops,CRM & Analytics Tools,19630.09,20166.35,536.26,4,"CRM seats, BI licenses & ETL tooling"
+EXP-0079,2026-05-01,EMEA,Field Sales,Base Labor & Benefits,178986.36,177592.09,-1394.27,26,Core payroll & statutory benefits
+EXP-0080,2026-05-01,EMEA,Field Sales,Commissions & SPIFFs,57531.33,62811.42,5280.09,0,Monthly variable compensation accrual
+EXP-0081,2026-05-01,EMEA,Field Sales,Travel & Entertainment,19177.11,17288.14,-1888.97,0,Customer executive briefings & QBR travel
+EXP-0082,2026-05-01,EMEA,Cloud Engineering,Cloud Demo Infrastructure,28765.66,30045.94,1280.28,0,GPU benchmark lab utilization spike
+EXP-0083,2026-05-01,EMEA,Marketing & Events,Events & Summits,22373.29,24472.4,2099.11,0,INSIGHT-style customer user summit
+EXP-0084,2026-05-01,EMEA,Sales Ops,CRM & Analytics Tools,12784.74,10969.41,-1815.33,4,Standard recurring SaaS billing
+EXP-0085,2026-05-01,APAC,Field Sales,Base Labor & Benefits,139780.52,138093.79,-1686.73,24,AI specialist hiring ramp (Hyderabad/San Jose)
+EXP-0086,2026-05-01,APAC,Field Sales,Commissions & SPIFFs,44929.45,42586.05,-2343.4,0,Q-end quota attainment bonus true-up
+EXP-0087,2026-05-01,APAC,Field Sales,Travel & Entertainment,14976.48,15887.15,910.67,0,Customer executive briefings & QBR travel
+EXP-0088,2026-05-01,APAC,Cloud Engineering,Cloud Demo Infrastructure,22464.73,24946.29,2481.56,0,Reserved instance optimization savings
+EXP-0089,2026-05-01,APAC,Marketing & Events,Events & Summits,17472.57,18432.52,959.95,0,Regional AI roundtable dinners
+EXP-0090,2026-05-01,APAC,Sales Ops,CRM & Analytics Tools,9984.32,10795.5,811.18,4,Data enrichment & hygiene automation license
+EXP-0091,2026-06-01,Americas,Field Sales,Base Labor & Benefits,274821.33,280462.27,5640.94,38,AI specialist hiring ramp (Hyderabad/San Jose)
+EXP-0092,2026-06-01,Americas,Field Sales,Commissions & SPIFFs,88335.43,110948.31,22612.88,0,Q-end quota attainment bonus true-up
+EXP-0093,2026-06-01,Americas,Field Sales,Travel & Entertainment,29445.14,28161.65,-1283.49,0,Controlled virtual-first cadence
+EXP-0094,2026-06-01,Americas,Cloud Engineering,Cloud Demo Infrastructure,44167.71,43427.67,-740.04,0,Reserved instance optimization savings
+EXP-0095,2026-06-01,Americas,Marketing & Events,Events & Summits,38474.99,36151.27,-2323.72,0,AWS re:Invent & Google Cloud Next sponsorship
+EXP-0096,2026-06-01,Americas,Sales Ops,CRM & Analytics Tools,19630.09,20323.52,693.43,4,Standard recurring SaaS billing
+EXP-0097,2026-06-01,EMEA,Field Sales,Base Labor & Benefits,178986.36,185629.38,6643.02,26,Annual merit adjustments applied
+EXP-0098,2026-06-01,EMEA,Field Sales,Commissions & SPIFFs,57531.33,77235.35,19704.02,0,Q-end quota attainment bonus true-up
+EXP-0099,2026-06-01,EMEA,Field Sales,Travel & Entertainment,19177.11,18039.31,-1137.8,0,Customer executive briefings & QBR travel
+EXP-0100,2026-06-01,EMEA,Cloud Engineering,Cloud Demo Infrastructure,28765.66,27915.08,-850.58,0,GPU benchmark lab utilization spike
+EXP-0101,2026-06-01,EMEA,Marketing & Events,Events & Summits,25058.09,24888.26,-169.83,0,Regional AI roundtable dinners
+EXP-0102,2026-06-01,EMEA,Sales Ops,CRM & Analytics Tools,12784.74,11044.66,-1740.08,4,Data enrichment & hygiene automation license
+EXP-0103,2026-06-01,APAC,Field Sales,Base Labor & Benefits,139780.52,139512.03,-268.49,24,AI specialist hiring ramp (Hyderabad/San Jose)
+EXP-0104,2026-06-01,APAC,Field Sales,Commissions & SPIFFs,44929.45,53480.23,8550.78,0,Q-end quota attainment bonus true-up
+EXP-0105,2026-06-01,APAC,Field Sales,Travel & Entertainment,14976.48,14108.41,-868.07,0,Controlled virtual-first cadence
+EXP-0106,2026-06-01,APAC,Cloud Engineering,Cloud Demo Infrastructure,22464.73,20946.65,-1518.08,0,Reserved instance optimization savings
+EXP-0107,2026-06-01,APAC,Marketing & Events,Events & Summits,19569.27,20198.84,629.57,0,Regional AI roundtable dinners
+EXP-0108,2026-06-01,APAC,Sales Ops,CRM & Analytics Tools,9984.32,9365.67,-618.65,4,"CRM seats, BI licenses & ETL tooling"
+EXP-0109,2026-07-01,Americas,Field Sales,Base Labor & Benefits,274821.33,264035.16,-10786.17,38,AI specialist hiring ramp (Hyderabad/San Jose)
+EXP-0110,2026-07-01,Americas,Field Sales,Commissions & SPIFFs,88335.43,61860.98,-26474.45,0,Monthly variable compensation accrual
+EXP-0111,2026-07-01,Americas,Field Sales,Travel & Entertainment,29445.14,28513.17,-931.97,0,Partner co-sell field visits
+EXP-0112,2026-07-01,Americas,Cloud Engineering,Cloud Demo Infrastructure,44167.71,53079.88,8912.17,0,GPU benchmark lab utilization spike
+EXP-0113,2026-07-01,Americas,Marketing & Events,Events & Summits,34352.67,39577.77,5225.1,0,AWS re:Invent & Google Cloud Next sponsorship
+EXP-0114,2026-07-01,Americas,Sales Ops,CRM & Analytics Tools,19630.09,18502.82,-1127.27,4,Standard recurring SaaS billing
+EXP-0115,2026-07-01,EMEA,Field Sales,Base Labor & Benefits,178986.36,174501.8,-4484.56,26,AI specialist hiring ramp (Hyderabad/San Jose)
+EXP-0116,2026-07-01,EMEA,Field Sales,Commissions & SPIFFs,57531.33,57588.27,56.94,0,Q-end quota attainment bonus true-up
+EXP-0117,2026-07-01,EMEA,Field Sales,Travel & Entertainment,19177.11,17453.03,-1724.08,0,Partner co-sell field visits
+EXP-0118,2026-07-01,EMEA,Cloud Engineering,Cloud Demo Infrastructure,28765.66,31186.1,2420.44,0,AWS/Azure/GCP sandbox clusters
+EXP-0119,2026-07-01,EMEA,Marketing & Events,Events & Summits,22373.29,23683.37,1310.08,0,Regional AI roundtable dinners
+EXP-0120,2026-07-01,EMEA,Sales Ops,CRM & Analytics Tools,12784.74,13342.36,557.62,4,Standard recurring SaaS billing
+EXP-0121,2026-07-01,APAC,Field Sales,Base Labor & Benefits,139780.52,138032.73,-1747.79,24,Annual merit adjustments applied
+EXP-0122,2026-07-01,APAC,Field Sales,Commissions & SPIFFs,44929.45,42254.77,-2674.68,0,Monthly variable compensation accrual
+EXP-0123,2026-07-01,APAC,Field Sales,Travel & Entertainment,14976.48,13738.24,-1238.24,0,Partner co-sell field visits
+EXP-0124,2026-07-01,APAC,Cloud Engineering,Cloud Demo Infrastructure,22464.73,22326.56,-138.17,0,AWS/Azure/GCP sandbox clusters
+EXP-0125,2026-07-01,APAC,Marketing & Events,Events & Summits,17472.57,16683.39,-789.18,0,INSIGHT-style customer user summit
+EXP-0126,2026-07-01,APAC,Sales Ops,CRM & Analytics Tools,9984.32,9904.86,-79.46,4,Standard recurring SaaS billing
+EXP-0127,2026-08-01,Americas,Field Sales,Base Labor & Benefits,274821.33,278349.93,3528.6,38,Annual merit adjustments applied
+EXP-0128,2026-08-01,Americas,Field Sales,Commissions & SPIFFs,88335.43,78310.59,-10024.84,0,AI Pipeline SPIFF accelerator payout
+EXP-0129,2026-08-01,Americas,Field Sales,Travel & Entertainment,29445.14,31198.93,1753.79,0,Partner co-sell field visits
+EXP-0130,2026-08-01,Americas,Cloud Engineering,Cloud Demo Infrastructure,44167.71,45859.78,1692.07,0,GPU benchmark lab utilization spike
+EXP-0131,2026-08-01,Americas,Marketing & Events,Events & Summits,34352.67,33537.38,-815.29,0,INSIGHT-style customer user summit
+EXP-0132,2026-08-01,Americas,Sales Ops,CRM & Analytics Tools,19630.09,18161.12,-1468.97,4,Standard recurring SaaS billing
+EXP-0133,2026-08-01,EMEA,Field Sales,Base Labor & Benefits,178986.36,166348.85,-12637.51,26,AI specialist hiring ramp (Hyderabad/San Jose)
+EXP-0134,2026-08-01,EMEA,Field Sales,Commissions & SPIFFs,57531.33,59738.47,2207.14,0,Monthly variable compensation accrual
+EXP-0135,2026-08-01,EMEA,Field Sales,Travel & Entertainment,19177.11,19449.63,272.52,0,Customer executive briefings & QBR travel
+EXP-0136,2026-08-01,EMEA,Cloud Engineering,Cloud Demo Infrastructure,28765.66,29844.19,1078.53,0,Reserved instance optimization savings
+EXP-0137,2026-08-01,EMEA,Marketing & Events,Events & Summits,22373.29,22048.89,-324.4,0,AWS re:Invent & Google Cloud Next sponsorship
+EXP-0138,2026-08-01,EMEA,Sales Ops,CRM & Analytics Tools,12784.74,12796.97,12.23,4,Data enrichment & hygiene automation license
+EXP-0139,2026-08-01,APAC,Field Sales,Base Labor & Benefits,139780.52,132922.38,-6858.14,24,Annual merit adjustments applied
+EXP-0140,2026-08-01,APAC,Field Sales,Commissions & SPIFFs,44929.45,40939.05,-3990.4,0,Monthly variable compensation accrual
+EXP-0141,2026-08-01,APAC,Field Sales,Travel & Entertainment,14976.48,15240.9,264.42,0,Controlled virtual-first cadence
+EXP-0142,2026-08-01,APAC,Cloud Engineering,Cloud Demo Infrastructure,22464.73,21558.43,-906.3,0,AWS/Azure/GCP sandbox clusters
+EXP-0143,2026-08-01,APAC,Marketing & Events,Events & Summits,17472.57,17632.91,160.34,0,Regional AI roundtable dinners
+EXP-0144,2026-08-01,APAC,Sales Ops,CRM & Analytics Tools,9984.32,8872.12,-1112.2,4,Standard recurring SaaS billing
+EXP-0145,2026-09-01,Americas,Field Sales,Base Labor & Benefits,274821.33,275277.74,456.41,38,AI specialist hiring ramp (Hyderabad/San Jose)
+EXP-0146,2026-09-01,Americas,Field Sales,Commissions & SPIFFs,88335.43,106037.17,17701.74,0,AI Pipeline SPIFF accelerator payout
+EXP-0147,2026-09-01,Americas,Field Sales,Travel & Entertainment,29445.14,25708.32,-3736.82,0,Partner co-sell field visits
+EXP-0148,2026-09-01,Americas,Cloud Engineering,Cloud Demo Infrastructure,44167.71,50933.28,6765.57,0,Reserved instance optimization savings
+EXP-0149,2026-09-01,Americas,Marketing & Events,Events & Summits,34352.67,30977.01,-3375.66,0,Regional AI roundtable dinners
+EXP-0150,2026-09-01,Americas,Sales Ops,CRM & Analytics Tools,19630.09,18086.87,-1543.22,4,Data enrichment & hygiene automation license
+EXP-0151,2026-09-01,EMEA,Field Sales,Base Labor & Benefits,178986.36,178093.98,-892.38,26,Annual merit adjustments applied
+EXP-0152,2026-09-01,EMEA,Field Sales,Commissions & SPIFFs,57531.33,75192.15,17660.82,0,Q-end quota attainment bonus true-up
+EXP-0153,2026-09-01,EMEA,Field Sales,Travel & Entertainment,19177.11,17432.97,-1744.14,0,Customer executive briefings & QBR travel
+EXP-0154,2026-09-01,EMEA,Cloud Engineering,Cloud Demo Infrastructure,28765.66,30633.54,1867.88,0,Reserved instance optimization savings
+EXP-0155,2026-09-01,EMEA,Marketing & Events,Events & Summits,22373.29,22894.84,521.55,0,Regional AI roundtable dinners
+EXP-0156,2026-09-01,EMEA,Sales Ops,CRM & Analytics Tools,12784.74,12932.87,148.13,4,Data enrichment & hygiene automation license
+EXP-0157,2026-09-01,APAC,Field Sales,Base Labor & Benefits,139780.52,138999.29,-781.23,24,AI specialist hiring ramp (Hyderabad/San Jose)
+EXP-0158,2026-09-01,APAC,Field Sales,Commissions & SPIFFs,44929.45,52592.95,7663.5,0,AI Pipeline SPIFF accelerator payout
+EXP-0159,2026-09-01,APAC,Field Sales,Travel & Entertainment,14976.48,13783.52,-1192.96,0,Controlled virtual-first cadence
+EXP-0160,2026-09-01,APAC,Cloud Engineering,Cloud Demo Infrastructure,22464.73,23967.43,1502.7,0,AWS/Azure/GCP sandbox clusters
+EXP-0161,2026-09-01,APAC,Marketing & Events,Events & Summits,17472.57,15139.31,-2333.26,0,INSIGHT-style customer user summit
+EXP-0162,2026-09-01,APAC,Sales Ops,CRM & Analytics Tools,9984.32,7934.73,-2049.59,4,Data enrichment & hygiene automation license
+EXP-0163,2026-10-01,Americas,Field Sales,Base Labor & Benefits,274821.33,275072.52,251.19,38,AI specialist hiring ramp (Hyderabad/San Jose)
+EXP-0164,2026-10-01,Americas,Field Sales,Commissions & SPIFFs,88335.43,91882.46,3547.03,0,Q-end quota attainment bonus true-up
+EXP-0165,2026-10-01,Americas,Field Sales,Travel & Entertainment,29445.14,24387.17,-5057.97,0,Customer executive briefings & QBR travel
+EXP-0166,2026-10-01,Americas,Cloud Engineering,Cloud Demo Infrastructure,44167.71,43249.97,-917.74,0,GPU benchmark lab utilization spike
+EXP-0167,2026-10-01,Americas,Marketing & Events,Events & Summits,34352.67,35836.76,1484.09,0,Regional AI roundtable dinners
+EXP-0168,2026-10-01,Americas,Sales Ops,CRM & Analytics Tools,19630.09,21464.52,1834.43,4,"CRM seats, BI licenses & ETL tooling"
+EXP-0169,2026-10-01,EMEA,Field Sales,Base Labor & Benefits,178986.36,177289.54,-1696.82,26,AI specialist hiring ramp (Hyderabad/San Jose)
+EXP-0170,2026-10-01,EMEA,Field Sales,Commissions & SPIFFs,57531.33,51391.57,-6139.76,0,Q-end quota attainment bonus true-up
+EXP-0171,2026-10-01,EMEA,Field Sales,Travel & Entertainment,19177.11,18391.35,-785.76,0,Partner co-sell field visits
+EXP-0172,2026-10-01,EMEA,Cloud Engineering,Cloud Demo Infrastructure,28765.66,33655.54,4889.88,0,Reserved instance optimization savings
+EXP-0173,2026-10-01,EMEA,Marketing & Events,Events & Summits,22373.29,20381.99,-1991.3,0,Regional AI roundtable dinners
+EXP-0174,2026-10-01,EMEA,Sales Ops,CRM & Analytics Tools,12784.74,11788.15,-996.59,4,"CRM seats, BI licenses & ETL tooling"
+EXP-0175,2026-10-01,APAC,Field Sales,Base Labor & Benefits,139780.52,136695.76,-3084.76,24,Annual merit adjustments applied
+EXP-0176,2026-10-01,APAC,Field Sales,Commissions & SPIFFs,44929.45,39223.43,-5706.02,0,Q-end quota attainment bonus true-up
+EXP-0177,2026-10-01,APAC,Field Sales,Travel & Entertainment,14976.48,14637.42,-339.06,0,Customer executive briefings & QBR travel
+EXP-0178,2026-10-01,APAC,Cloud Engineering,Cloud Demo Infrastructure,22464.73,26732.45,4267.72,0,Reserved instance optimization savings
+EXP-0179,2026-10-01,APAC,Marketing & Events,Events & Summits,17472.57,17686.81,214.24,0,Regional AI roundtable dinners
+EXP-0180,2026-10-01,APAC,Sales Ops,CRM & Analytics Tools,9984.32,9533.62,-450.7,4,"CRM seats, BI licenses & ETL tooling"
+EXP-0181,2026-11-01,Americas,Field Sales,Base Labor & Benefits,274821.33,270068.22,-4753.11,38,Annual merit adjustments applied
+EXP-0182,2026-11-01,Americas,Field Sales,Commissions & SPIFFs,88335.43,93892.86,5557.43,0,Monthly variable compensation accrual
+EXP-0183,2026-11-01,Americas,Field Sales,Travel & Entertainment,29445.14,30121.98,676.84,0,Controlled virtual-first cadence
+EXP-0184,2026-11-01,Americas,Cloud Engineering,Cloud Demo Infrastructure,44167.71,46542.74,2375.03,0,GPU benchmark lab utilization spike
+EXP-0185,2026-11-01,Americas,Marketing & Events,Events & Summits,38474.99,44695.21,6220.22,0,INSIGHT-style customer user summit
+EXP-0186,2026-11-01,Americas,Sales Ops,CRM & Analytics Tools,19630.09,22802.05,3171.96,4,Standard recurring SaaS billing
+EXP-0187,2026-11-01,EMEA,Field Sales,Base Labor & Benefits,178986.36,178533.31,-453.05,26,Annual merit adjustments applied
+EXP-0188,2026-11-01,EMEA,Field Sales,Commissions & SPIFFs,57531.33,65352.07,7820.74,0,AI Pipeline SPIFF accelerator payout
+EXP-0189,2026-11-01,EMEA,Field Sales,Travel & Entertainment,19177.11,18111.22,-1065.89,0,Partner co-sell field visits
+EXP-0190,2026-11-01,EMEA,Cloud Engineering,Cloud Demo Infrastructure,28765.66,33134.46,4368.8,0,Reserved instance optimization savings
+EXP-0191,2026-11-01,EMEA,Marketing & Events,Events & Summits,25058.09,30040.36,4982.27,0,Regional AI roundtable dinners
+EXP-0192,2026-11-01,EMEA,Sales Ops,CRM & Analytics Tools,12784.74,11297.92,-1486.82,4,Data enrichment & hygiene automation license
+EXP-0193,2026-11-01,APAC,Field Sales,Base Labor & Benefits,139780.52,141594.97,1814.45,24,AI specialist hiring ramp (Hyderabad/San Jose)
+EXP-0194,2026-11-01,APAC,Field Sales,Commissions & SPIFFs,44929.45,51375.34,6445.89,0,AI Pipeline SPIFF accelerator payout
+EXP-0195,2026-11-01,APAC,Field Sales,Travel & Entertainment,14976.48,16210.51,1234.03,0,Controlled virtual-first cadence
+EXP-0196,2026-11-01,APAC,Cloud Engineering,Cloud Demo Infrastructure,22464.73,25753.65,3288.92,0,AWS/Azure/GCP sandbox clusters
+EXP-0197,2026-11-01,APAC,Marketing & Events,Events & Summits,19569.27,22072.45,2503.18,0,INSIGHT-style customer user summit
+EXP-0198,2026-11-01,APAC,Sales Ops,CRM & Analytics Tools,9984.32,10452.2,467.88,4,Standard recurring SaaS billing
+EXP-0199,2026-12-01,Americas,Field Sales,Base Labor & Benefits,274821.33,272539.32,-2282.01,38,Core payroll & statutory benefits
+EXP-0200,2026-12-01,Americas,Field Sales,Commissions & SPIFFs,88335.43,113100.24,24764.81,0,Monthly variable compensation accrual
+EXP-0201,2026-12-01,Americas,Field Sales,Travel & Entertainment,29445.14,29418.17,-26.97,0,Partner co-sell field visits
+EXP-0202,2026-12-01,Americas,Cloud Engineering,Cloud Demo Infrastructure,44167.71,43827.24,-340.47,0,Reserved instance optimization savings
+EXP-0203,2026-12-01,Americas,Marketing & Events,Events & Summits,38474.99,35060.3,-3414.69,0,INSIGHT-style customer user summit
+EXP-0204,2026-12-01,Americas,Sales Ops,CRM & Analytics Tools,19630.09,20254.28,624.19,4,Standard recurring SaaS billing
+EXP-0205,2026-12-01,EMEA,Field Sales,Base Labor & Benefits,178986.36,175698.49,-3287.87,26,Annual merit adjustments applied
+EXP-0206,2026-12-01,EMEA,Field Sales,Commissions & SPIFFs,57531.33,67154.69,9623.36,0,AI Pipeline SPIFF accelerator payout
+EXP-0207,2026-12-01,EMEA,Field Sales,Travel & Entertainment,19177.11,17502.81,-1674.3,0,Partner co-sell field visits
+EXP-0208,2026-12-01,EMEA,Cloud Engineering,Cloud Demo Infrastructure,28765.66,31466.41,2700.75,0,GPU benchmark lab utilization spike
+EXP-0209,2026-12-01,EMEA,Marketing & Events,Events & Summits,25058.09,29920.21,4862.12,0,INSIGHT-style customer user summit
+EXP-0210,2026-12-01,EMEA,Sales Ops,CRM & Analytics Tools,12784.74,11582.31,-1202.43,4,Standard recurring SaaS billing
+EXP-0211,2026-12-01,APAC,Field Sales,Base Labor & Benefits,139780.52,138467.35,-1313.17,24,Annual merit adjustments applied
+EXP-0212,2026-12-01,APAC,Field Sales,Commissions & SPIFFs,44929.45,59787.61,14858.16,0,AI Pipeline SPIFF accelerator payout
+EXP-0213,2026-12-01,APAC,Field Sales,Travel & Entertainment,14976.48,14455.62,-520.86,0,Controlled virtual-first cadence
+EXP-0214,2026-12-01,APAC,Cloud Engineering,Cloud Demo Infrastructure,22464.73,24625.61,2160.88,0,GPU benchmark lab utilization spike
+EXP-0215,2026-12-01,APAC,Marketing & Events,Events & Summits,19569.27,16975.95,-2593.32,0,INSIGHT-style customer user summit
+EXP-0216,2026-12-01,APAC,Sales Ops,CRM & Analytics Tools,9984.32,9941.37,-42.95,4,"CRM seats, BI licenses & ETL tooling"
